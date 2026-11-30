@@ -307,6 +307,16 @@
 "firstSeen": "2026-11-09",
 "lastListed": "2026-11-30"
 },
+"gh-4732250006": {
+"url": "https://job-boards.greenhouse.io/strivehealth/jobs/4732250006",
+"firstSeen": "2026-11-30",
+"lastListed": "2026-11-30"
+},
+"gh-4732754006": {
+"url": "https://job-boards.greenhouse.io/strivehealth/jobs/4732754006",
+"firstSeen": "2026-11-30",
+"lastListed": "2026-11-30"
+},
 "gh-4738076": {
 "url": "https://job-boards.greenhouse.io/omadahealth/jobs/4738076",
 "firstSeen": "2026-11-20",
@@ -469,7 +479,8 @@
 "gh-8192334": {
 "url": "https://www.elationhealth.com/about-us/careers/?gh_jid=8192334",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-11-30"
+"lastListed": "2026-11-30",
+"closed": "2026-11-30"
 },
 "gh-8221941": {
 "url": "https://job-boards.greenhouse.io/omadahealth/jobs/8221941",
@@ -849,7 +860,7 @@
 "gt-95977961": {
 "url": "https://boards.greenhouse.io/candid/jobs/8859668002",
 "firstSeen": "2026-11-19",
-"lastListed": "2026-11-29"
+"lastListed": "2026-11-30"
 },
 "gt-96006576": {
 "url": "https://boards.greenhouse.io/candid/jobs/8859668002",
@@ -911,6 +922,11 @@
 "gt-97988879": {
 "url": "https://boards.greenhouse.io/beaconbiosignals/jobs/4465824009",
 "firstSeen": "2026-11-17",
+"lastListed": "2026-11-30"
+},
+"gt-98013878": {
+"url": "https://jobs.ashbyhq.com/certifyos/8549f09e-5691-4545-a0c3-172a49ffaae1",
+"firstSeen": "2026-11-30",
 "lastListed": "2026-11-30"
 },
 "gt-98098341": {
@@ -1321,7 +1337,7 @@
 "hm-verily--head-of-care-solutions-employer-and-payer": {
 "url": "https://himalayas.app/companies/verily/jobs/head-of-care-solutions-employer-and-payer",
 "firstSeen": "2026-11-17",
-"lastListed": "2026-11-29"
+"lastListed": "2026-11-30"
 },
 "hm-vi--director-strategy-insights-pharma": {
 "url": "https://himalayas.app/companies/vi/jobs/director-strategy-insights-pharma",
@@ -2222,7 +2238,8 @@
 "uhg-102904275888": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/director-payer-network-optimization-oi-product-remote/34088/102904275888",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-11-30"
+"lastListed": "2026-11-30",
+"closed": "2026-11-30"
 },
 "uhg-102958121872": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/director-analytics-and-health-policy-research/34088/102958121872",
@@ -2253,7 +2270,8 @@
 "uhg-103211516304": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-strategy-and-transformation-integrated-specialty-care-remote/34088/103211516304",
 "firstSeen": "2026-11-12",
-"lastListed": "2026-11-30"
+"lastListed": "2026-11-30",
+"closed": "2026-11-30"
 },
 "uhg-103216188096": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/director-of-technology-remote/34088/103216188096",
@@ -2963,8 +2981,7 @@
 "wd-cvs-R1083071": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Lead-Director--Enterprise-Strategy--digital-product-_R1083071",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-11-21",
-"closed": "2026-11-22"
+"lastListed": "2026-11-30"
 },
 "wd-cvs-R1083905": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Work-from-home/National-Accounts-Lead-Director--Clinical-Program-Consultant--CPC-_R1083905",
@@ -3500,6 +3517,11 @@
 "firstSeen": "2026-11-11",
 "lastListed": "2026-11-30"
 },
+"wd-mckesson-JR0154953": {
+"url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-TX-Irving/VP--Practice-Technology-Innovation_JR0154953-1",
+"firstSeen": "2026-11-30",
+"lastListed": "2026-11-30"
+},
 "wd-mckesson-JR0156166": {
 "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-NC-Cary/Sr-Director---Market-Readiness-and-Insights_JR0156166-1",
 "firstSeen": "2026-11-16",
@@ -3921,6 +3943,11 @@
 "zel-JR111910": {
 "url": "https://careers.zelis.com/us/en/job/ZOBZDHUSJR111910EXTERNALENUS",
 "firstSeen": "2026-11-09",
+"lastListed": "2026-11-30"
+},
+"zel-JR112004": {
+"url": "https://careers.zelis.com/us/en/job/ZOBZDHUSJR112004EXTERNALENUS",
+"firstSeen": "2026-11-30",
 "lastListed": "2026-11-30"
 }
 }

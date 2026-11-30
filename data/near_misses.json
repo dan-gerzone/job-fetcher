@@ -370,15 +370,6 @@
 },
 {
 "company": "Advocate Health",
-"title": "Area Vice President, Laboratory Services",
-"why": "function",
-"locations": [
-"Charlotte, NC - 5040 Airport Center Pkwy"
-],
-"url": "https://aah.wd115.myworkdayjobs.com/External/job/Charlotte-NC---5040-Airport-Center-Pkwy/Area-Vice-President--Laboratory-Services_R267787"
-},
-{
-"company": "Advocate Health",
 "title": "Director - Perioperative Services, Levine Children's Hospital",
 "why": "function",
 "locations": [
@@ -928,15 +919,6 @@
 },
 {
 "company": "Beth Israel Lahey Health",
-"title": "Chief Financial Officer, BID-Needham",
-"why": "function",
-"locations": [
-"Beth Israel Deaconess Hospital Plymouth"
-],
-"url": "https://bilh.wd1.myworkdayjobs.com/External/job/Beth-Israel-Deaconess-Hospital-Plymouth/Chief-Financial-Officer--BID-Needham_JR108488"
-},
-{
-"company": "Beth Israel Lahey Health",
 "title": "Chief Financial Officer, BID-Plymouth",
 "why": "function",
 "locations": [
@@ -1369,15 +1351,6 @@
 },
 {
 "company": "DaVita",
-"title": "Director, Program Management (IKC)",
-"why": "function",
-"locations": [
-"05555 - Casa del Mundo Office (Denver HQ)"
-],
-"url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Director--Program-Management--IKC-_R0482884"
-},
-{
-"company": "DaVita",
 "title": "Director, Special Projects & Operational Excellence",
 "why": "function",
 "locations": [
@@ -1438,6 +1411,15 @@
 "4 Locations"
 ],
 "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/05742---Polaris-Group-Office/Division-Vice-President--DVP-_R0475374"
+},
+{
+"company": "DaVita",
+"title": "Group Regional Operations Director (GROD)",
+"why": "function",
+"locations": [
+"00310 - Skyline Region 01 Office"
+],
+"url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/00310---Skyline-Region-01-Office/Group-Regional-Operations-Director--GROD-_R0487442"
 },
 {
 "company": "DaVita",
@@ -2228,15 +2210,6 @@
 "Remote"
 ],
 "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Care-Alliance-Program-Director_R4049948-1"
-},
-{
-"company": "GE HealthCare",
-"title": "Care Alliance Program Director",
-"why": "function",
-"locations": [
-"2 Locations"
-],
-"url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Care-Alliance-Program-Director_R4049571-1"
 },
 {
 "company": "GE HealthCare",
@@ -5460,15 +5433,6 @@
 },
 {
 "company": "AdventHealth",
-"title": "Director Strategic Program Management",
-"why": "location",
-"locations": [
-"AH SUPPORT CENTER"
-],
-"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/AH-SUPPORT-CENTER/Director-Strategic-Program-Management_R-0410499"
-},
-{
-"company": "AdventHealth",
 "title": "Executive Director of Clinical Outcomes (Emergency Medicine and Critical Care)",
 "why": "location",
 "locations": [
@@ -5762,6 +5726,15 @@
 },
 {
 "company": "CVS Health",
+"title": "Lead Director, Program Management Medicaid Implementation",
+"why": "location",
+"locations": [
+"CT - Hartford"
+],
+"url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Lead-Director--Program-Management-Medicaid-Implementation_R1111029"
+},
+{
+"company": "CVS Health",
 "title": "Meritain Client Solutions Director, Client Management",
 "why": "location",
 "locations": [
@@ -5941,6 +5914,16 @@
 "Little Rock - 1001 Technology Dr (11089)"
 ],
 "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Little-Rock---1001-Technology-Dr-11089/Vice-President--Operations--Arkansas-Total-Care-_1658425"
+},
+{
+"company": "Centene",
+"title": "Vice President, Strategic Initiatives",
+"why": "location",
+"locations": [
+"Remote-FL",
+"Remote-MO"
+],
+"url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-FL/Vice-President--Strategic-Initiatives_1676841"
 },
 {
 "company": "ChenMed",
@@ -6472,6 +6455,15 @@
 "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Executive-Director-Development----Foundations-and-Corporations_J291443"
 },
 {
+"company": "Highmark Health",
+"title": "VP, Enterprise Strategy",
+"why": "location",
+"locations": [
+"Pittsburgh PA, 15222, FAP, 5th Avenue Place"
+],
+"url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-FAP-5th-Avenue-Place/VP--Enterprise-Strategy_J277925"
+},
+{
 "company": "Humana",
 "title": "Associate VP, Clinical AI Agents",
 "why": "location",
@@ -6859,6 +6851,15 @@
 "Beijing, China"
 ],
 "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Beijing-China/Head-of-Market-Access-Strategy_R-100567"
+},
+{
+"company": "Johnson & Johnson",
+"title": "MSAT Strategy & Deployment Director",
+"why": "location",
+"locations": [
+"Leiden, Netherlands"
+],
+"url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Leiden-Netherlands/MSAT-Strategy---Deployment-Director_R-103990"
 },
 {
 "company": "Johnson & Johnson",
