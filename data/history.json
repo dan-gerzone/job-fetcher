@@ -246,7 +246,7 @@
 "az-5979270436": {
 "url": "https://www.adzuna.com/details/5979270436?utm_medium=api&utm_source=1c17cfe4",
 "firstSeen": "2026-11-26",
-"lastListed": "2026-11-30"
+"lastListed": "2026-12-01"
 },
 "gh-4402286009": {
 "url": "https://job-boards.greenhouse.io/swordhealth/jobs/4402286009",
@@ -468,7 +468,8 @@
 "gh-8013515003": {
 "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8013515003",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-01"
 },
 "gh-8024699": {
 "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8024699",
@@ -547,6 +548,11 @@
 "gh-8575033002": {
 "url": "https://job-boards.greenhouse.io/veranahealth/jobs/8575033002",
 "firstSeen": "2026-11-11",
+"lastListed": "2026-12-01"
+},
+"gh-8585606002": {
+"url": "https://job-boards.greenhouse.io/smithrx/jobs/8585606002",
+"firstSeen": "2026-12-01",
 "lastListed": "2026-12-01"
 },
 "gh-8649444002": {
@@ -785,6 +791,11 @@
 "firstSeen": "2026-11-17",
 "lastListed": "2026-12-01"
 },
+"gt-92330597": {
+"url": "https://jobs.lever.co/lyrahealth/aeb77e3c-063e-4a22-b95c-bd035c391a65",
+"firstSeen": "2026-12-01",
+"lastListed": "2026-12-01"
+},
 "gt-92660934": {
 "url": "https://jobs.ashbyhq.com/atlasonc/4a134471-3983-4036-a6bc-7ab902c19305",
 "firstSeen": "2026-11-17",
@@ -794,7 +805,8 @@
 "gt-92660935": {
 "url": "https://jobs.ashbyhq.com/atlasonc/5f29e243-6f5d-47e9-9189-d38198f80db8",
 "firstSeen": "2026-11-17",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-01"
 },
 "gt-92736113": {
 "url": "https://encoded.com/job-opportunity/director-quality-assurance-site-quality-head/",
@@ -938,7 +950,8 @@
 "gt-98013878": {
 "url": "https://jobs.ashbyhq.com/certifyos/8549f09e-5691-4545-a0c3-172a49ffaae1",
 "firstSeen": "2026-11-30",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-01"
 },
 "gt-98098341": {
 "url": "https://www.comeet.com/jobs/omny/D5.001/vice-president--life-sciences-commercial--ai/97.47E",
@@ -1541,6 +1554,11 @@
 "firstSeen": "2026-11-17",
 "lastListed": "2026-11-17"
 },
+"jy-165313": {
+"url": "https://jobicy.com/jobs/165313-enterprise-strategy-director-340b-solutions",
+"firstSeen": "2026-12-01",
+"lastListed": "2026-12-01"
+},
 "lv-001617c4-fe76-496e-8cd0-ccfba2e4de54": {
 "url": "https://jobs.lever.co/veeva/001617c4-fe76-496e-8cd0-ccfba2e4de54",
 "firstSeen": "2026-11-24",
@@ -1801,7 +1819,8 @@
 "lv-aeb77e3c-063e-4a22-b95c-bd035c391a65": {
 "url": "https://jobs.lever.co/lyrahealth/aeb77e3c-063e-4a22-b95c-bd035c391a65",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-01"
 },
 "lv-aee63d23-a4df-4524-b35a-79951f0f3422": {
 "url": "https://jobs.lever.co/veeva/aee63d23-a4df-4524-b35a-79951f0f3422",
@@ -1973,8 +1992,7 @@
 "sf-gainwell-1406346500": {
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Transformation-Director-%28Testing-&-Quality-Services%29-TX-99999/1406346500/",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-01",
-"closed": "2026-12-01"
+"lastListed": "2026-12-01"
 },
 "sf-gainwell-1415297500": {
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Director%2C-Rx-Client-Delivery-Leader-SC-99999/1415297500/",
@@ -1996,8 +2014,7 @@
 "sf-gainwell-1449500900": {
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Director%2C-Medicaid-Rebate-Operations-and-Implementations-AZ-99999/1449500900/",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-01",
-"closed": "2026-12-01"
+"lastListed": "2026-12-01"
 },
 "sf-gainwell-1452385000": {
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Vice-President%2C-Rx-Engagement-Lead-MO-99999/1452385000/",
@@ -2301,7 +2318,8 @@
 "uhg-103380577408": {
 "url": "https://careers.unitedhealthgroup.com/job/englewood/senior-director-back-operations-collections-remote/34088/103380577408",
 "firstSeen": "2026-11-16",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-01"
 },
 "uhg-103385464624": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/vice-president-product-rcm-enterprise-services/34088/103385464624",
@@ -2432,6 +2450,11 @@
 "firstSeen": "2026-11-30",
 "lastListed": "2026-12-01"
 },
+"uhg-104040219392": {
+"url": "https://careers.unitedhealthgroup.com/job/plymouth/director-of-business-operations-remote/34088/104040219392",
+"firstSeen": "2026-12-01",
+"lastListed": "2026-12-01"
+},
 "uhg-97483656928": {
 "url": "https://careers.unitedhealthgroup.com/job/boise/director-provider-relations-and-network-management-remote-in-id/34088/97483656928",
 "firstSeen": "2026-11-09",
@@ -2486,6 +2509,11 @@
 },
 "uj-894605700": {
 "url": "https://www.usajobs.gov:443/job/894605700",
+"firstSeen": "2026-12-01",
+"lastListed": "2026-12-01"
+},
+"uj-894723600": {
+"url": "https://www.usajobs.gov:443/job/894723600",
 "firstSeen": "2026-12-01",
 "lastListed": "2026-12-01"
 },
@@ -2994,8 +3022,7 @@
 "wd-cvs-R1080763": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Lead-Director--Agile-Practice-Management_R1080763",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-11-18",
-"closed": "2026-11-19"
+"lastListed": "2026-12-01"
 },
 "wd-cvs-R1080859": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Work-from-home/Executive-Director-Digital-Product-Growth-and-Membership_R1080859",
@@ -3301,6 +3328,11 @@
 "firstSeen": "2026-11-30",
 "lastListed": "2026-12-01"
 },
+"wd-elv-JR199161": {
+"url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/CO-DENVER-700-BROADWAY/Director-Network-Management-Colorado_JR199161-1",
+"firstSeen": "2026-12-01",
+"lastListed": "2026-12-01"
+},
 "wd-ensemblehp-R054406": {
 "url": "https://ensemblehp.wd5.myworkdayjobs.com/EnsembleHealthPartnersCareers/job/Remote---Nationwide/Director--Virtual-Utilization-Review_R054406-1",
 "firstSeen": "2026-11-12",
@@ -3588,7 +3620,8 @@
 "wd-medtronic-R78536": {
 "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Berlin-Berlin-Germany/Digital-Health-Director---Western-Europe_R78536-1",
 "firstSeen": "2026-11-30",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-01"
 },
 "wd-medtronic-R78737": {
 "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Minneapolis-Minnesota-United-States-of-America/Senior-Director--Digital-Transformation---AI-Strategy--Customer-Experience---Enablement_R78737-1",
