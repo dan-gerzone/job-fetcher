@@ -3122,15 +3122,6 @@
 },
 {
 "company": "Johnson & Johnson",
-"title": "Area Vice President, Texas Area",
-"why": "function",
-"locations": [
-"3 Locations"
-],
-"url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Texas-Any-City/Area-Vice-President--Texas-Area_R-111776-1"
-},
-{
-"company": "Johnson & Johnson",
 "title": "BU Director Vision Care, Hong Kong",
 "why": "function",
 "locations": [
@@ -3371,15 +3362,6 @@
 "5 Locations"
 ],
 "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raynham-Massachusetts-United-States-of-America/Sr-Director--Global-Benefits-COE_R-076285-2"
-},
-{
-"company": "Johnson & Johnson",
-"title": "Sr. Director, TSA & Portfolio Mgmt",
-"why": "function",
-"locations": [
-"Raritan, New Jersey, United States of America"
-],
-"url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Sr-Director--TSA---Portfolio-Mgmt_R-108737-1"
 },
 {
 "company": "Johnson & Johnson",
@@ -4463,15 +4445,6 @@
 "Petaling Jaya"
 ],
 "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Petaling-Jaya/Country-Chief-Accountant--Vietnamese-Speaker-_202611-130233"
-},
-{
-"company": "Roche",
-"title": "Customer Engagement Chapter Lead (Commercial Ophthalmology Director)",
-"why": "function",
-"locations": [
-"Mississauga"
-],
-"url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Mississauga/Customer-Engagement-Chapter-Lead_202611-128173-1"
 },
 {
 "company": "Roche",
@@ -5752,15 +5725,6 @@
 },
 {
 "company": "CVS Health",
-"title": "Executive Director, Clinical Business Intelligence & Analytics",
-"why": "location",
-"locations": [
-"CT - Hartford"
-],
-"url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Executive-Director--Clinical-Business-Intelligence---Analytics_R1108954"
-},
-{
-"company": "CVS Health",
 "title": "Executive Director, Retail Pricing",
 "why": "location",
 "locations": [
@@ -6253,6 +6217,15 @@
 "Little Chalfont, England"
 ],
 "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Little-Chalfont-England/Director--Logistics-Strategy---NDO_R1321737"
+},
+{
+"company": "Danaher",
+"title": "Director, Quality Operations",
+"why": "location",
+"locations": [
+"Pasir Gudang, Malaysia"
+],
+"url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Pasir-Gudang-Malaysia/Manager--Quality_R1320535"
 },
 {
 "company": "Danaher",
@@ -7003,6 +6976,15 @@
 },
 {
 "company": "Johnson & Johnson",
+"title": "Sr Director, Head of Data Office \u2013 R&D",
+"why": "location",
+"locations": [
+"Titusville, New Jersey, United States of America"
+],
+"url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Titusville-New-Jersey-United-States-of-America/Sr-Director--Head-of-Data-Office---R-D_R-113903-1"
+},
+{
+"company": "Johnson & Johnson",
 "title": "[Quality] Senior Manager/Director Commercial Quality [IM]",
 "why": "location",
 "locations": [
@@ -7021,18 +7003,6 @@
 "Burlington NC"
 ],
 "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Durham-NC/Director--Product-Management--Women-s-Health--Pregnancy-and-Fertility-_2635003-1"
-},
-{
-"company": "Labcorp",
-"title": "Director, Product Management, Hereditary Cancer",
-"why": "location",
-"locations": [
-"Durham NC",
-"Boston MA",
-"San Diego CA",
-"Burlington NC"
-],
-"url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Durham-NC/Director--Product-Management--Hereditary-Cancer_2635009"
 },
 {
 "company": "Labcorp",
@@ -7229,6 +7199,15 @@
 "CAN, ON, Mississauga"
 ],
 "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/CAN-ON-Mississauga/Sr-Director--Network-Operations_JR0148139"
+},
+{
+"company": "Medtronic",
+"title": "Director, Product Management, Data and Platform Services",
+"why": "location",
+"locations": [
+"Mounds View, Minnesota, United States of America"
+],
+"url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Mounds-View-Minnesota-United-States-of-America/Director--Product-Management--Data-and-Platform-Services_R81720-2"
 },
 {
 "company": "Medtronic",

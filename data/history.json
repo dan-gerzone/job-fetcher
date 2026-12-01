@@ -86,6 +86,11 @@
 "firstSeen": "2026-11-11",
 "lastListed": "2026-12-01"
 },
+"ab-6d7d1cbd-1ce5-48aa-8c81-f993fa1614cb": {
+"url": "https://jobs.ashbyhq.com/akasa/6d7d1cbd-1ce5-48aa-8c81-f993fa1614cb",
+"firstSeen": "2026-12-01",
+"lastListed": "2026-12-01"
+},
 "ab-79cf5ff2-a07f-43a9-8096-6abeb1117e74": {
 "url": "https://jobs.ashbyhq.com/Abridge/79cf5ff2-a07f-43a9-8096-6abeb1117e74",
 "firstSeen": "2026-11-09",
@@ -369,7 +374,8 @@
 "gh-5453779008": {
 "url": "https://www.datavant.com/about/careers/open-roles/job?gh_jid=5453779008",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-01"
 },
 "gh-5457386008": {
 "url": "https://job-boards.greenhouse.io/judihealth/jobs/5457386008",
@@ -865,7 +871,7 @@
 "gt-95977961": {
 "url": "https://boards.greenhouse.io/candid/jobs/8859668002",
 "firstSeen": "2026-11-19",
-"lastListed": "2026-11-30"
+"lastListed": "2026-12-01"
 },
 "gt-96006576": {
 "url": "https://boards.greenhouse.io/candid/jobs/8859668002",
@@ -1342,7 +1348,7 @@
 "hm-verily--head-of-care-solutions-employer-and-payer": {
 "url": "https://himalayas.app/companies/verily/jobs/head-of-care-solutions-employer-and-payer",
 "firstSeen": "2026-11-17",
-"lastListed": "2026-11-30"
+"lastListed": "2026-12-01"
 },
 "hm-vi--director-strategy-insights-pharma": {
 "url": "https://himalayas.app/companies/vi/jobs/director-strategy-insights-pharma",
@@ -1967,12 +1973,14 @@
 "sf-gainwell-1406346500": {
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Transformation-Director-%28Testing-&-Quality-Services%29-TX-99999/1406346500/",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-01"
 },
 "sf-gainwell-1415297500": {
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Director%2C-Rx-Client-Delivery-Leader-SC-99999/1415297500/",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-01"
 },
 "sf-gainwell-1438772400": {
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Director-Program-Office-TX-99999/1438772400/",
@@ -1988,12 +1996,14 @@
 "sf-gainwell-1449500900": {
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Director%2C-Medicaid-Rebate-Operations-and-Implementations-AZ-99999/1449500900/",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-01"
 },
 "sf-gainwell-1452385000": {
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Vice-President%2C-Rx-Engagement-Lead-MO-99999/1452385000/",
 "firstSeen": "2026-11-19",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-01"
 },
 "tb-csh-101958387520": {
 "url": "https://www.commonspirit.careers/job/centennial/director-utilization-management/35300/101958387520",
@@ -2474,6 +2484,11 @@
 "firstSeen": "2026-11-24",
 "lastListed": "2026-12-01"
 },
+"uj-894605700": {
+"url": "https://www.usajobs.gov:443/job/894605700",
+"firstSeen": "2026-12-01",
+"lastListed": "2026-12-01"
+},
 "wd-aah-R290032": {
 "url": "https://aah.wd115.myworkdayjobs.com/External/job/Remote/Real-World-Data---Evidence-Program-Delivery---Operations-Director--National-Center-for-Clinical-Trials--NCCT-_R290032",
 "firstSeen": "2026-11-24",
@@ -2791,6 +2806,11 @@
 "firstSeen": "2026-11-18",
 "lastListed": "2026-12-01"
 },
+"wd-cigna-26014418": {
+"url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Director-of-Data-Enablement--PX-O---Evernorth---Remote_26014418",
+"firstSeen": "2026-12-01",
+"lastListed": "2026-12-01"
+},
 "wd-cityblockhealth-R-1456": {
 "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/USA/Director--Data-Analytics_R-1456",
 "firstSeen": "2026-11-11",
@@ -3012,7 +3032,8 @@
 "wd-cvs-R1087149": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Work-from-home/Lead-Director--Agile-Practice-Management_R1087149",
 "firstSeen": "2026-11-10",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-01"
 },
 "wd-cvs-R1087366": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Executive-Director--VBC-Financial-Operations_R1087366",
