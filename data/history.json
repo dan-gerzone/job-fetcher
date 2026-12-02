@@ -579,7 +579,8 @@
 "gh-8790269002": {
 "url": "https://job-boards.greenhouse.io/mavenclinic/jobs/8790269002",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-12-02"
+"lastListed": "2026-12-02",
+"closed": "2026-12-02"
 },
 "gh-8805737002": {
 "url": "https://job-boards.greenhouse.io/smithrx/jobs/8805737002",
@@ -1023,7 +1024,7 @@
 "hm-aledade--senior-director-strategy-operations-point-of-care": {
 "url": "https://himalayas.app/companies/aledade/jobs/senior-director-strategy-operations-point-of-care",
 "firstSeen": "2026-11-17",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-02"
 },
 "hm-alignment-health--director-provider-enrollment": {
 "url": "https://himalayas.app/companies/alignment-health/jobs/director-provider-enrollment",
@@ -1103,7 +1104,7 @@
 "hm-comagine-health--director-of-data-ai": {
 "url": "https://himalayas.app/companies/comagine-health/jobs/director-of-data-ai",
 "firstSeen": "2026-11-26",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-02"
 },
 "hm-cotiviti--director-product-management": {
 "url": "https://himalayas.app/companies/cotiviti/jobs/director-product-management",
@@ -1631,6 +1632,11 @@
 "firstSeen": "2026-11-11",
 "lastListed": "2026-12-02"
 },
+"lv-140471e1-ee69-486f-bd1f-06c910b368eb": {
+"url": "https://jobs.lever.co/veeva/140471e1-ee69-486f-bd1f-06c910b368eb",
+"firstSeen": "2026-12-02",
+"lastListed": "2026-12-02"
+},
 "lv-1b991cb3-9df2-4489-a017-97a0a8c97565": {
 "url": "https://jobs.lever.co/veeva/1b991cb3-9df2-4489-a017-97a0a8c97565",
 "firstSeen": "2026-11-11",
@@ -1792,7 +1798,8 @@
 "lv-894ccc47-f430-4391-8dc1-063079c602db": {
 "url": "https://jobs.lever.co/arcadia/894ccc47-f430-4391-8dc1-063079c602db",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-12-02"
+"lastListed": "2026-12-02",
+"closed": "2026-12-02"
 },
 "lv-8cca966d-9d70-49be-a4f9-7a6fcaf48798": {
 "url": "https://jobs.lever.co/veeva/8cca966d-9d70-49be-a4f9-7a6fcaf48798",
@@ -2405,7 +2412,8 @@
 "uhg-103481972688": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/vp-product-payer-agentic-platform/34088/103481972688",
 "firstSeen": "2026-11-18",
-"lastListed": "2026-12-02"
+"lastListed": "2026-12-02",
+"closed": "2026-12-02"
 },
 "uhg-103481973024": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/chief-operating-officer-quality-optum-health/34088/103481973024",
@@ -2506,7 +2514,8 @@
 "uhg-104040219392": {
 "url": "https://careers.unitedhealthgroup.com/job/plymouth/director-of-business-operations-remote/34088/104040219392",
 "firstSeen": "2026-12-01",
-"lastListed": "2026-12-02"
+"lastListed": "2026-12-02",
+"closed": "2026-12-02"
 },
 "uhg-104053681680": {
 "url": "https://careers.unitedhealthgroup.com/job/washington-d-c/vice-president-provider-product-go-to-market/34088/104053681680",
