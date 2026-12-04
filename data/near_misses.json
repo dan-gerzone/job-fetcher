@@ -1,5 +1,41 @@
 [
 {
+"company": "Agilent",
+"title": "Director, Automation Enablement",
+"why": "function",
+"locations": [
+"US-CA-Santa Clara"
+],
+"url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Director--Automation-Enablement_4040822"
+},
+{
+"company": "Agilent",
+"title": "Director, Services & Support",
+"why": "function",
+"locations": [
+"India-New Delhi"
+],
+"url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/India-New-Delhi/Director--Services---Support_4040979-1"
+},
+{
+"company": "Agilent",
+"title": "Director, Services & Support",
+"why": "function",
+"locations": [
+"India-Bangalore"
+],
+"url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/India-Bangalore/Director--Services---Support_4040980"
+},
+{
+"company": "Agilent",
+"title": "Service Delivery Director",
+"why": "function",
+"locations": [
+"US-WI-Remote Location"
+],
+"url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-WI-Remote-Location/Service-Delivery-Director_4039705"
+},
+{
 "company": "Alcon",
 "title": "Director, Business Technology Partner - NA MTO IT",
 "why": "function",
@@ -72,6 +108,42 @@
 "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Fort-Worth-Texas/Sr-Director--Customer-Service_R-2026-49807-1"
 },
 {
+"company": "Allina Health",
+"title": "Medical Program Director - Emergency Medical Services (Part Time - .2 FTE)",
+"why": "function",
+"locations": [
+"Allina Health Emergency Medical Services St Paul"
+],
+"url": "https://allina.wd5.myworkdayjobs.com/External/job/Allina-Health-Emergency-Medical-Services-St-Paul/Medical-Program-Director---Emergency-Medical-Services_R-0076591"
+},
+{
+"company": "Allina Health",
+"title": "Medical Program Director - Emergency Medical Services (Part Time - .2 FTE)",
+"why": "function",
+"locations": [
+"Allina Health Emergency Medical Services St Paul"
+],
+"url": "https://allina.wd5.myworkdayjobs.com/External/job/Allina-Health-Emergency-Medical-Services-St-Paul/Medical-Program-Director---Emergency-Medical-Services_R-0076590"
+},
+{
+"company": "Allina Health",
+"title": "Medical Program Director - Emergency Medical Services (Part Time - .2 FTE)",
+"why": "function",
+"locations": [
+"Allina Health Emergency Medical Services St Paul"
+],
+"url": "https://allina.wd5.myworkdayjobs.com/External/job/Allina-Health-Emergency-Medical-Services-St-Paul/Medical-Program-Director---Emergency-Medical-Services_R-0076584"
+},
+{
+"company": "ChristianaCare",
+"title": "Neurology Residency Program Director",
+"why": "function",
+"locations": [
+"Christiana Hospital"
+],
+"url": "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Christiana-Hospital/Neurology-Residency-Program-Director_JR87826"
+},
+{
 "company": "Gates Foundation",
 "title": "Deputy Director, Campaign Planning & Channels Management",
 "why": "function",
@@ -108,103 +180,58 @@
 "url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Seattle-WA/Director--Integrated-Development_B021820-1"
 },
 {
-"company": "Globus Medical",
-"title": "Director of Planning",
+"company": "Illumina",
+"title": "Director, IT, SAP & Enterprise Applications - Bengaluru",
 "why": "function",
 "locations": [
-"Audubon, PA"
+"India - Bengaluru - Manyata"
 ],
-"url": "https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Director-of-Planning_JR106521"
+"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/India---Bengaluru---Manyata/Director--IT--SAP---Enterprise-Applications---Bengaluru_42352-JOB"
 },
 {
-"company": "Globus Medical",
-"title": "Director of Reimbursment",
+"company": "Illumina",
+"title": "Director, Market Access \u2013 CMS Coverage & Reimbursement Policy",
 "why": "function",
 "locations": [
-"Audubon, PA"
+"US - Washington DC - Remote"
 ],
-"url": "https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Director-of-Reimbursment_JR108013"
+"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Washington-DC---Remote/Director--Market-Access---CMS-Coverage---Reimbursement-Policy_43687-JOB"
 },
 {
-"company": "Globus Medical",
-"title": "SVP, Operations",
+"company": "Illumina",
+"title": "Director, Market Access \u2013 Commercial Coverage & Reimbursement",
 "why": "function",
 "locations": [
-"Audubon, PA"
+"US - Remote"
 ],
-"url": "https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/SVP--Operations_JR107795"
+"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Remote/Director--Market-Access---Commercial-Coverage---Reimbursement_43686-JOB"
 },
 {
-"company": "ICF",
-"title": "Art Director (Future Opportunity)",
+"company": "Illumina",
+"title": "Head of R&D Portfolio & Project Management",
 "why": "function",
 "locations": [
-"Reston, VA"
+"US - California - San Diego"
 ],
-"url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Art-Director--Future-Opportunity-_R2601575"
+"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Senior-Director--R-D-Portfolio---Project-Management_42946-JOB-1"
 },
 {
-"company": "ICF",
-"title": "Director, Commercial Energy",
+"company": "Illumina",
+"title": "Senior Director, Embedded Hardware Systems",
 "why": "function",
 "locations": [
-"2 Locations"
+"US - California - San Diego"
 ],
-"url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Director--Commercial-Energy_R2603036-1"
+"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Senior-Director--Embedded-Systems_43843-JOB-1"
 },
 {
-"company": "ICF",
-"title": "Director, Energy Markets/Senior Director, Energy Markets",
+"company": "Illumina",
+"title": "Senior Director, HRBP",
 "why": "function",
 "locations": [
-"4 Locations"
+"US - California - San Diego"
 ],
-"url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Director--Senior-Director-Power-Markets_R2603742"
-},
-{
-"company": "ICF",
-"title": "Director, Program Management (Hybrid)",
-"why": "function",
-"locations": [
-"Washington, DC"
-],
-"url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Washington-DC/Director--Program-Management--Hybrid-_R2603867"
-},
-{
-"company": "ICF",
-"title": "Disaster Recovery Director, Housing and Community Development (REMOTE ROLE)",
-"why": "function",
-"locations": [
-"Reston, VA"
-],
-"url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Disaster-Recovery-Director--Housing-and-Community-Development--REMOTE-ROLE-_R2603829"
-},
-{
-"company": "ICF",
-"title": "Senior Project Director",
-"why": "function",
-"locations": [
-"Nationwide Remote Office (US99)"
-],
-"url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Nationwide-Remote-Office-US99/Senior-Project-Director_R2603240"
-},
-{
-"company": "ICF",
-"title": "Technology Director \u2014 Global Health (REMOTE ROLE)",
-"why": "function",
-"locations": [
-"2 Locations"
-],
-"url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Rockville-MD/Technology-Director---Global-Health--REMOTE-ROLE-_R2603383"
-},
-{
-"company": "ICF",
-"title": "Vice President, Treasurer (Hybrid - Reston, VA)",
-"why": "function",
-"locations": [
-"Washington, DC"
-],
-"url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Washington-DC/Vice-President--Treasurer_R2603238"
+"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Senior-Director--HRBP_43781-JOB"
 },
 {
 "company": "Insulet",
@@ -214,6 +241,78 @@
 "US - Massachusetts"
 ],
 "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Senior-Director--Emerging-Channels--Remote-_REQ-2026-19378"
+},
+{
+"company": "Integra LifeSciences",
+"title": "Director, Plant Manager",
+"why": "function",
+"locations": [
+"DE-BW-Rietheim Weilheim-405-Facility"
+],
+"url": "https://integralife.wd1.myworkdayjobs.com/Careers/job/DE-BW-Rietheim-Weilheim-405-Facility/Director--Plant-Manager_JR-6900"
+},
+{
+"company": "Integra LifeSciences",
+"title": "IT Director, Integrated Business Planning",
+"why": "function",
+"locations": [
+"US-NJ-Princeton-100-Headquarters"
+],
+"url": "https://integralife.wd1.myworkdayjobs.com/Careers/job/US-NJ-Princeton-100-Headquarters/IT-Director--Integrated-Business-Planning_JR-6937"
+},
+{
+"company": "Integra LifeSciences",
+"title": "Senior Director, Plant Manager",
+"why": "function",
+"locations": [
+"CH-xx-Le Locle-191-Facility"
+],
+"url": "https://integralife.wd1.myworkdayjobs.com/Careers/job/CH-xx-Le-Locle-191-Facility/Senior-Director--Plant-Manager_JR-6594"
+},
+{
+"company": "Integra LifeSciences",
+"title": "Senior Director, R&D Shared Services",
+"why": "function",
+"locations": [
+"US-NJ-Princeton-100-Headquarters"
+],
+"url": "https://integralife.wd1.myworkdayjobs.com/Careers/job/US-NJ-Princeton-100-Headquarters/Senior-Director--R-D-Shared-Services_JR-6862"
+},
+{
+"company": "Integra LifeSciences",
+"title": "Vice President, R&D Program Management",
+"why": "function",
+"locations": [
+"US-NJ-Princeton-100-Headquarters"
+],
+"url": "https://integralife.wd1.myworkdayjobs.com/Careers/job/US-NJ-Princeton-100-Headquarters/Vice-President--R-D-Program-Management_JR-6863"
+},
+{
+"company": "Marathon Health",
+"title": "Director Operations - Alaska",
+"why": "function",
+"locations": [
+"AK-Remote"
+],
+"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/AK-Remote/Director-Operations---Alaska_JR107166"
+},
+{
+"company": "Marathon Health",
+"title": "Lab Director - Claysburg & Altoona, PA",
+"why": "function",
+"locations": [
+"2 Locations"
+],
+"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Claysburg/Lab-Director---Claysburg---Altoona--PA_JR105621"
+},
+{
+"company": "Marathon Health",
+"title": "Vice President, Growth",
+"why": "function",
+"locations": [
+"PA-Remote"
+],
+"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Remote/Vice-President--Growth_JR109175"
 },
 {
 "company": "Merit Medical",
@@ -243,94 +342,31 @@
 "url": "https://oneoncology.wd1.myworkdayjobs.com/OneOncology/job/United-States/Director--RCM---Urology_R-0000027305"
 },
 {
-"company": "Smith+Nephew",
-"title": "Director of Operational Excellence",
+"company": "PATH",
+"title": "Head of Philanthropy",
 "why": "function",
 "locations": [
-"2 Locations"
+"3 Locations"
 ],
-"url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/UK---Hull-Manufacturing/Director-of-Operational-Excellence_R91818"
+"url": "https://path.wd1.myworkdayjobs.com/External/job/United-States-Remote-California/Head-of-Philanthropy_JR2688"
 },
 {
-"company": "Smith+Nephew",
-"title": "Director, Change Management Lead",
+"company": "PATH",
+"title": "Project Director, Project Lead and Senior Technical Assistance Advisor to the CCSR, Delivery Unit",
 "why": "function",
 "locations": [
-"US - Field"
+"DRC, Kinshasa Country Program Office"
 ],
-"url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Field/Director--Change-Management-Lead_R93106"
+"url": "https://path.wd1.myworkdayjobs.com/External/job/DRC-Kinshasa-Country-Program-Office/Project-Director--Project-Lead-and-Senior-Technical-Assistance-Advisor-to-the-CCSR--Project-Delivery-Unit_JR2979"
 },
 {
-"company": "Smith+Nephew",
-"title": "Director, Commercial Excellence",
+"company": "RAND",
+"title": "Director, China Research Center, and Distinguished Tang Chair in China Research",
 "why": "function",
 "locations": [
-"JPN - Tokyo"
+"3 Locations"
 ],
-"url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/JPN---Tokyo/Director--Commercial-Excellence_R92453"
-},
-{
-"company": "Smith+Nephew",
-"title": "Director, Continuous Improvement Business Partner",
-"why": "function",
-"locations": [
-"US - Field"
-],
-"url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Field/Director--SNOS-Business-Partner_R93078"
-},
-{
-"company": "Smith+Nephew",
-"title": "Director, Market Acess",
-"why": "function",
-"locations": [
-"JPN - Tokyo"
-],
-"url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/JPN---Tokyo/Director--Market-Acess_R93201"
-},
-{
-"company": "Smith+Nephew",
-"title": "Head of ENT R&D",
-"why": "function",
-"locations": [
-"Austin, TX"
-],
-"url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Austin-TX/Head-of-ENT-R-D_R92992"
-},
-{
-"company": "Smith+Nephew",
-"title": "Head of LEAF Development",
-"why": "function",
-"locations": [
-"Andover, MA"
-],
-"url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Head-of-LEAF-Development_R93015"
-},
-{
-"company": "Smith+Nephew",
-"title": "IT Director, BRM Customer Care",
-"why": "function",
-"locations": [
-"Andover, MA"
-],
-"url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/IT-Director--BRM-Customer-Care_R92674"
-},
-{
-"company": "Smith+Nephew",
-"title": "Senior Director, Biologics R&D",
-"why": "function",
-"locations": [
-"US - Columbia MD"
-],
-"url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Columbia-MD/Senior-Director--Biologics-R-D_R93227-1"
-},
-{
-"company": "Smith+Nephew",
-"title": "Senior Director, Wound Biologics R&D",
-"why": "function",
-"locations": [
-"Fort Worth"
-],
-"url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Fort-Worth/Senior-Director--Wound-Biologics-R-D_R92951"
+"url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Director--China-Research-Center--and-Distinguished-Chair-in-China-Research_R3568"
 },
 {
 "company": "Tandem Diabetes Care",
@@ -342,49 +378,76 @@
 "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/Remote-US/VP--Global-Fulfillment---Logistics_JR101647"
 },
 {
-"company": "ZOLL Medical",
-"title": "Director of Customer Support",
+"company": "Tempus",
+"title": "Account Vice President",
 "why": "function",
 "locations": [
-"Atlanta, GA"
+"4 Locations"
 ],
-"url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Atlanta-GA/Director-of-Customer-Support_R20581"
+"url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---Illinois/Area-Vice-President--Biotech_JR202600352"
 },
 {
-"company": "ZOLL Medical",
-"title": "Director, Global Planning and SIOP",
+"company": "Tempus",
+"title": "Director, Customer Operations",
 "why": "function",
 "locations": [
-"Chelmsford, MA"
+"Chicago"
 ],
-"url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Chelmsford-MA/Director--Global-Planning-and-SIOP_R20635"
+"url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Director--Customer-Operations_JR202601259"
 },
 {
-"company": "ZOLL Medical",
-"title": "Director, North America Distribution and Logistics",
+"company": "Tempus",
+"title": "Enterprise Solutions Director, Southern California",
 "why": "function",
 "locations": [
-"US MA Wilmington"
+"Remote - California"
 ],
-"url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-MA-Wilmington/Director--North-America-Distribution-and-Logistics_R20830"
+"url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---California/Enterprise-Solutions-Director--Southern-California_JR202601038"
 },
 {
-"company": "ZOLL Medical",
-"title": "Professional Relations Director - West Coast",
+"company": "Tempus",
+"title": "Enterprise Solutions Director, Veteran Affairs",
 "why": "function",
 "locations": [
-"10 Locations"
+"3 Locations"
 ],
-"url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Phoenix-AZ/Professional-Relations-Director---West-Coast_R20131"
+"url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---Illinois/Enterprise-Solutions-Director--Veteran-Affairs_JR202600983"
+},
+{
+"company": "Tempus",
+"title": "Senior Vice President, Medical Affairs",
+"why": "function",
+"locations": [
+"Remote - New York"
+],
+"url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---New-York/Senior-Vice-President--Medical-Affairs_JR202600673"
+},
+{
+"company": "Terumo",
+"title": "Commercial Operations Director",
+"why": "function",
+"locations": [
+"Bangkok"
+],
+"url": "https://terumo.wd3.myworkdayjobs.com/External/job/Bangkok/Commercial-Operations-Director_R00000689"
+},
+{
+"company": "Agilent",
+"title": "Director, IP Strategy & Technology Intelligence",
+"why": "location",
+"locations": [
+"US-CA-Santa Clara"
+],
+"url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Director--IP-Strategy---Technology-Intelligence_4040632"
 },
 {
 "company": "Alcon",
-"title": "Sr. Director, Quality Leadership (QLT)",
+"title": "Director, Strategic Sourcing - Corporate Services",
 "why": "location",
 "locations": [
-"Johns Creek, Georgia"
+"Fort Worth - Main"
 ],
-"url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Johns-Creek-Georgia/Sr-Director--Quality-Leadership-Team--QLT-_R-2026-45382-1"
+"url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Fort-Worth---Main/Director--Strategic-Sourcing---Corporate-Services_R-2026-49962-1"
 },
 {
 "company": "American Hospital Association",
@@ -403,16 +466,6 @@
 "Boston"
 ],
 "url": "https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Boston/Director--Government-Legislative-Affairs_R08761"
-},
-{
-"company": "Blue Cross Blue Shield of Massachusetts",
-"title": "Vice President, Enterprise Risk Management",
-"why": "location",
-"locations": [
-"Boston",
-"Hingham"
-],
-"url": "https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Boston/Vice-President--Enterprise-Risk-Management_R09069-1"
 },
 {
 "company": "Cambia Health Solutions",
@@ -477,34 +530,13 @@
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712"
 },
 {
-"company": "Globus Medical",
-"title": "Director, Product Development",
+"company": "Illumina",
+"title": "Director, Bioinformatics \u2013 DRAGEN Array",
 "why": "location",
 "locations": [
-"Methuen, MA"
+"US - California - San Diego"
 ],
-"url": "https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Methuen-MA/Senior-Director--Product-Development_JR107461"
-},
-{
-"company": "ICF",
-"title": "Consulting Director - Policy Research and Evaluation",
-"why": "location",
-"locations": [
-"London (GB80)",
-"Leeds, UK (GB84)",
-"Plymouth, UK (GB83)",
-"Birmingham (GB82)"
-],
-"url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/London-GB80/Consulting-Director---Policy-Research-and-Evaluation_R2603892"
-},
-{
-"company": "ICF",
-"title": "Director, Digital Growth",
-"why": "location",
-"locations": [
-"Reston, VA"
-],
-"url": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/Partner--Digital-Client-Services_R2603080"
+"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Director--Bioinformatics---DRAGEN-Array_43874-JOB"
 },
 {
 "company": "Insulet",
@@ -527,33 +559,33 @@
 },
 {
 "company": "Insulet",
-"title": "Regional Director, Strategic Market Access Accounts - West (Field Based)",
-"why": "location",
-"locations": [
-"US - California",
-"US - Idaho",
-"US - Nevada",
-"US - Oregon"
-],
-"url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---California/Regional-Account-Director---West--Field-Based-_REQ-2026-18650"
-},
-{
-"company": "Insulet",
-"title": "Senior Director, Applied AI - Hybrid (Acton, MA)",
-"why": "location",
-"locations": [
-"Acton, Massachusetts"
-],
-"url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Senior-Director--Applied-AI---Hybrid--Acton--MA-_REQ-2026-18374-1"
-},
-{
-"company": "Insulet",
 "title": "Senior Director, Post-Market Reporting (Hybrid - Acton, MA)",
 "why": "location",
 "locations": [
 "US - Massachusetts (Acton - Office)"
 ],
 "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts-Acton---Office/Senior-Director--Post-Market-Surveillance--Hybrid---Acton--MA-_REQ-2026-18826"
+},
+{
+"company": "Integra LifeSciences",
+"title": "Director, Site Quality",
+"why": "location",
+"locations": [
+"US-MA-Braintree-220-Facility"
+],
+"url": "https://integralife.wd1.myworkdayjobs.com/Careers/job/US-MA-Braintree-220-Facility/Director--Site-Quality_JR-6959"
+},
+{
+"company": "Integra LifeSciences",
+"title": "Vice President, Corporate Quality Systems",
+"why": "location",
+"locations": [
+"US-NJ-Princeton-100-Headquarters",
+"US-MA-Braintree-220-Facility",
+"US-MA-Mansfield-190-Facility",
+"US-MD-Columbia-NA-Facility"
+],
+"url": "https://integralife.wd1.myworkdayjobs.com/Careers/job/US-NJ-Princeton-100-Headquarters/Vice-President--Corporate-Quality-Systems_JR-6493"
 },
 {
 "company": "ModMed",
@@ -574,22 +606,13 @@
 "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332"
 },
 {
-"company": "OneOncology",
-"title": "Sr. Director, Enterprise AI",
+"company": "PATH",
+"title": "Project Director \u2013 Integrated Innovation Highway (IIH)",
 "why": "location",
 "locations": [
-"Nashville, TN"
+"Ethiopia, Addis Ababa Country Program Office"
 ],
-"url": "https://oneoncology.wd1.myworkdayjobs.com/OneOncology/job/Nashville-TN/Sr-Director--Enterprise-AI_R-0000025775-1"
-},
-{
-"company": "Point32Health",
-"title": "Director, Affordability",
-"why": "location",
-"locations": [
-"Canton, MA"
-],
-"url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Canton-MA/Director--Affordability_R9597"
+"url": "https://path.wd1.myworkdayjobs.com/External/job/Ethiopia-Addis-Ababa-Country-Program-Office/Project-Director---Integrated-Innovation-Highway--IIH-_JR2869"
 },
 {
 "company": "Point32Health",
@@ -602,24 +625,6 @@
 },
 {
 "company": "Prime Therapeutics",
-"title": "Director Client Financial Strategy - Remote",
-"why": "location",
-"locations": [
-"Home"
-],
-"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Director-Client-Financial-Strategy---Remote_R-17526"
-},
-{
-"company": "Prime Therapeutics",
-"title": "Director of Enterprise Integration - Remote",
-"why": "location",
-"locations": [
-"Home"
-],
-"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Director-of-Enterprise-Integration---Remote_R-17481"
-},
-{
-"company": "Prime Therapeutics",
 "title": "Director, Clinical Strategy and Integrated Specialty Solutions - Remote",
 "why": "location",
 "locations": [
@@ -628,94 +633,31 @@
 "url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Specialty-Clinical-Program-Director_R-17502"
 },
 {
-"company": "Prime Therapeutics",
-"title": "Sr Director Analytics - REMOTE",
+"company": "Progyny",
+"title": "Senior Director, Product & Member Journey Analytics",
 "why": "location",
 "locations": [
-"Home"
+"New York, New York"
 ],
-"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Sr-Director-Analytics---REMOTE_R-17606"
+"url": "https://progyny.wd5.myworkdayjobs.com/progyny/job/New-York-New-York/Senior-Director--Product---Member-Journey-Analytics_JR101171"
 },
 {
-"company": "Robert Wood Johnson Foundation",
-"title": "Managing Director, Healthy Children and Families",
+"company": "RAND",
+"title": "Deputy Executive Director of the Commission on National Defense Strategy",
 "why": "location",
 "locations": [
-"Princeton, NJ"
+"Washington, DC (DC Metro Area)"
 ],
-"url": "https://rwjf.wd1.myworkdayjobs.com/RWJF/job/Princeton-NJ/Managing-Director--Healthy-Children-and-Families_R994"
+"url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Deputy-Executive-Director-of-the-Commission-on-National-Defense-Strategy_R3698"
 },
 {
-"company": "Robert Wood Johnson Foundation",
-"title": "Senior Director, Strategy Alignment",
+"company": "Tempus",
+"title": "Manager, Head of Diagnostics, Tradeshow & Conference Strategy",
 "why": "location",
 "locations": [
-"Princeton, NJ"
+"Chicago"
 ],
-"url": "https://rwjf.wd1.myworkdayjobs.com/RWJF/job/Princeton-NJ/Senior-Director--Strategy-Alignment_R995"
-},
-{
-"company": "SCAN Health Plan",
-"title": "Director Market Performance",
-"why": "location",
-"locations": [
-"Long Beach, CA"
-],
-"url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Director-Market-Performance_JR3624"
-},
-{
-"company": "SCAN Health Plan",
-"title": "Director, Forward-Deployed AI Transformation",
-"why": "location",
-"locations": [
-"Long Beach Office 3800"
-],
-"url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-Office-3800/Director--Forward-Deployed-AI-Transformation_JR3220"
-},
-{
-"company": "SCAN Health Plan",
-"title": "Director, Value Based Care Network & Operations Strategy",
-"why": "location",
-"locations": [
-"Long Beach, CA"
-],
-"url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Director--Value-Based-Care-Network---Operations-Strategy_JR3666"
-},
-{
-"company": "SCAN Health Plan",
-"title": "Director, Value Based Care Partner Success",
-"why": "location",
-"locations": [
-"Long Beach, CA"
-],
-"url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Director--Value-Based-Care-Partner-Success_JR3664"
-},
-{
-"company": "SCAN Health Plan",
-"title": "Senior Director, Vendor Management",
-"why": "location",
-"locations": [
-"Long Beach Office 3800"
-],
-"url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-Office-3800/Senior-Director--Vendor-Management_JR3865"
-},
-{
-"company": "Smith+Nephew",
-"title": "Sr. Director Global Distribution Network Planning",
-"why": "location",
-"locations": [
-"US - Field"
-],
-"url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Field/Sr-Director-Global-Distribution-Network-Planning_R92746"
-},
-{
-"company": "Tegria",
-"title": "Director, Payer",
-"why": "location",
-"locations": [
-"California"
-],
-"url": "https://tegria.wd12.myworkdayjobs.com/EXT/job/California/Director--Payer_JR861"
+"url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Head-of-Data---Apps-Tradeshow---Conference-Strategy--Manager_JR202601288"
 },
 {
 "company": "The Joint Commission",
@@ -728,11 +670,40 @@
 },
 {
 "company": "Veradigm",
+"title": "Director Product Management - Care Coordination",
+"why": "location",
+"locations": [
+"Raleigh, NC"
+],
+"url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director-Product-Management---Care-Coordination_JR10760"
+},
+{
+"company": "Veradigm",
 "title": "Director, RCS Solutions",
 "why": "location",
 "locations": [
 "Raleigh, NC"
 ],
 "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director--RCS-Solutions_JR11157"
+},
+{
+"company": "Waystar",
+"title": "VP, Business Analytics",
+"why": "location",
+"locations": [
+"Atlanta, GA",
+"Louisville, KY",
+"Lehi, UT"
+],
+"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Business-Analytics_R3441"
+},
+{
+"company": "Waystar",
+"title": "VP, Health Systems",
+"why": "location",
+"locations": [
+"Atlanta, GA"
+],
+"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Health-Systems_R3445"
 }
 ]
