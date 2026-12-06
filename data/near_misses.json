@@ -324,42 +324,6 @@
 "url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Med-Grp-525-W-Brown-Rd-Suite-9/Senior-Director--Division-Operations_R4460381"
 },
 {
-"company": "Gates Foundation",
-"title": "Deputy Director, Campaign Planning & Channels Management",
-"why": "function",
-"locations": [
-"Seattle, WA"
-],
-"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Seattle-WA/Deputy-Director--Campaign-Planning---Channels-Management_B021811-1"
-},
-{
-"company": "Gates Foundation",
-"title": "Deputy Director, Family Health",
-"why": "function",
-"locations": [
-"New Delhi, India"
-],
-"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/New-Delhi-India/Deputy-Director--Family-Health_B021858"
-},
-{
-"company": "Gates Foundation",
-"title": "Deputy Director, Solutions, K-12",
-"why": "function",
-"locations": [
-"Seattle, WA"
-],
-"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Seattle-WA/Deputy-Director--Solutions--K-12_B021836-2"
-},
-{
-"company": "Gates Foundation",
-"title": "Director, Integrated Development",
-"why": "function",
-"locations": [
-"Seattle, WA"
-],
-"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Seattle-WA/Director--Integrated-Development_B021820-1"
-},
-{
 "company": "Intermountain Health",
 "title": "Chief Academic Officer",
 "why": "function",
@@ -396,13 +360,40 @@
 "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Saint-Joseph-Hospital/Practice-Director_R189575"
 },
 {
-"company": "Merit Medical",
-"title": "Director, Shared Services",
+"company": "Marathon Health",
+"title": "Director Operations - Alaska",
 "why": "function",
 "locations": [
-"South Jordan, UT"
+"AK-Remote"
 ],
-"url": "https://merit.wd503.myworkdayjobs.com/Merit/job/South-Jordan-UT/Director--Shared-Services_JR118040"
+"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/AK-Remote/Director-Operations---Alaska_JR107166"
+},
+{
+"company": "Marathon Health",
+"title": "Lab Director - Claysburg & Altoona, PA",
+"why": "function",
+"locations": [
+"2 Locations"
+],
+"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Claysburg/Lab-Director---Claysburg---Altoona--PA_JR105621"
+},
+{
+"company": "Marathon Health",
+"title": "Vice President, Growth",
+"why": "function",
+"locations": [
+"PA-Remote"
+],
+"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Remote/Vice-President--Growth_JR109175"
+},
+{
+"company": "RAND",
+"title": "Director, China Research Center, and Distinguished Tang Chair in China Research",
+"why": "function",
+"locations": [
+"3 Locations"
+],
+"url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Director--China-Research-Center--and-Distinguished-Chair-in-China-Research_R3568"
 },
 {
 "company": "AdventHealth",
@@ -486,6 +477,34 @@
 "url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Health-Corp-Phoenix-at-The-Bond-3200-E-Camelback-Rd/VP--Government-Health-Programs--Banner-Plans---Networks_R4453396"
 },
 {
+"company": "Blue Cross Blue Shield Association",
+"title": "Federal Affairs Director",
+"why": "location",
+"locations": [
+"US DC 9th St NW"
+],
+"url": "https://bcbsa.wd1.myworkdayjobs.com/Careers/job/US-DC-9th-St-NW/Federal-Affairs-Director_JR5959"
+},
+{
+"company": "Blue Cross Blue Shield of Massachusetts",
+"title": "Director, Government Legislative Affairs",
+"why": "location",
+"locations": [
+"Boston"
+],
+"url": "https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Boston/Director--Government-Legislative-Affairs_R08761"
+},
+{
+"company": "Blue Cross Blue Shield of Massachusetts",
+"title": "Vice President, Enterprise Risk Management",
+"why": "location",
+"locations": [
+"Boston",
+"Hingham"
+],
+"url": "https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Boston/Vice-President--Enterprise-Risk-Management_R09069-1"
+},
+{
 "company": "Cambia Health Solutions",
 "title": "Vice President Stars Performance",
 "why": "location",
@@ -548,16 +567,6 @@
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712"
 },
 {
-"company": "Gates Foundation",
-"title": "Deputy Director, Decision-making, Intelligence and Performance (DIP)",
-"why": "location",
-"locations": [
-"Seattle, WA",
-"Washington, DC"
-],
-"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Seattle-WA/Deputy-Director--Decision-making--Intelligence-and-Performance--DIP-_B021885-1"
-},
-{
 "company": "Intermountain Health",
 "title": "Director of Quality - Select Health",
 "why": "location",
@@ -588,40 +597,22 @@
 "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332"
 },
 {
-"company": "Prime Therapeutics",
-"title": "Director Client Financial Strategy - Remote",
+"company": "Progyny",
+"title": "Senior Director, Product & Member Journey Analytics",
 "why": "location",
 "locations": [
-"Home"
+"New York, New York"
 ],
-"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Director-Client-Financial-Strategy---Remote_R-17526"
+"url": "https://progyny.wd5.myworkdayjobs.com/progyny/job/New-York-New-York/Senior-Director--Product---Member-Journey-Analytics_JR101171"
 },
 {
-"company": "Prime Therapeutics",
-"title": "Director of Enterprise Integration - Remote",
+"company": "RAND",
+"title": "Deputy Executive Director of the Commission on National Defense Strategy",
 "why": "location",
 "locations": [
-"Home"
+"Washington, DC (DC Metro Area)"
 ],
-"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Director-of-Enterprise-Integration---Remote_R-17481"
-},
-{
-"company": "Prime Therapeutics",
-"title": "Director, Clinical Strategy and Integrated Specialty Solutions - Remote",
-"why": "location",
-"locations": [
-"Home"
-],
-"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Specialty-Clinical-Program-Director_R-17502"
-},
-{
-"company": "Prime Therapeutics",
-"title": "Sr Director Analytics - REMOTE",
-"why": "location",
-"locations": [
-"Home"
-],
-"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Sr-Director-Analytics---REMOTE_R-17606"
+"url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Deputy-Executive-Director-of-the-Commission-on-National-Defense-Strategy_R3698"
 },
 {
 "company": "SCAN Health Plan",
@@ -703,5 +694,25 @@
 "Raleigh, NC"
 ],
 "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director--RCS-Solutions_JR11157"
+},
+{
+"company": "Waystar",
+"title": "VP, Business Analytics",
+"why": "location",
+"locations": [
+"Atlanta, GA",
+"Louisville, KY",
+"Lehi, UT"
+],
+"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Business-Analytics_R3441"
+},
+{
+"company": "Waystar",
+"title": "VP, Health Systems",
+"why": "location",
+"locations": [
+"Atlanta, GA"
+],
+"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Health-Systems_R3445"
 }
 ]
