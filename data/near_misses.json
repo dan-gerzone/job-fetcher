@@ -118,6 +118,15 @@
 },
 {
 "company": "AdventHealth",
+"title": "Division Director Case Investigations and Management",
+"why": "function",
+"locations": [
+"ADVENTHEALTH ORLANDO"
+],
+"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-ORLANDO/Division-Director-Case-Investigations-and-Management_R-0393032"
+},
+{
+"company": "AdventHealth",
 "title": "Emergency Department Director",
 "why": "function",
 "locations": [
@@ -127,12 +136,21 @@
 },
 {
 "company": "AdventHealth",
-"title": "Ex. Director Service Line",
+"title": "Ex. Director Heart and Vascular Service Line",
 "why": "function",
 "locations": [
 "ADVENTHEALTH 6061 S WILLOW"
 ],
 "url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-6061-S-WILLOW/Ex-Director-Service-Line_R-0419157"
+},
+{
+"company": "AdventHealth",
+"title": "Ex. Director Neurosciences Service Line",
+"why": "function",
+"locations": [
+"ADVENTHEALTH 6061 S WILLOW"
+],
+"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-6061-S-WILLOW/Ex-Director-Neurosciences-Service-Line_R-0420152-1"
 },
 {
 "company": "AdventHealth",
@@ -298,15 +316,6 @@
 },
 {
 "company": "Banner Health",
-"title": "Practice Operations Director",
-"why": "function",
-"locations": [
-"Banner MD Anderson Cancer Center (2946 E Gateway Dr)"
-],
-"url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-MD-Anderson-Cancer-Center-2946-E-Gateway-Dr/Practice-Operations-Director_R4461803"
-},
-{
-"company": "Banner Health",
 "title": "Senior Director, Division Operations",
 "why": "function",
 "locations": [
@@ -315,94 +324,58 @@
 "url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Med-Grp-525-W-Brown-Rd-Suite-9/Senior-Director--Division-Operations_R4460381"
 },
 {
-"company": "Dexcom",
-"title": "Director of Sensor Research",
+"company": "Illumina",
+"title": "Director, IT, SAP & Enterprise Applications - Bengaluru",
 "why": "function",
 "locations": [
-"San Diego, California"
+"India - Bengaluru - Manyata"
 ],
-"url": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/San-Diego-California/Director-of-Sensor-Research_JR119158"
+"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/India---Bengaluru---Manyata/Director--IT--SAP---Enterprise-Applications---Bengaluru_42352-JOB"
 },
 {
-"company": "Dexcom",
-"title": "Director of Technical Program Management - Stelo",
+"company": "Illumina",
+"title": "Director, Market Access \u2013 CMS Coverage & Reimbursement Policy",
 "why": "function",
 "locations": [
-"San Diego, California"
+"US - Washington DC - Remote"
 ],
-"url": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/San-Diego-California/Director-of-Technical-Program-Management---Stelo_JR121991"
+"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Washington-DC---Remote/Director--Market-Access---CMS-Coverage---Reimbursement-Policy_43687-JOB"
 },
 {
-"company": "Dexcom",
-"title": "Director, Business Program Management Office",
+"company": "Illumina",
+"title": "Director, Market Access \u2013 Commercial Coverage & Reimbursement",
 "why": "function",
 "locations": [
-"Taguig, Philippines"
+"US - Remote"
 ],
-"url": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Taguig-Philippines/Director--Business-Program-Management-Office_JR120662"
+"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Remote/Director--Market-Access---Commercial-Coverage---Reimbursement_43686-JOB"
 },
 {
-"company": "Gates Foundation",
-"title": "Deputy Director, Assurance",
+"company": "Illumina",
+"title": "Head of R&D Portfolio & Project Management",
 "why": "function",
 "locations": [
-"Seattle, WA"
+"US - California - San Diego"
 ],
-"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Seattle-WA/Deputy-Director--Audit---Risk-Management_B021907"
+"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Senior-Director--R-D-Portfolio---Project-Management_42946-JOB-1"
 },
 {
-"company": "Gates Foundation",
-"title": "Deputy Director, Campaign Planning & Channels Management",
+"company": "Illumina",
+"title": "Senior Director, Embedded Hardware Systems",
 "why": "function",
 "locations": [
-"Seattle, WA"
+"US - California - San Diego"
 ],
-"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Seattle-WA/Deputy-Director--Campaign-Planning---Channels-Management_B021811-1"
+"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Senior-Director--Embedded-Systems_43843-JOB-1"
 },
 {
-"company": "Gates Foundation",
-"title": "Deputy Director, Family Health",
+"company": "Illumina",
+"title": "Senior Director, HRBP",
 "why": "function",
 "locations": [
-"New Delhi, India"
+"US - California - San Diego"
 ],
-"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/New-Delhi-India/Deputy-Director--Family-Health_B021858"
-},
-{
-"company": "Gates Foundation",
-"title": "Deputy Director, Solutions, K-12",
-"why": "function",
-"locations": [
-"Seattle, WA"
-],
-"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Seattle-WA/Deputy-Director--Solutions--K-12_B021836-2"
-},
-{
-"company": "Gates Foundation",
-"title": "Director, Integrated Development",
-"why": "function",
-"locations": [
-"Seattle, WA"
-],
-"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Seattle-WA/Director--Integrated-Development_B021820-1"
-},
-{
-"company": "Insulet",
-"title": "Senior Director, Design Assurance - Hardware & Systems (Hybrid - Acton, MA)",
-"why": "function",
-"locations": [
-"Acton, Massachusetts"
-],
-"url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Senior-Director--Design-Assurance---Hardware---Systems--Hybrid---Acton--MA-_REQ-2026-19145"
-},
-{
-"company": "Insulet",
-"title": "Senior Director, Emerging Channels (Remote)",
-"why": "function",
-"locations": [
-"US - Massachusetts"
-],
-"url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Senior-Director--Emerging-Channels--Remote-_REQ-2026-19378"
+"url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Senior-Director--HRBP_43781-JOB"
 },
 {
 "company": "Intermountain Health",
@@ -441,33 +414,6 @@
 "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Saint-Joseph-Hospital/Practice-Director_R189575"
 },
 {
-"company": "Marathon Health",
-"title": "Director Operations - Alaska",
-"why": "function",
-"locations": [
-"AK-Remote"
-],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/AK-Remote/Director-Operations---Alaska_JR107166"
-},
-{
-"company": "Marathon Health",
-"title": "Lab Director - Claysburg & Altoona, PA",
-"why": "function",
-"locations": [
-"2 Locations"
-],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Claysburg/Lab-Director---Claysburg---Altoona--PA_JR105621"
-},
-{
-"company": "Marathon Health",
-"title": "Vice President, Growth",
-"why": "function",
-"locations": [
-"PA-Remote"
-],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Remote/Vice-President--Growth_JR109175"
-},
-{
 "company": "Merit Medical",
 "title": "Director, Shared Services",
 "why": "function",
@@ -477,67 +423,22 @@
 "url": "https://merit.wd503.myworkdayjobs.com/Merit/job/South-Jordan-UT/Director--Shared-Services_JR118040"
 },
 {
-"company": "PATH",
-"title": "Head of Philanthropy",
+"company": "OneOncology",
+"title": "Director, Phase I Program Development",
 "why": "function",
 "locations": [
-"3 Locations"
+"United States"
 ],
-"url": "https://path.wd1.myworkdayjobs.com/External/job/United-States-Remote-California/Head-of-Philanthropy_JR2688"
+"url": "https://oneoncology.wd1.myworkdayjobs.com/OneOncology/job/United-States/Director--Phase-I-Program-Development_R-0000025753"
 },
 {
-"company": "PATH",
-"title": "Project Director, Project Lead and Senior Technical Assistance Advisor to the CCSR, Delivery Unit",
+"company": "OneOncology",
+"title": "Director, RCM - Urology",
 "why": "function",
 "locations": [
-"DRC, Kinshasa Country Program Office"
+"United States"
 ],
-"url": "https://path.wd1.myworkdayjobs.com/External/job/DRC-Kinshasa-Country-Program-Office/Project-Director--Project-Lead-and-Senior-Technical-Assistance-Advisor-to-the-CCSR--Project-Delivery-Unit_JR2979"
-},
-{
-"company": "RAND",
-"title": "Director, China Research Center, and Distinguished Tang Chair in China Research",
-"why": "function",
-"locations": [
-"3 Locations"
-],
-"url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Director--China-Research-Center--and-Distinguished-Chair-in-China-Research_R3568"
-},
-{
-"company": "Tempus",
-"title": "Account Vice President",
-"why": "function",
-"locations": [
-"4 Locations"
-],
-"url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---Illinois/Area-Vice-President--Biotech_JR202600352"
-},
-{
-"company": "Tempus",
-"title": "Enterprise Solutions Director, Southern California",
-"why": "function",
-"locations": [
-"Remote - California"
-],
-"url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---California/Enterprise-Solutions-Director--Southern-California_JR202601038"
-},
-{
-"company": "Tempus",
-"title": "Enterprise Solutions Director, Veteran Affairs",
-"why": "function",
-"locations": [
-"3 Locations"
-],
-"url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---Illinois/Enterprise-Solutions-Director--Veteran-Affairs_JR202600983"
-},
-{
-"company": "Tempus",
-"title": "Senior Vice President, Medical Affairs",
-"why": "function",
-"locations": [
-"Remote - New York"
-],
-"url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---New-York/Senior-Vice-President--Medical-Affairs_JR202600673"
+"url": "https://oneoncology.wd1.myworkdayjobs.com/OneOncology/job/United-States/Director--RCM---Urology_R-0000027305"
 },
 {
 "company": "AdventHealth",
@@ -547,6 +448,15 @@
 "ADVENTHEALTH HEADQUARTERS"
 ],
 "url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-HEADQUARTERS/Chief-Data-and-Insights-Officer_R-0409460-1"
+},
+{
+"company": "AdventHealth",
+"title": "Ex.Director Strategy and Growth",
+"why": "location",
+"locations": [
+"ADVENTHEALTH 6061 S WILLOW"
+],
+"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-6061-S-WILLOW/ExDirector-Strategy-and-Growth_R-0419164"
 },
 {
 "company": "AdventHealth",
@@ -637,40 +547,9 @@
 "title": "Associate Executive Director",
 "why": "location",
 "locations": [
-"Natick, MA"
-],
-"url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/Natick-MA/Associate-Executive-Director_JR100697"
-},
-{
-"company": "Cystic Fibrosis Foundation",
-"title": "Associate Executive Director",
-"why": "location",
-"locations": [
 "Atlanta, GA"
 ],
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/Atlanta-GA/Associate-Executive-Director_JR100686"
-},
-{
-"company": "Cystic Fibrosis Foundation",
-"title": "Executive Director",
-"why": "location",
-"locations": [
-"Greater New York - Westchester",
-"Melville, NY",
-"Greater New York - Long Island"
-],
-"url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/Greater-New-York---Westchester/Executive-Director_JR100716"
-},
-{
-"company": "Cystic Fibrosis Foundation",
-"title": "Executive Director",
-"why": "location",
-"locations": [
-"Palm Beach, FL",
-"West Palm Beach, FL",
-"Fort Lauderdale, FL"
-],
-"url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/Palm-Beach-FL/Executive-Director_JR100702"
 },
 {
 "company": "Cystic Fibrosis Foundation",
@@ -681,73 +560,6 @@
 "Palm Beach, FL"
 ],
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712"
-},
-{
-"company": "Dexcom",
-"title": "Director - Early Innovation & Ventures",
-"why": "location",
-"locations": [
-"San Diego, California"
-],
-"url": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/San-Diego-California/Director-of-Engineering_JR121873"
-},
-{
-"company": "Dexcom",
-"title": "Sr Director Product Management - Provider Experience & Solutions",
-"why": "location",
-"locations": [
-"San Diego, California"
-],
-"url": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/San-Diego-California/Sr-Director-Product-Management---Provider-Experience---Solutions_JR121859"
-},
-{
-"company": "Insulet",
-"title": "Director, Quality Operations",
-"why": "location",
-"locations": [
-"Gelang Patah, Johor"
-],
-"url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Gelang-Patah-Johor/Director--Quality-Operations_REQ-2026-17995"
-},
-{
-"company": "Insulet",
-"title": "Group Product Manager, Digital Customer Experience - Acton, MA or San Diego, CA (Hybrid)",
-"why": "location",
-"locations": [
-"Acton, Massachusetts",
-"San Diego, California"
-],
-"url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Group-Product-Manager--Digital-Customer-Experience---Acton--MA-or-San-Diego--CA--Hybrid-_REQ-2026-18952"
-},
-{
-"company": "Insulet",
-"title": "Regional Director, Strategic Market Access Accounts - West (Field Based)",
-"why": "location",
-"locations": [
-"US - California",
-"US - Idaho",
-"US - Nevada",
-"US - Oregon"
-],
-"url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---California/Regional-Account-Director---West--Field-Based-_REQ-2026-18650"
-},
-{
-"company": "Insulet",
-"title": "Senior Director, Applied AI - Hybrid (Acton, MA)",
-"why": "location",
-"locations": [
-"Acton, Massachusetts"
-],
-"url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Senior-Director--Applied-AI---Hybrid--Acton--MA-_REQ-2026-18374-1"
-},
-{
-"company": "Insulet",
-"title": "Senior Director, Post-Market Reporting (Hybrid - Acton, MA)",
-"why": "location",
-"locations": [
-"US - Massachusetts (Acton - Office)"
-],
-"url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts-Acton---Office/Senior-Director--Post-Market-Surveillance--Hybrid---Acton--MA-_REQ-2026-18826"
 },
 {
 "company": "Intermountain Health",
@@ -780,31 +592,22 @@
 "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332"
 },
 {
-"company": "PATH",
-"title": "Project Director \u2013 Integrated Innovation Highway (IIH)",
+"company": "OneOncology",
+"title": "Sr. Director, Enterprise AI",
 "why": "location",
 "locations": [
-"Ethiopia, Addis Ababa Country Program Office"
+"Nashville, TN"
 ],
-"url": "https://path.wd1.myworkdayjobs.com/External/job/Ethiopia-Addis-Ababa-Country-Program-Office/Project-Director---Integrated-Innovation-Highway--IIH-_JR2869"
+"url": "https://oneoncology.wd1.myworkdayjobs.com/OneOncology/job/Nashville-TN/Sr-Director--Enterprise-AI_R-0000025775-1"
 },
 {
-"company": "Robert Wood Johnson Foundation",
-"title": "Managing Director, Healthy Children and Families",
+"company": "Prime Therapeutics",
+"title": "Director, Clinical Strategy and Integrated Specialty Solutions - Remote",
 "why": "location",
 "locations": [
-"Princeton, NJ"
+"Home"
 ],
-"url": "https://rwjf.wd1.myworkdayjobs.com/RWJF/job/Princeton-NJ/Managing-Director--Healthy-Children-and-Families_R994"
-},
-{
-"company": "Robert Wood Johnson Foundation",
-"title": "Senior Director, Strategy Alignment",
-"why": "location",
-"locations": [
-"Princeton, NJ"
-],
-"url": "https://rwjf.wd1.myworkdayjobs.com/RWJF/job/Princeton-NJ/Senior-Director--Strategy-Alignment_R995"
+"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Specialty-Clinical-Program-Director_R-17502"
 },
 {
 "company": "SCAN Health Plan",
@@ -861,24 +664,6 @@
 "url": "https://tegria.wd12.myworkdayjobs.com/EXT/job/California/Director--Payer_JR861"
 },
 {
-"company": "Tempus",
-"title": "Manager, Head of Diagnostics, Tradeshow & Conference Strategy",
-"why": "location",
-"locations": [
-"Chicago"
-],
-"url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Head-of-Data---Apps-Tradeshow---Conference-Strategy--Manager_JR202601288"
-},
-{
-"company": "The Joint Commission",
-"title": "Director, Product Delivery",
-"why": "location",
-"locations": [
-"Oakbrook Terrace"
-],
-"url": "https://jointcommission.wd1.myworkdayjobs.com/JC/job/Oakbrook-Terrace/Director--Product-Delivery_JR100043"
-},
-{
 "company": "Veradigm",
 "title": "Director Product Management - Care Coordination",
 "why": "location",
@@ -904,5 +689,34 @@
 "Raleigh, NC"
 ],
 "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director--RCS-Solutions_JR11157"
+},
+{
+"company": "Waystar",
+"title": "VP, Business Analytics",
+"why": "location",
+"locations": [
+"Atlanta, GA",
+"Louisville, KY",
+"Lehi, UT"
+],
+"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Business-Analytics_R3441"
+},
+{
+"company": "Waystar",
+"title": "VP, Health Systems",
+"why": "location",
+"locations": [
+"Atlanta, GA"
+],
+"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Health-Systems_R3445"
+},
+{
+"company": "athenahealth",
+"title": "Executive Director of Strategic Planning",
+"why": "location",
+"locations": [
+"Boston MA"
+],
+"url": "https://athenahealth.wd1.myworkdayjobs.com/External/job/Boston-MA/Executive-Director-of-Strategic-Planning_R15704"
 }
 ]
