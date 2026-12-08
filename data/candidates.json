@@ -1,5 +1,24 @@
 [
  {
+  "id": "az-5979270436",
+  "source": "adzuna",
+  "board": "Adzuna",
+  "company": "COMAGINE HEALTH",
+  "title": "Director of Data & AI",
+  "locations": [
+   "US",
+   "(mentions remote)"
+  ],
+  "url": "https://www.adzuna.com/details/5979270436?utm_medium=api&utm_source=1c17cfe4",
+  "posted": "2026-11-26",
+  "pay": [
+   "$145,000 - $182,000 (from Adzuna)"
+  ],
+  "eligibility": [],
+  "excerpt": "Director of Data & AI Remote | United States | Full-Time | Exempt Lead the Future of Data & AI in Healthcare Why Comagine Health? At Comagine Health, our work improves the quality, safety, and value of healthcare across the country. You'll join a collaborative, mission-driven organization where innovation, curiosity, and continuous improvement are encouraged. This is an opportunity to shape our AI strategy while making a meaningful impact on the lives of patients and communities. What We Offer \u2026",
+  "discovery": true
+ },
+ {
   "id": "ab-5fcd24d9-f273-4f76-a9a7-9bf718121b66",
   "source": "ashby",
   "board": "1uphealth",
@@ -394,24 +413,6 @@
   "excerpt": "About Stellar Health:\n\nHistorically, US Healthcare has relied on a fee-for-service reimbursement system where providers are paid based on the quantity of patient visits and procedures, rather than the quality of health outcomes.\n\nAt Stellar Health, we help primary care providers put patient health first. Our platform - a mix of technology, people, and analytics - supports providers at the point of care, delivering real-time patient information, activating practice staff, and empowering providers and care teams with incentives that reward the work they are already doing to keep patients healthy. Using the Stellar App, our web-based, point-of-care tool; practices receive a simple checklist of recommended actions that support the best quality care. Providers and care teams are then paid monthly for each action they complete, and Payors save money in reduced healthcare costs along the way.\n\nStellar is a US-based Health-tech backed by Top VCs (General Atlantic, Point72, & Primary Venture Partners)  with an established product & proven operating model. We\u2019ve shown that we make a real difference for physician practices and their patients.\n\n\nABOUT THE ROLE\n\nTechnical Implementations (TI) owns how data gets into the Stellar Platform and how trustworthy it is once it arrives. The team owns new Customer implementations end to end, builds and runs its own ETL jobs, manages EHR integration "
  },
  {
-  "id": "ab-bafbbeef-60e1-4335-ab93-102b59953db8",
-  "source": "ashby",
-  "board": "stellar-health",
-  "company": "stellar-health",
-  "title": "VP, Product Management",
-  "locations": [
-   "Remote"
-  ],
-  "workplace": "remote",
-  "url": "https://jobs.ashbyhq.com/stellar-health/bafbbeef-60e1-4335-ab93-102b59953db8",
-  "posted": "2026-09-22",
-  "pay": [
-   "$280K \u2013 $320K \u2022 Offers Equity \u2022 Offers Bonus"
-  ],
-  "eligibility": [],
-  "excerpt": "About Stellar Health:\n\nHistorically, US Healthcare has relied on a fee-for-service reimbursement system where providers are paid based on the quantity of patient visits and procedures, rather than the quality of health outcomes.\n\nAt Stellar Health, we help primary care providers put patient health first. Our platform - a mix of technology, people, and analytics - supports providers at the point of care, delivering real-time patient information, activating practice staff, and empowering providers and care teams with incentives that reward the work they are already doing to keep patients healthy. Using the Stellar App, our web-based, point-of-care tool; practices receive a simple checklist of recommended actions that support the best quality care. Providers and care teams are then paid monthly for each action they complete, and Payors save money in reduced healthcare costs along the way.\n\nStellar is a US-based Health-tech backed by Top VCs (General Atlantic, Point72, & Primary Venture Partners)  with an established product & proven operating model. We\u2019ve shown that we make a real difference for physician practices and their patients.\n\n\n\nAbout the position: \u00a0\n\nThe VP, Product Management owns the active roadmap, planning cycles, and delivery execution for Stellar\u2019s product squads, encompassing areas like Total Cost of Care, EHR and  Integrations, and Data Platform. This is the role"
- },
- {
   "id": "ab-14873e96-4fba-461c-b418-000ccf6e275b",
   "source": "ashby",
   "board": "talkiatry",
@@ -498,7 +499,7 @@
    "$145,000 - $167,000 per year (from job board)"
   ],
   "eligibility": [],
-  "excerpt": "Director, Retrieval Operations (Inventory Strategy) at Datavant \u2014 United States | LinkedIn Jobs \n Skip to main content\n LinkedIn \n Director, Retrieval Operations (Inventory Strategy) in Boydton, VA\n Expand search \n This button displays the currently selected search type. When expanded it provides a list of search options that will switch the search inputs to match the current selection. \n Jobs\n People\n Learning\n Clear text \n Clear text \n Clear text \n Clear text \n Clear text \n Sign in\n Join now\n Director, Retrieval Operations (Inventory Strategy)\n Datavant \n United States \n Apply\n Join or sign in to find your next job\n Join to apply for the Director, Retrieval Operations (Inventory Strategy) role at Datavant \n Email or phone\n Password\n Show \n Forgot password? \n Sign in\n Sign in with Email \n or\n New to LinkedIn? Join now \n By clicking Continue to join or sign in, you agree to LinkedIn\u2019s User Agreement , Privacy Policy , and Cookie Policy .\n Director, Retrieval Operations (Inventory Strategy)\n Datavant\n United States\n 3 days ago\n Over 200 applicants\n See who Datavant has hired for this role\n Apply\n Join or sign in to find your next job\n Join to apply for the Director, Retrieval Operations (Inventory Strategy) role at Datavant \n Email or phone\n Password\n Show \n Forgot password? \n Sign in\n Sign in with Email \n or\n New to LinkedIn? Join now \n By clicking Continue to join or sign in, ",
+  "excerpt": "",
   "discovery": true
  },
  {
@@ -607,7 +608,7 @@
  {
   "id": "gt-78100102",
   "source": "getro",
-  "board": "General Catalyst",
+  "board": "8VC",
   "company": "Cityblock Health",
   "title": "Director, Analytics",
   "locations": [
@@ -969,6 +970,25 @@
   "discovery": true
  },
  {
+  "id": "gt-94705282",
+  "source": "getro",
+  "board": "Blue Venture Fund",
+  "company": "Lumeris",
+  "title": "CX Strategy Director",
+  "locations": [
+   "United States",
+   "Remote"
+  ],
+  "url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/Remote-USA/CX-Strategy-Director_R0007078",
+  "posted": "2026-09-25",
+  "pay": [
+   "$133,200 - $180,900 per year (from job board)"
+  ],
+  "eligibility": [],
+  "excerpt": "",
+  "discovery": true
+ },
+ {
   "id": "gt-82840238",
   "source": "getro",
   "board": "Khosla Ventures",
@@ -1221,7 +1241,7 @@
   "posted": "",
   "pay": [],
   "eligibility": [],
-  "excerpt": "Head of CX AI and Knowledge, gTech Ads \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,809 jobs matched\n Staff Technical Solutions Consultant\n Riyadh Saudi Arabia \n Data Center Technician III\n Atlanta, GA, USA ; Papillion, NE, USA ; +12 more ; +11 more \n Partner Solutions Engineer, Connected Apps, Search\n Boulder, CO, USA ; New York, NY, USA ; +2 more ; +1 more \n Strategic Partner Development Manager, Product Partnerships, YouTube (English, Japanese)\n Tokyo, Japan \n Director, Strategy and Business Operations, Modular Infrastructure, Global Data Centers\n Sunnyvale, CA, USA ; Atlanta, GA, USA \n Senior Product Manager, Search Growth\n Mountain View, CA, USA ; New York, NY, USA ; +2 more ; +1 more \n Field Sales Representative, Public Sector\n Santiago, Chile \n Site Reliability Manager, AlphaNet Core SRE\n Waterloo, ON, Canada \n Head of YouTube Music Partnerships (English, Korean)\n Seoul, South Korea \n Networking Silicon Architect, G"
+  "excerpt": "Head of CX AI and Knowledge, gTech Ads \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,811 jobs matched\n Senior Designer, Brand Studio\n Los Angeles, CA, USA \n Staff Technical Solutions Consultant\n Riyadh Saudi Arabia \n Data Center Technician III\n Atlanta, GA, USA ; Papillion, NE, USA ; +12 more ; +11 more \n Strategic Partner Development Manager, Product Partnerships, YouTube (English, Japanese)\n Tokyo, Japan \n Partner Solutions Engineer, Connected Apps, Search\n Boulder, CO, USA ; New York, NY, USA ; +2 more ; +1 more \n Director, Strategy and Business Operations, Modular Infrastructure, Global Data Centers\n Sunnyvale, CA, USA ; Atlanta, GA, USA \n Senior Product Manager, Search Growth\n Mountain View, CA, USA ; New York, NY, USA ; +2 more ; +1 more \n Field Sales Representative, Public Sector\n Santiago, Chile \n Site Reliability Manager, AlphaNet Core SRE\n Waterloo, ON, Canada \n Networking Silicon Architect, Google Cloud\n Haifa, I"
  },
  {
   "id": "goog-88315269641839302",
@@ -1239,67 +1259,7 @@
   "posted": "",
   "pay": [],
   "eligibility": [],
-  "excerpt": "Lead, Data and Modeling, Workplace Programs \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,809 jobs matched\n Staff Technical Solutions Consultant\n Riyadh Saudi Arabia \n Data Center Technician III\n Atlanta, GA, USA ; Papillion, NE, USA ; +12 more ; +11 more \n Partner Solutions Engineer, Connected Apps, Search\n Boulder, CO, USA ; New York, NY, USA ; +2 more ; +1 more \n Strategic Partner Development Manager, Product Partnerships, YouTube (English, Japanese)\n Tokyo, Japan \n Director, Strategy and Business Operations, Modular Infrastructure, Global Data Centers\n Sunnyvale, CA, USA ; Atlanta, GA, USA \n Senior Product Manager, Search Growth\n Mountain View, CA, USA ; New York, NY, USA ; +2 more ; +1 more \n Field Sales Representative, Public Sector\n Santiago, Chile \n Site Reliability Manager, AlphaNet Core SRE\n Waterloo, ON, Canada \n Head of YouTube Music Partnerships (English, Korean)\n Seoul, South Korea \n Networking Silicon Archite"
- },
- {
-  "id": "gj-colorado-5562722",
-  "source": "govjobs",
-  "company": "State of Colorado - Colorado Department of Human Services",
-  "title": "Behavioral Services Site Director (Health Professional V) - Pueblo Regional Center",
-  "locations": [
-   "Pueblo, CO"
-  ],
-  "url": "https://www.governmentjobs.com/careers/colorado/jobs/5562722/behavioral-services-site-director-health-professional-v-pueblo-regional-cente",
-  "posted": "",
-  "pay": [
-   "Full Time - $6,623.00 - $9,272.00 Monthly"
-  ],
-  "eligibility": [
-   "This position is open to current Colorado residents only",
-   "sting long-term expenditure trends and resource demands to maximize clinical efficacy and staff development while maintaining absolute compliance with State of Colorado fiscal rules",
-   "Conditions of Employment: Full Background CDHS employees (all Direct contact with vulnerable persons): CBI name check and fingerprint check, ICON Colorado court database, Medicare fraud database, Reference Checks, Professional License verification (licensure requirements), Drug Screen, PREA (Division of Youth Services),Trails check (direct contact with children), CAPS (di"
-  ],
-  "excerpt": "Department Information\n This position is open to current Colorado residents only. \n About Pueblo Regional Center (PRC) \nPueblo Regional Center (PRC) units provide comprehensive psychiatric and psycho-social evaluation and treatment by a multi-disciplinary treatment team. This includes: 24 hour nursing care and assessment; psychiatric intervention and evaluation; behavioral services; psycho-social services; occupational therapy, educational and vocational rehabilitation services and recreational therapy. Patients are admitted throughout the state from correctional, court, mental health, and other community facilities and long and short term treatment under court authority, as well as transfers from within PRC and other units. \n Description of Job\n Hybrid - Four days in person and one day remote with possibility of in office if needed. \n About the Position: \nDirect, coordinate, facilitate, monitor and improve the daily operations of the multi-disciplinary behavioral team providing therapeutic care to a designated patient population. \nThis position is: Responsible for developing team procedures in accordance with overall agency policy and regulation.\n Assure implementation of procedures by team members.\n Assure that clients receive treatment in accordance with team procedures and agency policies.\n Position often works in security settings where policies and procedures must be foll"
- },
- {
-  "id": "gj-colorado-5548772",
-  "source": "govjobs",
-  "company": "State of Colorado - Colorado Department of Human Services",
-  "title": "Division Director of Social Services - Fitzsimons Veterans Community Living Center",
-  "locations": [
-   "Aurora, CO"
-  ],
-  "url": "https://www.governmentjobs.com/careers/colorado/jobs/5548772/division-director-of-social-services-fitzsimons-veterans-community-living-cente",
-  "posted": "",
-  "pay": [
-   "Full Time - $96,612.00 - $115,932.00 Annually"
-  ],
-  "eligibility": [
-   "This position is open to current Colorado residents only",
-   "Centers for Medicaid and Medicare Services (CMS), Veterans Affairs (VA) and Colorado Revised Statutes C",
-   "CDHS employees (all Direct contact with vulnerable persons): CBI name check and fingerprint check, ICON Colorado court database, Medicare fraud database, TRAILS (child abuse / neglect database system check), Reference Checks, Professional License verification (licensure requirements), Drug Screen, PREA (Division of Youth Services)"
-  ],
-  "excerpt": "Department Information\n This position is open to current Colorado residents only. \nAbout the Division of Veterans Community Living Centers \nThe Division of Veterans Community Living Centers (VCLC) offers holistic skilled nursing care for veterans, surviving spouses, and Gold Star parents who need short-term rehabilitation, long-term care, or domiciliary living. The division focuses on providing individualized, respectful care in a safe and comfortable environment, identifies and addresses residents\u2019 diverse needs from admission to discharge, including social, emotional, psychological, and medical assistance \n Description of Job\n This is an in-person position; This position will report to Fitzsimons Veterans Community Living Center in Aruroa, Co. \n The Division Director of Social Services (DDSS) position exists to provide leadership and oversight to the social services departments, which includes the VCLCs at Homelake, Fitzsimons, McCandless, and Rifle. The position serves as the required licensed clinical social work staff member at the Fitzsimons location. The Division Director of Social Services acts as the division's staff authority, informs management decisions through specialized knowledge and experience within the social work profession, contributes to the planning, developing, and implementation of programs for behavioral health, dementia care, quality improvement, surve"
- },
- {
-  "id": "gj-colorado-5561972",
-  "source": "govjobs",
-  "company": "State of Colorado - Department of Public Health & Environment",
-  "title": "Senior Director of Legislative Affairs/Legislative Liaison",
-  "locations": [
-   "Denver Metro, CO"
-  ],
-  "url": "https://www.governmentjobs.com/careers/colorado/jobs/5561972/senior-director-of-legislative-affairs-legislative-liaison",
-  "posted": "",
-  "pay": [
-   "Full Time - $130,000.00 - $170,000.00 Annually"
-  ],
-  "eligibility": [
-   "Colorado residents and nonresidents may apply",
-   "The selected candidate must establish residency in Colorado",
-   "At the Colorado Department of Public Health and Environment, we are charged with protecting Colorado\u2019s health and environment \u2013 a responsibility that affects every person and every community in the state"
-  ],
-  "excerpt": "Department Information\n This is a nonclassified, at-will position and is not governed by the selection processes of the classified personnel system. Colorado residents and nonresidents may apply. The selected candidate must establish residency in Colorado. \n This announcement will remain open until a sufficient number of applications are received or until the position is filled. You are encouraged to apply early. \n ABOUT CDPHE: \n At the Colorado Department of Public Health and Environment, we are charged with protecting Colorado\u2019s health and environment \u2013 a responsibility that affects every person and every community in the state. CDPHE is distinctive because we bring public health and environmental protection together under one agency, recognizing that healthy people depend on healthy places. Our teams prevent diseases and injury, respond to emergencies ranging from outbreaks to global pandemics, reduce air pollution, protect water quality, regulate health facilities, manage environmental hazards, perform advanced laboratory testing, provide birth and death records, and implement health promoting programs. We turn science and data into action, set statewide standards, and work alongside local public health agencies and community partners to meet Colorado\u2019s most pressing health and environmental challenges. Working at CDPHE means applying your expertise to complex, consequentia"
+  "excerpt": "Lead, Data and Modeling, Workplace Programs \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,811 jobs matched\n Senior Designer, Brand Studio\n Los Angeles, CA, USA \n Staff Technical Solutions Consultant\n Riyadh Saudi Arabia \n Data Center Technician III\n Atlanta, GA, USA ; Papillion, NE, USA ; +12 more ; +11 more \n Strategic Partner Development Manager, Product Partnerships, YouTube (English, Japanese)\n Tokyo, Japan \n Partner Solutions Engineer, Connected Apps, Search\n Boulder, CO, USA ; New York, NY, USA ; +2 more ; +1 more \n Director, Strategy and Business Operations, Modular Infrastructure, Global Data Centers\n Sunnyvale, CA, USA ; Atlanta, GA, USA \n Senior Product Manager, Search Growth\n Mountain View, CA, USA ; New York, NY, USA ; +2 more ; +1 more \n Field Sales Representative, Public Sector\n Santiago, Chile \n Site Reliability Manager, AlphaNet Core SRE\n Waterloo, ON, Canada \n Networking Silicon Architect, Google Cloud\n Hai"
  },
  {
   "id": "gh-8881341002",
@@ -1537,6 +1497,26 @@
    "*HealthJoy is a Remote-first company, but the person in this position must reside in or near Boston, MA - with travel up to 50%"
   ],
   "excerpt": "*HealthJoy is a Remote-first company, but the person in this position must reside in or near Boston, MA - with travel up to 50%\n Come for the mission. Stay for the innovation.\n Healthcare is broken, confusing, and costly\u2014and HealthJoy is fixing it. We\u2019re on a mission to remove the complexity from staying healthy and well. Through our AI-powered Benefits Operating System, we unify messy healthcare strategies into a seamless digital experience that guides employees to high-quality, affordable care. The result? Happier, healthier teams and a massive reduction in healthcare costs for employers.\n We are reshaping an industry in desperate need of innovation, and this role sits directly at the engine of our growth. As the front line of our mission, you aren't just selling software\u2014you are empowering brokers and employers to fundamentally transform how people access healthcare. If you're looking to take true ownership of a territory, drive high-visibility commercial impact, and build a massive success story, this is where you do it.\n Your impact. \n Healthcare is complex, confusing, and costly\u2014and HealthJoy is changing that. As Regional Vice President (RVP), you\u2019ll be at the center of our growth story, driving revenue and transforming how employers and employees navigate healthcare. This isn\u2019t just a sales role; it\u2019s an opportunity to own a territory, build high-value partnerships acros"
+ },
+ {
+  "id": "gh-5466146008",
+  "source": "greenhouse",
+  "board": "judihealth",
+  "company": "Judi Health",
+  "title": "VP, TPA Operations",
+  "locations": [
+   "Charlotte, North Carolina, United States; Denver, Colorado, United States; New York, New York, United States",
+   "Charlotte, NC",
+   "Denver, CO",
+   "New York, NY"
+  ],
+  "url": "https://job-boards.greenhouse.io/judihealth/jobs/5466146008",
+  "posted": "2026-12-08",
+  "pay": [
+   "$217,200 &mdash; $271,500 USD"
+  ],
+  "eligibility": [],
+  "excerpt": "About Judi Health \n Judi Health is a health technology company providing benefit administration solutions to employers, unions, health plans, and government entities. Judi Health replaces fragmented, outdated systems with the industry's first Unified Claims Processing\u2122 architecture, seamlessly consolidating pharmacy and medical benefit administration on a single, secure platform. By delivering true price transparency, eliminating unnecessary middleman fees, and leveraging advanced AI-powered care delivery, Judi Health helps clients achieve unprecedented operational efficiency and service levels.\nAt Judi Health, we're deploying the infrastructure our country needs to deliver the healthcare we all deserve. We are the intelligence platform powering benefits plans for millions of Americans and proudly leading the next generation of care. To learn more, visit www.judi.health .\n Location: Hybrid 3 days in office (New York, NY, Denver, CO or Charlotte, NC area)\n Position Summary \n We are seeking a growth-oriented, strategic, and execution-focused VP, TPA Operations to own the success, performance, and continued expansion of Judi Care, Judi Health's Third-Party Administration platform. This executive will have enterprise-wide accountability for building and scaling the full suite of TPA operations required to deliver a differentiated, technology-enabled experience for clients, members,"
  },
  {
   "id": "gh-5457386008",
@@ -2204,22 +2184,22 @@
   "discovery": true
  },
  {
-  "id": "hm-comagine-health--director-of-data-ai",
+  "id": "hm-devoted-health--director-claims-operations",
   "source": "himalayas",
   "board": "Himalayas",
-  "company": "Comagine Health",
-  "title": "Director of Data & AI",
+  "company": "Devoted Health",
+  "title": "Director, Claims Operations",
   "locations": [
    "Remote",
    "United States"
   ],
-  "url": "https://himalayas.app/companies/comagine-health/jobs/director-of-data-ai",
-  "posted": "2026-11-26",
+  "url": "https://himalayas.app/companies/devoted-health/jobs/director-claims-operations",
+  "posted": "2026-12-07",
   "pay": [
-   "$145,000 - $182,000 (annual, from Himalayas)"
+   "$182,000 - $217,000 (annual, from Himalayas)"
   ],
   "eligibility": [],
-  "excerpt": "Director of Data & AI\n Remote | United States | Full-Time | Exempt\n Lead the Future of Data & AI in Healthcare\n Why Comagine Health ?\n At Comagine Health , our work improves the quality, safety, and value of healthcare across the country. You'll join a collaborative, mission-driven organization where innovation, curiosity, and continuous improvement are encouraged. This is an opportunity to shape our AI strategy while making a meaningful impact on the lives of patients and communities.\n What We Offer\n Fully remote work environment (U.S.)\n Comprehensive medical, dental, and vision coverage\n 401(k) with company match\n Generous paid time off and holidays\n Professional development opportunities\n A collaborative culture focused on innovation and purpose\n Are you passionate about building modern data platforms and transforming organizations through responsible AI? Comagine Health is seeking a Director of Data & AI to lead our enterprise data engineering strategy and accelerate AI adoption across the organization.\n In this highly collaborative leadership role, you'll partner with business, product, and technology leaders to develop scalable data solutions, enable AI-driven innovation, and help improve healthcare outcomes nationwide.\n What You'll Do\n Lead enterprise data engineering and AI enablement initiatives aligned with business strategy.\n Design and evolve modern cloud-based data",
+  "excerpt": "Job Description \n A bit about this role: \n We're looking for an exceptional leader to own and evolve Devoted's payment accuracy and quality program.\n Paying claims correctly is foundational to how we serve our members and providers. Every inaccurate payment has a cost: financial leakage, rework, provider abrasion, and regulatory exposure. Today, this work is driven by a cross-functional workgroup and an early deployment of AI review agents. We believe the future can and should look fundamentally different.\n AI is changing what's possible. It creates an opportunity to build a modern, technology-enabled accuracy program that validates all of our most vulnerable claims before payment, detects systemic issues earlier, and fixes them at the source so they don't recur.\n In this role, you'll make sure our claims are paid correctly today while you design, implement, and own the program, workflows, and controls that keep them accurate as we grow. You'll scale the current workgroup into a fully established program and expand the scope and coverage of its impact. You'll also bring every signal of payment inaccuracy into a single, prioritized view of where we're getting payment wrong and why. From there, you'll lead the cross-functional work to fix problems where they start, whether in configuration, contract loading, provider data, benefit setup, policy, or process. We're looking for a sy",
   "discovery": true
  },
  {
@@ -2873,7 +2853,7 @@
    "Base compensation ranges from $165,000 to $185,000 per year"
   ],
   "eligibility": [],
-  "excerpt": "Product Director - Retail and Enterprise Solutions in Remote | Careers at US Nationwide Remote \n Please Enable Cookies to Continue\nPlease enable cookies in your browser to experience all the personalized features of this site, including the ability to apply for a job.\n Welcome page \nReturning Candidate?\nLog back in! \nProduct Director - Retail and Enterprise Solutions\n Job Locations \nUS-Remote \n ID \n2026-22826 \n Category \nProduct Management \n Position Type \nFull-Time \nOverview\n The Product Director will drive and own product management functions and the commercialization of products to our partners, working with our internal groups in marketing, sales, and operations. \n This individual will have responsibility and leadership for commercial presentation material for existing retail solutions. This role will work with the product team to deliver innovation and revenue growth for new elements of Cotiviti's retail payment accuracy portfolio, including direct ownership of one or more retail products. \n Reporting to the SVP of Retail, this individual will have ownership and accountability for new product features and functions, packaging, and market launch for new and existing Cotiviti retail payment accuracy solution areas. The successful candidate will demonstrate a unique blend of leadership, product and market domain expertise in the retail payment accuracy space. A customer focus"
+  "excerpt": "Product Director - Retail and Enterprise Solutions in Remote | Careers at US Nationwide Remote \n Please Enable Cookies to Continue\nPlease enable cookies in your browser to experience all the personalized features of this site, including the ability to apply for a job.\n Welcome page \nReturning Candidate?\nLog back in! \nProduct Director - Retail and Enterprise Solutions\n Job Locations \nUS-Remote \n ID \n2026-22826 \n Category \nProduct Management \n Position Type \nFull-Time \nOverview\n The Product Director will drive and own product management functions and the commercialization of products to our partners, working with our internal groups in marketing, sales, and operations. \n This individual will have responsibility and leadership for commercial presentation material for existing retail solutions. This role will work with the product team to deliver innovation and revenue growth for new elements of Structure Health's retail payment accuracy portfolio, including direct ownership of one or more retail products. \n Reporting to the SVP of Retail, this individual will have ownership and accountability for new product features and functions, packaging, and market launch for new and existing Structure Health retail payment accuracy solution areas. The successful candidate will demonstrate a unique blend of leadership, product and market domain expertise in the retail payment accuracy space. "
  },
  {
   "id": "ic-cotiviti-20405",
@@ -2890,7 +2870,7 @@
    "Base compensation ranges from $225,000 to $265,000 per year"
   ],
   "eligibility": [],
-  "excerpt": "VP Product Interoperability in Remote | Careers at US Nationwide Remote \n Please Enable Cookies to Continue\nPlease enable cookies in your browser to experience all the personalized features of this site, including the ability to apply for a job.\n Welcome page \nReturning Candidate?\nLog back in! \nVP Product Interoperability\n Job Locations \nUS-Remote \n ID \n2026-20405 \n Category \nProduct Management \n Position Type \nFull-Time \nOverview\n As VP Product, Interoperability, you will own and execute Cotiviti\u2019s market strategy, product roadmap and commercial growth for health plan interoperability \u2014 extending our leading industry position and expanding our impact into broader payer / provider collaboration. You will bring unique insight into payer priorities, challenges, and blind spots; prioritize market needs; run competitive analysis; engage experts within and outside our organization; and lead product launches that expand our client value proposition and advance Cotiviti\u2019s market position. Hands-on knowledge of payer administrative processes and payer / provider interoperability is essential, along with a genuine passion for solving hard problems and improving the healthcare system. \n Reporting to the SVP of Product, you will have full ownership and accountability for product vision, definition, packaging, and market success across Cotiviti\u2019s interoperability platform and commercial so"
+  "excerpt": "VP Product Interoperability in Remote | Careers at US Nationwide Remote \n Please Enable Cookies to Continue\nPlease enable cookies in your browser to experience all the personalized features of this site, including the ability to apply for a job.\n Welcome page \nReturning Candidate?\nLog back in! \nVP Product Interoperability\n Job Locations \nUS-Remote \n ID \n2026-20405 \n Category \nProduct Management \n Position Type \nFull-Time \nOverview\n As VP Product, Interoperability, you will own and execute Structure Health\u2019s market strategy, product roadmap and commercial growth for health plan interoperability \u2014 extending our leading industry position and expanding our impact into broader payer / provider collaboration. You will bring unique insight into payer priorities, challenges, and blind spots; prioritize market needs; run competitive analysis; engage experts within and outside our organization; and lead product launches that expand our client value proposition and advance Structure Health\u2019s market position. Hands-on knowledge of payer administrative processes and payer / provider interoperability is essential, along with a genuine passion for solving hard problems and improving the healthcare system. \n Reporting to the SVP of Product, you will have full ownership and accountability for product vision, definition, packaging, and market success across Structure Health\u2019s interoperability pl"
  },
  {
   "id": "ic-cotiviti-24546",
@@ -3078,6 +3058,26 @@
    "*Preferred candidate will reside in NY or neighboring states"
   ],
   "excerpt": "Company Overview\n Acentra Health exists to empower better health outcomes through technology, services, and clinical expertise. Our mission is to innovate health solutions that deliver maximum value and impact. \n Lead the Way is our rallying cry at Acentra Health. Think of it as an open invitation to embrace the mission of the company; to actively engage in problem-solving; and to take ownership of your work every day. Acentra Health offers you unparalleled opportunities. In fact, you have all you need to take charge of your career and accelerate better outcomes \u2013 making this a great time to join our team of passionate individuals dedicated to being a vital partner for health solutions in the public sector. \n At Acentra Health, we embrace emerging technologies, including artificial intelligence and advanced analytics that can be utilized to improve processes, enhance decision-making, and drive better health outcomes. We value professionals who are curious about new technologies and motivated to use innovative tools to increase efficiency, quality, and impact in their roles.\nJob Summary and Responsibilities\n Acentra Health is looking for a Program Director to join our growing NY Medicaid Provider Services Management team. \n As the New York Program Director/Account Manager for the Provider Services Management (PSM) program, you will provide strategic leadership and operational ov"
+ },
+ {
+  "id": "jb-acentra-9486",
+  "source": "jibe",
+  "company": "Acentra Health",
+  "title": "VP of Operations & Delivery",
+  "locations": [
+   "United States; Mc Lean, Virginia; Albany, New York; Maryland, United States",
+   "VA Tysons-Acentra",
+   "NY Albany-Home",
+   "Maryland",
+   "(posting says remote)"
+  ],
+  "url": "https://careers.acentra.com/jobs/9486",
+  "posted": "2026-12-08",
+  "pay": [
+   "USD $215,680.00 - USD $290,000"
+  ],
+  "eligibility": [],
+  "excerpt": "Company Overview\n Acentra Health exists to empower better health outcomes through technology, services, and clinical expertise. Our mission is to innovate health solutions that deliver maximum value and impact. \n Lead the Way is our rallying cry at Acentra Health. Think of it as an open invitation to embrace the mission of the company; to actively engage in problem-solving; and to take ownership of your work every day. Acentra Health offers you unparalleled opportunities. In fact, you have all you need to take charge of your career and accelerate better outcomes \u2013 making this a great time to join our team of passionate individuals dedicated to being a vital partner for health solutions in the public sector. \n At Acentra Health, we embrace emerging technologies, including artificial intelligence and advanced analytics that can be utilized to improve processes, enhance decision-making, and drive better health outcomes. We value professionals who are curious about new technologies and motivated to use innovative tools to increase efficiency, quality, and impact in their roles. \nJob Summary and Responsibilities\n Acentra Health is looking for an Operations & Delivery Vice President to lead our growing team. \n Job Summary: \n The Vice President, Operations & Delivery owns the delivery and financial performance of Health Technology Solutions programs across both implementation (DDI) an"
  },
  {
   "id": "jb-acentra-7396",
@@ -5436,22 +5436,6 @@
   "excerpt": "About the Role \n Innovaccer is building the AI-native, autonomous operations platform for healthcare \u2014 and we need someone to own the story of what that means. The Head of Thought Leadership owns messaging and positioning at two levels: the company-wide healthcare autonomy narrative that defines what Innovaccer is, and the category-level frame that sits above our four solutions (Gravity, Atlas, Galaxy, and Flow) so they read as one company\u2019s story rather than four separate products. \n This is a research-and-influence role, not a command role. Each solution has its own Head of Marketing who owns that solution\u2019s strategy, pipeline, and messaging sign-off directly \u2014 senior, strategic peers, not people you manage. You earn alignment by being the best-informed point of view in the building: the person who has done the analyst research, tracked the competitive landscape, and built a category narrative good enough that four GM-level peers choose to work inside it. \n A Day in the Life \n Own the central healthcare autonomy narrative \u2014 the company-wide argument for why $1.1T in human-dependent healthcare admin spend is shifting to autonomous software, and why Innovaccer\u2019s Memory / Intelligence / Orchestrated Execution architecture and autonomy maturity path (L1\u2013L5) is the credible way to get there. \n Keep that narrative current as the market moves \u2014 refresh the proof points (workflow cou"
  },
  {
-  "id": "wd-aah-R290032",
-  "source": "workday-aah",
-  "board": "aah",
-  "company": "Advocate Health",
-  "title": "Real World Data & Evidence Program Delivery & Operations Director, National Center for Clinical Trials (NCCT)",
-  "locations": [
-   "Remote"
-  ],
-  "workplace": "",
-  "url": "https://aah.wd115.myworkdayjobs.com/External/job/Remote/Real-World-Data---Evidence-Program-Delivery---Operations-Director--National-Center-for-Clinical-Trials--NCCT-_R290032",
-  "posted": "2026-11-24",
-  "pay": [],
-  "eligibility": [],
-  "excerpt": "Department: \n10010 NCCT (National Center for Clinical Trials) - Administration \n Status: \nFull time \n Benefits Eligible: \nYes \n Hou rs Per Week: \n40 \n Schedule Details/Additional Information: \n Remote\n Pay Range: \n$68.20 - $102.30 \n Job Description: \n Leads proposal-to-closeout delivery and operational management of industry-sponsored real-world data and evidence programs. Translates sponsor opportunities into executable scopes, timelines, resource plans, budgets, governance, and delivery assumptions; orchestrates scientific, methodological, Informatics, clinical, PMO/Study Delivery, Finance, Legal, Regulatory, and other enterprise partners; and maintains alignment among sponsor expectations, contracted scope, scientific quality, timeline, and financial performance. Applies delivery insights and lessons learned to strengthen reusable practices as the RWD&E portfolio grows.\n Major Responsibilities:\n Designs and directs the work of assigned areas of responsibility through matrix leadership. Sets delivery objectives aligned with organizational strategy, coaches project and program management resources, and promotes accountability and continuous improvement.\n Develops and validates program budgets and financial assumptions and controls delivery within approved scope and budget objectives.\n Responsible for understanding and adhering to the organization\u2019s Code of Ethical Conduct and "
- },
- {
   "id": "wd-alignmenthealthcare-R2436",
   "source": "workday-alignmenthealthcare",
   "board": "alignmenthealthcare",
@@ -5563,130 +5547,6 @@
   "excerpt": "Alignment Health is breaking the mold in conventional health care, committed to serving seniors and those who need it most: the chronically ill and frail. It takes an entire team of passionate and caring people, united in our mission to put the senior first. We have built a team of talented and experienced people who are passionate about transforming the lives of the seniors we serve. In this fast-growing company, you will find ample room for growth and innovation alongside the Alignment Health community. Working at Alignment Health provides an opportunity to do work that really matters, not only changing lives but saving them. Together. \nThe Vice President, Payment Integrity serves as the senior executive accountable for Alignment Health's enterprise Payment Integrity function and its contribution to payment accuracy, affordability, and medical cost performance. This leader will develop and lead execution of the Payment Integrity strategy, build and scale a high-performing organization, and establish the optimal mix of internal capabilities, technology, and strategic vendor partnerships across prepay and postpay programs. \nAlignment's Payment Integrity program currently combines a small internal team with a large vendor footprint. The VP will provide executive leadership over the evolution of the Payment Integrity ecosystem, recommending build, buy, consolidate, insource, and "
  },
  {
-  "id": "wd-availity-R0007706",
-  "source": "workday-availity",
-  "board": "availity",
-  "company": "Availity",
-  "title": "Director of Product Management (Remote)",
-  "locations": [
-   "Remote - United States"
-  ],
-  "workplace": "",
-  "url": "https://availity.wd1.myworkdayjobs.com/Availity_Careers_US/job/Remote---United-States/Product-Director---Intelligent-Gateway--Remote-_R0007706",
-  "posted": "2026-11-09",
-  "pay": [],
-  "eligibility": [],
-  "excerpt": "Availity delivers revenue cycle and related business solutions for health care professionals who want to build healthy, thriving organizations. Availity has the powerful tools, actionable insights and expansive network reach that medical businesses need to get an edge in an industry constantly redefined by change.\n At Availity, we're not just another Healthcare Technology company; we're pioneers reshaping the future of healthcare! With our headquarters in vibrant Jacksonville, FL, and an exciting office in Bangalore, India, along with an exceptional remote workforce across the United States, we're a global team united by a powerful mission. \n We're on a mission to bring the focus back to what truly matters \u2013 patient care. As the leading healthcare engagement platform, we're the heartbeat of an industry that impacts millions. With over 3 million providers connected to health plans, and processing over 19 billion transactions annually, our influence is continually expanding. \n Join our energetic, dynamic, and forward-thinking team where your ideas are celebrated, innovation is encouraged, and every contribution counts. We're transforming the healthcare landscape, solving communication challenges, and creating connections that empower the nation's premier healthcare ecosystem. \n We are seeking a Director, Product Management who lead like owners \u2013 strategic, hands-on product leader"
- },
- {
-  "id": "wd-availity-R0008391",
-  "source": "workday-availity",
-  "board": "availity",
-  "company": "Availity",
-  "title": "Director, Product Management, PDM (Remote)",
-  "locations": [
-   "Remote - United States"
-  ],
-  "workplace": "",
-  "url": "https://availity.wd1.myworkdayjobs.com/Availity_Careers_US/job/Remote---United-States/Director--Product-Management--PDM--Remote-_R0008391",
-  "posted": "2026-11-09",
-  "pay": [],
-  "eligibility": [],
-  "excerpt": "Availity delivers revenue cycle and related business solutions for health care professionals who want to build healthy, thriving organizations. Availity has the powerful tools, actionable insights and expansive network reach that medical businesses need to get an edge in an industry constantly redefined by change.\n At Availity, we're not just another Healthcare Technology company; we're pioneers reshaping the future of healthcare! With our headquarters in vibrant Jacksonville, FL, and an exciting office in Bangalore, India, along with an exceptional remote workforce across the United States, we're a global team united by a powerful mission.\n We're on a mission to bring the focus back to what truly matters \u2013 patient care. As the leading healthcare engagement platform, we're the heartbeat of an industry that impacts millions. With over 2 million providers connected to health plans, and processing over 12 billion transactions annually, our influence is continually expanding.\n Join our energetic, dynamic, and forward-thinking team where your ideas are celebrated, innovation is encouraged, and every contribution counts. We're transforming the healthcare landscape, solving communication challenges, and creating connections that empower the nation's premier healthcare ecosystem.\n Reporting into the Vice President of Product, Director, Product Management, PDM will be the strategic prod"
- },
- {
-  "id": "wd-devoted-R3993",
-  "source": "workday-devoted",
-  "board": "devoted",
-  "company": "Devoted Health",
-  "title": "Director, Claims Operations",
-  "locations": [
-   "Remote USA"
-  ],
-  "workplace": "",
-  "url": "https://devoted.wd1.myworkdayjobs.com/Devoted/job/Remote-USA/Director--Claims-Operations_R3993",
-  "posted": "2026-12-06",
-  "pay": [
-   "Salary range: $182,000 - $217,000 / year"
-  ],
-  "eligibility": [],
-  "excerpt": "Job Description \n A bit about this role: \n We're looking for an exceptional leader to own and evolve Devoted's payment accuracy and quality program. \n Paying claims correctly is foundational to how we serve our members and providers. Every inaccurate payment has a cost: financial leakage, rework, provider abrasion, and regulatory exposure. Today, this work is driven by a cross-functional workgroup and an early deployment of AI review agents. We believe the future can and should look fundamentally different. \n AI is changing what's possible. It creates an opportunity to build a modern, technology-enabled accuracy program that validates all of our most vulnerable claims before payment, detects systemic issues earlier, and fixes them at the source so they don't recur. \n In this role, you'll make sure our claims are paid correctly today while you design, implement, and own the program, workflows, and controls that keep them accurate as we grow. You'll scale the current workgroup into a fully established program and expand the scope and coverage of its impact. You'll also bring every signal of payment inaccuracy into a single, prioritized view of where we're getting payment wrong and why. From there, you'll lead the cross-functional work to fix problems where they start, whether in configuration, contract loading, provider data, benefit setup, policy, or process. We're looking for a"
- },
- {
-  "id": "wd-devoted-R3792",
-  "source": "workday-devoted",
-  "board": "devoted",
-  "company": "Devoted Health",
-  "title": "Director, Health Systems Management",
-  "locations": [
-   "Remote USA"
-  ],
-  "workplace": "",
-  "url": "https://devoted.wd1.myworkdayjobs.com/Devoted/job/Remote-USA/Director--Health-Systems-Management_R3792",
-  "posted": "2026-12-07",
-  "pay": [
-   "Salary range: $182,000 - $217,000 / year"
-  ],
-  "eligibility": [],
-  "excerpt": "Job Description \n A bit about this role: \n Devoted Health is seeking a strategic, influential leader with a strong operational track record to serve as Director, Health Systems Management. This role is designed for an operator who can effectively de-escalate issues with our most critical provider partners, build processes that make our escalation response more scalable and effective, and drive cross-functional initiatives that prevent escalations in the first place. \n Reporting directly to the Head of Provider Escalations & Education, you will work closely with cross-functional partners to build tooling that helps us diagnose escalation issues quickly and at scale, prepare executive briefings that equip leadership to decide on next steps, and charter initiatives that address the root causes of escalations through improvements to our operational processes and policies. \n The best candidate will combine operational excellence, systems thinking, obsession with detail, pace-setting execution, and the ability to create confidence through change. This role is ideal for someone who organizes around metrics and outcomes, runs to hard problems, has a strong track record of achieving results, and thrives in ambiguity while building durable systems that outlast any one leader. \n Your Responsibilities and Impact will include: \n Ownership of Devoted\u2019s Health System Escalation function, incl"
- },
- {
-  "id": "wd-ensemblehp-R054406",
-  "source": "workday-ensemblehp",
-  "board": "ensemblehp",
-  "company": "Ensemble Health Partners",
-  "title": "Director, Virtual Utilization Review",
-  "locations": [
-   "Remote - Nationwide"
-  ],
-  "workplace": "",
-  "url": "https://ensemblehp.wd5.myworkdayjobs.com/EnsembleHealthPartnersCareers/job/Remote---Nationwide/Director--Virtual-Utilization-Review_R054406-1",
-  "posted": "2026-12-04",
-  "pay": [
-   "**This position pays between $101,600 - $142,000 based on experience, and is eligible for annual incentives",
-   "$115,000.00-$172,500"
-  ],
-  "eligibility": [],
-  "excerpt": "Thank you for considering a career at Ensemble! \n Ensemble is a leading provider of technology-enabled revenue cycle management solutions for health systems, including hospitals and affiliated physician groups. They offer end-to-end revenue cycle solutions as well as a comprehensive suite of point solutions to clients across the country.\n Ensemble keeps communities healthy by keeping hospitals healthy. We recognize that healthcare requires a human touch, and we believe that every touch should be meaningful. This is why our people are the most important part of who we are. By empowering them to challenge the status quo, we know they will be the difference!\n O.N.E Purpose:\n Customer Obsession: Consistently provide exceptional experiences for our clients, patients, and colleagues by understanding their needs and exceeding their expectations.\n Embracing New Ideas: Continuously innovate by embracing emerging technology and fostering a culture of creativity and experimentation.\n Striving for Excellence: Execute at a high level by demonstrating our \u201cBest in KLAS\u201d Ensemble Difference Principles and consistently delivering outstanding results.\n The Opportunity: \n By embodying our core purpose of customer obsession, driving innovation, and delivering excellence, you will help ensure that every touchpoint is meaningful and contributes to our mission of redefining the possible in healthcar"
- },
- {
-  "id": "wd-irhythmtech-JR1774",
-  "source": "workday-irhythmtech",
-  "board": "irhythmtech",
-  "company": "iRhythm",
-  "title": "Director, AI Platform & Transformation",
-  "locations": [
-   "Remote - US",
-   "(description says remote anywhere in the US)"
-  ],
-  "workplace": "Fully Remote",
-  "url": "https://irhythmtech.wd5.myworkdayjobs.com/iRhythm/job/Remote---US/Director--AI-Platform---Transformation_JR1774",
-  "posted": "2026-09-17",
-  "pay": [
-   "$218,000.00 - $284,000"
-  ],
-  "eligibility": [],
-  "excerpt": "Career-defining. Life-changing. \n At iRhythm, you\u2019ll have the opportunity to grow your skills and your career while impacting the lives of people around the world. iRhythm is shaping a future where everyone, everywhere can access the best possible cardiac health solutions. Every day, we collaborate, create, and constantly reimagine what\u2019s possible. We think big and move fast, driven by our commitment to put patients first and improve lives. We need builders like you. Curious and innovative problem solvers looking for the chance to meaningfully shape the future of cardiac health, our company, and your career\n About This Role: \n iRhythm is creating a healthier future through innovative cardiac care. Our Data, Analytics & AI organization is building governed platforms, data products, and intelligent workflows that help our teams make better decisions and deliver more value.\n The Director, AI Platform & Transformation will lead iRhythm\u2019s enterprise AI strategy across platform, technology, business transformation, and adoption. This role will move AI from experimentation into secure, scalable, measurable production use.\n You will combine executive leadership with hands-on technical depth, partnering with business leaders, Data and Engineering, IT, Security, Privacy, Legal, Compliance, Quality, and Finance.\n What You Will Be Doing \n Define the AI platform and transformation roadmap, "
- },
- {
-  "id": "wd-lumeris-R0007078",
-  "source": "workday-lumeris",
-  "board": "lumeris",
-  "company": "Lumeris",
-  "title": "CX Strategy Director",
-  "locations": [
-   "Remote, USA"
-  ],
-  "workplace": "",
-  "url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/Remote-USA/CX-Strategy-Director_R0007078",
-  "posted": "2026-12-03",
-  "pay": [
-   "$133,200.00-$180,900"
-  ],
-  "eligibility": [],
-  "excerpt": "Your Future is our Future \n At Lumeris, we believe that our greatest achievements are made possible by the talent and commitment of our team members. That's why we are actively seeking talented and collaborative individuals who are passionate about making a difference in the healthcare industry. Join us today as we strive to create a system of care that every doctor wants for their own family and become part of a community that values its people and empowers you to make an impact.\n We're excited to consider every qualified candidate authorized to work in the United States, although we are unable to sponsor visas for this role at this time.\n Position: \nCX Strategy Director \n Position Summary: \nThe CX Strategy Director is the principal architect of our member journey, responsible for how member interactions are mapped, orchestrated, and optimized across all products and touchpoints. Reporting directly to the Vice President, Marketing and Experience, this role owns our end-to-end journey management practice, establishing the standard enterprise-wide framework for how we build, manage, and track member pathways. Operating at the intersection of high-level strategic systems thinking and hands-on operational execution, this leader acts as a central operational partner to cross-functional teams (including Quality, Care Management, Network, Provider Engagement, Clinical, and Technology"
- },
- {
   "id": "wd-modmed-R5333",
   "source": "workday-modmed",
   "board": "modmed",
@@ -5704,71 +5564,22 @@
   "excerpt": "Join the Team Modernizing Medicine \n At ModMed , we\u2019re not just building software\u2014we\u2019re reimagining the healthcare experience. Founded in 2010 by a practicing physician and a successful tech entrepreneur, we took a radically different approach: we hired doctors and taught them how to code. This \"for doctors, by doctors\" philosophy has allowed us to create an AI-enabled, specialty-specific cloud platform that places patients at the center of care.\n A Culture of Excellence \n When you join ModMed, you\u2019re joining an award-winning team recognized for innovation and employee satisfaction. From our global headquarters in Boca Raton Florida, and extensive employee base in Hyderabad India, we are a team of 4,500+ passionate problem-solvers on a mission to increase medical practice success and improve patient outcomes:\n Consistently ranked as a Top Place to Work \n 2025 Globee Business Awards: Gold Globee for \u201cTechnology Team of the Year\u201d\n 2025 Black Book Awards: Ranked #1 EHR in 11 Specialties\n Florida Venture Forum: Venture-Backed Company of the Year\n We are growing fast, thinking big, and we are just getting started.\n Ready to modernize medicine with us? \n Job Description Summary: \n ModMed is hiring a Senior Director, Demand Generation , responsible for developing and executing the company's integrated demand generation strategy to drive awareness, engagement, qualified leads, and reve"
  },
  {
-  "id": "wd-nextgen-R-101835",
-  "source": "workday-nextgen",
-  "board": "nextgen",
-  "company": "NextGen Healthcare",
-  "title": "Director, Product Management Data & Analytics",
+  "id": "wd-pcg-JR102300",
+  "source": "workday-pcg",
+  "board": "pcg",
+  "company": "Public Consulting Group",
+  "title": "Director of Apprenticeship Operations",
   "locations": [
-   "Remote GA"
+   "United States (Remote)"
   ],
   "workplace": "",
-  "url": "https://nextgen.wd5.myworkdayjobs.com/NextGen_Careers/job/Remote-GA/Director--Product-Management-Data---Analytics_R-101835",
-  "posted": "2026-12-03",
-  "pay": [],
-  "eligibility": [],
-  "excerpt": "Job Description: \nThe Director, Product Management Data & Analytics will manage our Data & Analytics. The Director, Product Management Data & Analytics will play a crucial role in helping define and execute our product strategy, focusing on innovation, customer and user-centric solutions in the industry. You will lead a team of product managers and collaborate closely with cross-functional teams to enhance & launch products that improve healthcare delivery, patient outcomes, and operational efficiencies. \n Key Responsibilities: \n Help define and drive the product vision, strategy, and roadmap aligned with business goals and market opportunities.\n Champion a customer-first approach by deeply understanding user needs, market trends, and competitive landscape.\n Manage and mentor a team of product managers, providing guidance on business case development, prioritization, roadmap planning, and execution.\n Create a collaborative and innovative environment, ensuring quality and on-time deliverable.\n Guide the entire product lifecycle from ideation to product sunset, ensuring alignment with strategic objectives and regulatory requirements in healthcare IT.\n Cross functional collaboration with engineering, design, marketing, and operations teams to deliver scalable and impactful solutions.\n Identify new opportunities, emerging technologies, and competitive threats with market research.\n"
- },
- {
-  "id": "wd-nextgen-R-101820",
-  "source": "workday-nextgen",
-  "board": "nextgen",
-  "company": "NextGen Healthcare",
-  "title": "VP, Clinical Affairs & Patient Safety",
-  "locations": [
-   "Remote GA"
-  ],
-  "workplace": "",
-  "url": "https://nextgen.wd5.myworkdayjobs.com/NextGen_Careers/job/Remote-GA/VP--Clinical-Affairs---Patient-Safety_R-101820",
-  "posted": "2026-10-06",
-  "pay": [],
-  "eligibility": [],
-  "excerpt": "Job Description: \nReporting directly to the Chief Medical Officer, the Vice President of Clinical Affairs & Patient Safety is an executive leadership role serving as the authoritative clinical voice across NextGen Healthcare. \nThis leader drives clinical efficacy, product safety, and human-centered design across our health IT portfolio through two core strategic pillars:\nClinical Center of Excellence (CCoE) Leadership: Direct, mentor, and scale a team of clinicians and healthcare specialists who serve as embedded clinical leads, infusing real-world workflow insights and evidence-based medicine throughout the entire product development lifecycle\u2014from early concept through implementation and commercialization.\nEnterprise Patient Safety & Governance: Serve or provide direct executive oversight to the designated enterprise Patient Safety Officer and Chair of the Patient Safety Committee. Direct the Critical Issue Dispositioning (CID) program to ensure rigorous clinical risk triage, close cross-functional collaboration with R&D on root cause analyses, and transparent clinical governance. \n Strategic Clinical Leadership & Product Partnership\n Lead & Scale the Clinical Center of Excellence (CCoE): Direct, mentor, and expand a high-performing, multidisciplinary team of licensed clinicians (advanced practice providers, nurses, and clinical specialists) who serve as primary clinical subj"
- },
- {
-  "id": "wd-nextgen-R-101825",
-  "source": "workday-nextgen",
-  "board": "nextgen",
-  "company": "NextGen Healthcare",
-  "title": "Vice President, Client Management",
-  "locations": [
-   "Remote GA"
-  ],
-  "workplace": "",
-  "url": "https://nextgen.wd5.myworkdayjobs.com/NextGen_Careers/job/Remote-GA/Vice-President--Client-Management_R-101825",
-  "posted": "2026-11-10",
-  "pay": [],
-  "eligibility": [],
-  "excerpt": "Job Description: \nThe Vice President Client Management will lead strategic planning and develop and maintain RCM client relationships; develop a continuous knowledge of RCM client revenue cycle trends, and identify proactive measures for each client in line with Best Practices. \n Develop and maintain Client executive engagement and relationship management.\n Develop a new operating model for client success with different leverage models for different client segments.\n Establish analytics driven client success playbook and client dashboards.\n Proactively shape client support/service needs as we pivot to more AI/tech enabled models.\n Champion enterprise-wide process, system, and product enhancements to optimize operational performance and scalability across the discipline.\n Cultivate and manage executive-level relationships with key, high-value, and complex clients in collaboration with the Client Success team, ensuring alignment with client goals and strategic priorities.\n Provide high-level consultation and thought leadership to clients, leveraging deep revenue cycle management expertise to deliver measurable business impact.\n Oversee the analysis of operational performance metrics, identifies critical trends and risk areas, and partners with internal operational leaders to ensure Service Level Agreements (SLAs), performance targets, and client satisfaction goals are consistentl"
- },
- {
-  "id": "wd-point32health-R9501",
-  "source": "workday-point32health",
-  "board": "point32health",
-  "company": "Point32Health",
-  "title": "Director Medicare Stars Strategy",
-  "locations": [
-   "Canton, MA",
-   "(description says remote/virtual)"
-  ],
-  "workplace": "",
-  "url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Canton-MA/Director-Medicare-Stars-Strategy_R9501",
-  "posted": "2026-09-21",
+  "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Manager--Business-Implementation_JR102300",
+  "posted": "2026-11-18",
   "pay": [
-   "$145,958.40 -$218,937"
+   "Range: $112,800 - $118,000\n PCG does not sponsor newly hired foreign national workers for work authorization, including H-1B sponsorship"
   ],
   "eligibility": [],
-  "excerpt": "Who We Are \n Point32Health is a leading not-for-profit health and well-being organization dedicated to delivering high-quality, affordable healthcare. Serving nearly 2 million members, Point32Health builds on the legacy of Harvard Pilgrim Health Care and Tufts Health Plan to provide access to care and empower healthier lives for everyone. Our culture revolves around being a community of care and having shared values that guide our behaviors and decisions. We\u2019ve had a long-standing commitment to inclusion and equal healthcare access and outcomes, regardless of background; it\u2019s at the core of who we are. We value the rich mix of backgrounds, perspectives, and experiences of all of our colleagues, which helps us to provide service with empathy and better understand and meet the needs of the communities where we serve, live, and work. \n We enjoy the important work we do every day in service to our members, partners, colleagues and communities. Learn more about who we are at Point32Health .\n Job Summary \nThe Director, Medical Stars Strategy is a strategic, action-oriented leader responsible for the overall Medicare Stars strategy, planning, execution, and management of the Stars team. The Director sets and directs the enterprise Stars improvement strategy and develops initiatives that advance clinical quality and member experience goals. Partnering closely with senior leaders across"
+  "excerpt": "Public Consulting Group LLC (PCG) is a leading public sector solutions implementation and operations improvement firm that partners with health, education, and human services agencies to improve lives. Founded in 1986, PCG employs approximately 2,000 professionals throughout the U.S.\u2014all committed to delivering solutions that change lives for the better. The firm is a member of a family of companies with experience in all 50 states, and clients in three Canadian provinces and Europe. PCG offers clients a multidisciplinary approach to meet challenges, pursue opportunities, and serve constituents across the public sector. To learn more, visit www.publicconsultinggroup.com . \n Our Human Services team helps state and municipal human services and economic development agencies keep their promises\u2014responsibly and sustainably\u2014to the children, adults, and families they serve. Join us and use your professional skills to build stronger communities and better serve populations in need by making meaningful and lasting changes in government organizations. \n Services: \n Program Consulting \n Finance Consulting and Billing Services \n Applied Technology \n Outsourcing and Operations \n Strategy \n Project and Grants Management \n Assessments and Feasibility Studies \nThe Director of Apprenticeship Operations is responsible for the strategic leadership, growth, operational excellence, and financial pe"
  },
  {
   "id": "wd-surescripts-REQ3196",
@@ -5860,6 +5671,26 @@
   "posted": "2026-11-30",
   "pay": [
    "$153,000.00 - $193,800"
+  ],
+  "eligibility": [],
+  "excerpt": "At Zelis, we Get Stuff Done. So, let\u2019s get to it! \n A Little About Us \n Zelis is modernizing the healthcare financial experience across payers, providers, and healthcare consumers. We serve more than 725 payers, including the top five national health plans, regional health plans, TPAs and millions of healthcare providers and consumers across our platform of solutions. Zelis sees across the system to identify, optimize, and solve problems holistically with technology built by healthcare experts \u2013 driving real, measurable results for clients.\n At Zelis, AI is woven into the fabric of how we work. Every associate is expected - and empowered - to partner with AI to challenge the status quo, accelerate innovation, and amplify their impact. This is a place for builders with a growth mindset who act with agility, embrace change, and use modern technology to shape smarter solutions, exceptional experiences, and the future of our industry for our clients, customers, and our culture. \n A Little About You \n You bring a unique blend of personality and professional expertise to your work, inspiring others with your passion and dedication. Your career is a testament to your diverse experiences, community involvement, and the valuable lessons you've learned along the way. You are more than just your resume; you are a reflection of your achievements, the knowledge you've gained, and the person"
+ },
+ {
+  "id": "zel-JR111910",
+  "source": "zelis",
+  "company": "Zelis",
+  "title": "Sr. Director, Ideation Intelligence & Analytics",
+  "locations": [
+   "Remote, New Jersey, United States of America",
+   "St. Petersburg, Florida, United States of America",
+   "Atlanta, Georgia, United States of America",
+   "Boston, Massachusetts, United States of America",
+   "Creve Coeur, Missouri, United States of America"
+  ],
+  "url": "https://careers.zelis.com/us/en/job/ZOBZDHUSJR111910EXTERNALENUS",
+  "posted": "2026-11-20",
+  "pay": [
+   "$197,600.00 - $271,700"
   ],
   "eligibility": [],
   "excerpt": "At Zelis, we Get Stuff Done. So, let\u2019s get to it! \n A Little About Us \n Zelis is modernizing the healthcare financial experience across payers, providers, and healthcare consumers. We serve more than 725 payers, including the top five national health plans, regional health plans, TPAs and millions of healthcare providers and consumers across our platform of solutions. Zelis sees across the system to identify, optimize, and solve problems holistically with technology built by healthcare experts \u2013 driving real, measurable results for clients.\n At Zelis, AI is woven into the fabric of how we work. Every associate is expected - and empowered - to partner with AI to challenge the status quo, accelerate innovation, and amplify their impact. This is a place for builders with a growth mindset who act with agility, embrace change, and use modern technology to shape smarter solutions, exceptional experiences, and the future of our industry for our clients, customers, and our culture. \n A Little About You \n You bring a unique blend of personality and professional expertise to your work, inspiring others with your passion and dedication. Your career is a testament to your diverse experiences, community involvement, and the valuable lessons you've learned along the way. You are more than just your resume; you are a reflection of your achievements, the knowledge you've gained, and the person"

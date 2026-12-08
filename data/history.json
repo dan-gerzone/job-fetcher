@@ -261,7 +261,7 @@
 "az-5979270436": {
 "url": "https://www.adzuna.com/details/5979270436?utm_medium=api&utm_source=1c17cfe4",
 "firstSeen": "2026-11-26",
-"lastListed": "2026-12-06"
+"lastListed": "2026-12-08"
 },
 "gh-4402286009": {
 "url": "https://job-boards.greenhouse.io/swordhealth/jobs/4402286009",
@@ -407,6 +407,11 @@
 "firstSeen": "2026-11-11",
 "lastListed": "2026-11-11",
 "closed": "2026-12-04"
+},
+"gh-5466146008": {
+"url": "https://job-boards.greenhouse.io/judihealth/jobs/5466146008",
+"firstSeen": "2026-12-08",
+"lastListed": "2026-12-08"
 },
 "gh-5470437008": {
 "url": "https://www.datavant.com/about/careers/open-roles/job?gh_jid=5470437008",
@@ -1665,6 +1670,11 @@
 "firstSeen": "2026-11-11",
 "lastListed": "2026-12-08"
 },
+"jb-acentra-9486": {
+"url": "https://careers.acentra.com/jobs/9486",
+"firstSeen": "2026-12-08",
+"lastListed": "2026-12-08"
+},
 "jb-innovage-7168": {
 "url": "https://careers.innovage.com/jobs/7168",
 "firstSeen": "2026-11-11",
@@ -2264,7 +2274,8 @@
 "tb-mol-103784107136": {
 "url": "https://careers.molinahealthcare.com/job/united-states/program-director-quality-improvement-remote-in-ohio/21726/103784107136",
 "firstSeen": "2026-11-25",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-08"
 },
 "tb-mol-99817590400": {
 "url": "https://careers.molinahealthcare.com/job/united-states/director-medical-economics-remote/21726/99817590400",
@@ -2784,7 +2795,8 @@
 "wd-agilonhealth-R003689": {
 "url": "https://agilonhealth.wd1.myworkdayjobs.com/External/job/Remote---USA/Regional-Director--Operations_R003689",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-06"
+"lastListed": "2026-12-06",
+"closed": "2026-12-08"
 },
 "wd-agilonhealth-R003693": {
 "url": "https://agilonhealth.wd1.myworkdayjobs.com/External/job/Remote---USA/Director--Quality-Performance-Operations_R003693",
@@ -2904,12 +2916,14 @@
 "wd-bdx-R-558443": {
 "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NJ---Franklin-Lakes/GVP---GPO-Strategy-and-Health-Systems_R-558443",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-05"
+"lastListed": "2026-12-05",
+"closed": "2026-12-08"
 },
 "wd-cardinalhealth-20190859": {
 "url": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/US-Nationwide-FIELD/Director--AI-Strategy---Business-Transformation_20190859",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-05"
+"lastListed": "2026-12-05",
+"closed": "2026-12-08"
 },
 "wd-cardinalhealth-20191134": {
 "url": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/OH-Ohio-FIELD/Director--AI---Emerging-Technology-Risk_20191134",
@@ -3976,7 +3990,7 @@
 "wd-pcg-JR102300": {
 "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Manager--Business-Implementation_JR102300",
 "firstSeen": "2026-11-18",
-"lastListed": "2026-12-06"
+"lastListed": "2026-12-08"
 },
 "wd-point32health-R9501": {
 "url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Canton-MA/Director-Medicare-Stars-Strategy_R9501",
@@ -4291,7 +4305,7 @@
 "zel-JR111910": {
 "url": "https://careers.zelis.com/us/en/job/ZOBZDHUSJR111910EXTERNALENUS",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-12-07"
+"lastListed": "2026-12-08"
 },
 "zel-JR112004": {
 "url": "https://careers.zelis.com/us/en/job/ZOBZDHUSJR112004EXTERNALENUS",
