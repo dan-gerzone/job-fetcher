@@ -1349,6 +1349,11 @@
 "firstSeen": "2026-11-22",
 "lastListed": "2026-12-10"
 },
+"hm-medtronic--director-renal-denervation-rdn-health-economics-policy-reimbursement-dire": {
+"url": "https://himalayas.app/companies/medtronic/jobs/director-renal-denervation-rdn-health-economics-policy-reimbursement-dire",
+"firstSeen": "2026-12-10",
+"lastListed": "2026-12-10"
+},
 "hm-molina-healthcare--director-payment-integrity-analytics-strategy-remote": {
 "url": "https://himalayas.app/companies/molina-healthcare/jobs/director-payment-integrity-analytics-strategy-remote",
 "firstSeen": "2026-12-07",
@@ -1368,6 +1373,11 @@
 "url": "https://himalayas.app/companies/navitus-health-solutions/jobs/director-analytics-and-data",
 "firstSeen": "2026-11-17",
 "lastListed": "2026-11-18"
+},
+"hm-navitus-health-solutions--director-provider-relations-rph-8230796207": {
+"url": "https://himalayas.app/companies/navitus-health-solutions/jobs/director-provider-relations-rph-8230796207",
+"firstSeen": "2026-12-10",
+"lastListed": "2026-12-10"
 },
 "hm-novartis--director-field-intelligence-strategy-governance": {
 "url": "https://himalayas.app/companies/novartis/jobs/director-field-intelligence-strategy-governance",
@@ -1642,7 +1652,8 @@
 "ic-navitus-6508": {
 "url": "https://careers-navitus.icims.com/jobs/6508/director%2c-provider-relations-%28rph%29/job",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-10"
+"lastListed": "2026-12-10",
+"closed": "2026-12-10"
 },
 "ic-navitus-6917": {
 "url": "https://careers-navitus.icims.com/jobs/6917/sr.-director%2c-industry-and-payor-strategy/job",
@@ -2243,6 +2254,11 @@
 "firstSeen": "2026-12-09",
 "lastListed": "2026-12-10"
 },
+"tb-csh-104426916944": {
+"url": "https://www.commonspirit.careers/job/chicago/sys-vp-clinical-informatics-care-transformation/35300/104426916944",
+"firstSeen": "2026-12-10",
+"lastListed": "2026-12-10"
+},
 "tb-csh-92581005584": {
 "url": "https://www.commonspirit.careers/job/colorado-springs/director-quality-and-patient-safety-officer/35300/92581005584",
 "firstSeen": "2026-11-11",
@@ -2644,7 +2660,8 @@
 "uhg-103700370064": {
 "url": "https://careers.unitedhealthgroup.com/job/boston/vp-of-product-innovation-ai-and-product-office-remote-in-boston-houston-indianapolis-minneapolis-or/34088/103700370064",
 "firstSeen": "2026-11-23",
-"lastListed": "2026-12-10"
+"lastListed": "2026-12-10",
+"closed": "2026-12-10"
 },
 "uhg-103711347232": {
 "url": "https://careers.unitedhealthgroup.com/job/boston/sr-director-ux-product-design-ai-and-product-office-remote-in-boston-houston-indianapolis-or-southe/34088/103711347232",
@@ -2732,6 +2749,11 @@
 },
 "uhg-104404768992": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/vp-compensation-optum-health/34088/104404768992",
+"firstSeen": "2026-12-10",
+"lastListed": "2026-12-10"
+},
+"uhg-104432635296": {
+"url": "https://careers.unitedhealthgroup.com/job/houston/sr-director-of-product-management-ai-and-product-office-remote-in-houston-tx/34088/104432635296",
 "firstSeen": "2026-12-10",
 "lastListed": "2026-12-10"
 },
@@ -2919,12 +2941,12 @@
 "wd-availity-R0007706": {
 "url": "https://availity.wd1.myworkdayjobs.com/Availity_Careers_US/job/Remote---United-States/Product-Director---Intelligent-Gateway--Remote-_R0007706",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-08"
+"lastListed": "2026-12-10"
 },
 "wd-availity-R0008391": {
 "url": "https://availity.wd1.myworkdayjobs.com/Availity_Careers_US/job/Remote---United-States/Director--Product-Management--PDM--Remote-_R0008391",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-08"
+"lastListed": "2026-12-10"
 },
 "wd-availity-R0008564": {
 "url": "https://availity.wd1.myworkdayjobs.com/Availity_Careers_US/job/Remote---United-States/Deputy-CISO_R0008564",
@@ -2950,8 +2972,7 @@
 "wd-bcbsnc-RQ0019771": {
 "url": "https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC/job/Remote-Flex---North-Carolina/Director--Commercial-Markets-Strategy_RQ0019771",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-11-13",
-"closed": "2026-11-14"
+"lastListed": "2026-12-10"
 },
 "wd-bcbst-R-52220": {
 "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Managing-Director--Enterprise-Quality_R-52220",
@@ -3001,7 +3022,12 @@
 "wd-caresource-R14193": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Ohio-WFH/VP--Market-Operations-Preferred-Experience-in-Managed-Care---Live-In-Ohio--_R14193",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-10"
+},
+"wd-caresource-R14277": {
+"url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Director--Grievance-and-Appeals-Preferred-Experience-In-Managed-Care-_R14277",
+"firstSeen": "2026-12-10",
+"lastListed": "2026-12-10"
 },
 "wd-caresource-R14309": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Network-Strategy-Director-Preferred-Experience-In-Managed-Care-_R14309",
@@ -3012,7 +3038,7 @@
 "wd-caresource-R14310": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Network-Strategy-Director-Preferred-Experience-In-Managed-Care-_R14310",
 "firstSeen": "2026-12-09",
-"lastListed": "2026-12-09"
+"lastListed": "2026-12-10"
 },
 "wd-caresource-R14584": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Director--Integrated-Care-Program-Management---Operations_R14584",
@@ -3040,7 +3066,7 @@
 "wd-caresource-R14626": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Director--LTSS-Provider-Engagement---Performance--Must-be-able-to-commute-to-Massachusetts-_R14626",
 "firstSeen": "2026-12-09",
-"lastListed": "2026-12-09"
+"lastListed": "2026-12-10"
 },
 "wd-caresource-R14668": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Director--Population-Health_R14668",
@@ -3157,7 +3183,7 @@
 "wd-cityblockhealth-R-1456": {
 "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/USA/Director--Data-Analytics_R-1456",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-09"
+"lastListed": "2026-12-10"
 },
 "wd-cityblockhealth-R-1622": {
 "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/NC---Remote/VP--Market-Medical-Practice_R-1622",
@@ -3459,7 +3485,8 @@
 "wd-cvs-R1097798": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Work-from-home/Lead-Director--Behavioral-Health---Specialty-Programs_R1097798",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-10"
 },
 "wd-cvs-R1099192": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Field-Illinois/Lead-Director--Program-Management_R1099192",
@@ -3773,7 +3800,7 @@
 "wd-hum-R-432161": {
 "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-New-York/Director--Supplemental-Benefits-Strategy---Transformation_R-432161",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-10"
 },
 "wd-hum-R-433818": {
 "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Director--Corporate-Strategy_R-433818",
@@ -3786,6 +3813,16 @@
 "firstSeen": "2026-11-09",
 "lastListed": "2026-11-09",
 "closed": "2026-11-10"
+},
+"wd-hum-R-438123": {
+"url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-South-Carolina/Director--Health-Services_R-438123",
+"firstSeen": "2026-12-10",
+"lastListed": "2026-12-10"
+},
+"wd-hum-R-438151": {
+"url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Kentucky/Associate-VP--Technology-Solutions_R-438151",
+"firstSeen": "2026-12-10",
+"lastListed": "2026-12-10"
 },
 "wd-huron-JR-0014024": {
 "url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Boston---225-Franklin-St/Consulting-Senior-Director---Innosight-Healthcare-Provider-Strategy---Innovation_JR-0014024",
@@ -3825,7 +3862,7 @@
 "wd-illumina-43611-JOB": {
 "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Director--Global-Market-Access-Strategy---Oncology--Remote-_43611-JOB",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-05"
+"lastListed": "2026-12-10"
 },
 "wd-insulet-REQ-2026-18476": {
 "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Heredia-Costa-Rica/Director--Quality-Operations_REQ-2026-18476",
@@ -3863,7 +3900,8 @@
 "wd-jj-R-110558": {
 "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Spring-House-Pennsylvania-United-States-of-America/Director--Technical-Product-Management---Large-Molecule-Discovery_R-110558-1",
 "firstSeen": "2026-11-17",
-"lastListed": "2026-12-01"
+"lastListed": "2026-12-01",
+"closed": "2026-12-10"
 },
 "wd-jj-R-111739": {
 "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Beerse-Antwerp-Belgium/Director--Technical-Product-Management---Large-Molecule-Discovery_R-111739-1",
@@ -3995,7 +4033,7 @@
 "wd-modmed-R5333": {
 "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Remote---USA/Senior-Director--Demand-Generation_R5333",
 "firstSeen": "2026-11-20",
-"lastListed": "2026-12-09"
+"lastListed": "2026-12-10"
 },
 "wd-nextgen-R-101794": {
 "url": "https://nextgen.wd5.myworkdayjobs.com/NextGen_Careers/job/Remote-GA/Vice-President--Product-Strategy---Pricing_R-101794",
@@ -4059,7 +4097,7 @@
 "wd-point32health-R9501": {
 "url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Canton-MA/Director-Medicare-Stars-Strategy_R9501",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-09"
+"lastListed": "2026-12-10"
 },
 "wd-premierinc-R0008347": {
 "url": "https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Remote/Senior-Director-Advisory-Services_R0008347",
@@ -4146,7 +4184,8 @@
 "wd-surescripts-REQ3196": {
 "url": "https://surescripts.wd503.myworkdayjobs.com/surescriptscareers/job/United-States/Director-Product-Operations_REQ3196-1",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-10"
+"lastListed": "2026-12-10",
+"closed": "2026-12-10"
 },
 "wd-surescripts-REQ3290": {
 "url": "https://surescripts.wd503.myworkdayjobs.com/surescriptscareers/job/United-States/VP-Business-Technology-Solutions-and-Customer-Operations_REQ3290-1",
@@ -4164,6 +4203,11 @@
 "firstSeen": "2026-11-25",
 "lastListed": "2026-12-03",
 "closed": "2026-12-04"
+},
+"wd-tegria-JR1552": {
+"url": "https://tegria.wd12.myworkdayjobs.com/EXT/job/Vice-President--Global-Delivery_JR1552",
+"firstSeen": "2026-12-10",
+"lastListed": "2026-12-10"
 },
 "wd-teladoc-JR21357": {
 "url": "https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/USA---Any-Location-Remote/Head-of-Cardiometabolic-Solutions_JR21357",
@@ -4328,7 +4372,7 @@
 "wd-zoll-R19646": {
 "url": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/US-CO-Remote/Director--Product-Management--EMS-Patient-Charting-Solutions_R19646",
 "firstSeen": "2026-12-03",
-"lastListed": "2026-12-05"
+"lastListed": "2026-12-10"
 },
 "wk-1F3764CC6F": {
 "url": "https://apply.workable.com/innovaccer-analytics/j/1F3764CC6F/",
@@ -4362,7 +4406,8 @@
 "wk-951F25EC3F": {
 "url": "https://apply.workable.com/innovaccer-analytics/j/951F25EC3F/",
 "firstSeen": "2026-11-19",
-"lastListed": "2026-12-10"
+"lastListed": "2026-12-10",
+"closed": "2026-12-10"
 },
 "wk-D9EEDBC638": {
 "url": "https://apply.workable.com/innovaccer-analytics/j/D9EEDBC638/",
