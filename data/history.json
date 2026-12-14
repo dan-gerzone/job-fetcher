@@ -1778,7 +1778,8 @@
 "ic-navitus-6964": {
 "url": "https://careers-navitus.icims.com/jobs/6964/sr.-director%2c-product-operations-%26-governance/job",
 "firstSeen": "2026-11-13",
-"lastListed": "2026-12-14"
+"lastListed": "2026-12-14",
+"closed": "2026-12-14"
 },
 "ic-navitus-7548": {
 "url": "https://careers-navitus.icims.com/jobs/7548/sr.-market-vp%2c-pbm-consultant-relations/job",
@@ -2375,8 +2376,7 @@
 "sf-gainwell-1449500900": {
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Director%2C-Medicaid-Rebate-Operations-and-Implementations-AZ-99999/1449500900/",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-12",
-"closed": "2026-12-12"
+"lastListed": "2026-12-14"
 },
 "sf-gainwell-1452385000": {
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Vice-President%2C-Rx-Engagement-Lead-MO-99999/1452385000/",
@@ -2593,6 +2593,11 @@
 "firstSeen": "2026-11-09",
 "lastListed": "2026-11-11",
 "closed": "2026-11-12"
+},
+"uhg-102203339408": {
+"url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-payment-products-remote/34088/102203339408",
+"firstSeen": "2026-12-14",
+"lastListed": "2026-12-14"
 },
 "uhg-102207980656": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/director-product-management-notional-products-remote/34088/102207980656",
@@ -2837,7 +2842,8 @@
 "uhg-103735169472": {
 "url": "https://careers.unitedhealthgroup.com/job/boston/sr-director-of-product-management-ai-and-product-office-remote-in-boston-houston-indianapolis-or-so/34088/103735169472",
 "firstSeen": "2026-11-24",
-"lastListed": "2026-12-14"
+"lastListed": "2026-12-14",
+"closed": "2026-12-14"
 },
 "uhg-103735169680": {
 "url": "https://careers.unitedhealthgroup.com/job/boston/vp-of-product-agentic-platform-ai-and-product-office-remote-in-boston-houston-indianapolis-minneapo/34088/103735169680",
@@ -2913,7 +2919,8 @@
 "uhg-104312709184": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/sr-director-technical-product-management-remote/34088/104312709184",
 "firstSeen": "2026-12-07",
-"lastListed": "2026-12-14"
+"lastListed": "2026-12-14",
+"closed": "2026-12-14"
 },
 "uhg-104404768992": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/vp-compensation-optum-health/34088/104404768992",
@@ -4105,7 +4112,8 @@
 "wd-jj-R-093873": {
 "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/New-Brunswick-New-Jersey-United-States-of-America/Director--AI-Strategy---Transformation_R-093873-1",
 "firstSeen": "2026-12-05",
-"lastListed": "2026-12-05"
+"lastListed": "2026-12-05",
+"closed": "2026-12-14"
 },
 "wd-jj-R-109588": {
 "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/New-Brunswick-New-Jersey-United-States-of-America/Senior-Director--Immunology--AI-Systems_R-109588",
@@ -4122,7 +4130,8 @@
 "wd-jj-R-111739": {
 "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Beerse-Antwerp-Belgium/Director--Technical-Product-Management---Large-Molecule-Discovery_R-111739-1",
 "firstSeen": "2026-11-17",
-"lastListed": "2026-12-05"
+"lastListed": "2026-12-05",
+"closed": "2026-12-14"
 },
 "wd-jointcommission-JR100030": {
 "url": "https://jointcommission.wd1.myworkdayjobs.com/JC/job/United-States/Field-Director---Laboratory-Accreditation_JR100030",
@@ -4246,6 +4255,16 @@
 "lastListed": "2026-11-17",
 "closed": "2026-11-17"
 },
+"wd-merative-JR01771": {
+"url": "https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Portfolio-Manager--Technology-Product-Management_JR01771",
+"firstSeen": "2026-12-14",
+"lastListed": "2026-12-14"
+},
+"wd-merative-JR01772": {
+"url": "https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Manager--Product-Operations---UX_JR01772",
+"firstSeen": "2026-12-14",
+"lastListed": "2026-12-14"
+},
 "wd-modmed-R4635": {
 "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Remote---USA/Director--Implementation-Services--Enterprise_R4635-1",
 "firstSeen": "2026-11-11",
@@ -4324,7 +4343,7 @@
 "wd-point32health-R9501": {
 "url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Canton-MA/Director-Medicare-Stars-Strategy_R9501",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-12"
+"lastListed": "2026-12-14"
 },
 "wd-premierinc-R0008347": {
 "url": "https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Remote/Senior-Director-Advisory-Services_R0008347",
@@ -4466,6 +4485,11 @@
 "wd-urban-R-801661": {
 "url": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Senior-Director--AI-Studio_R-801661",
 "firstSeen": "2026-11-11",
+"lastListed": "2026-12-14"
+},
+"wd-veradigm-JR11157": {
+"url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Remote---US/Director--RCS-Solutions_JR11157",
+"firstSeen": "2026-12-14",
 "lastListed": "2026-12-14"
 },
 "wd-vizient-33884R": {
@@ -4624,6 +4648,11 @@
 "firstSeen": "2026-11-09",
 "lastListed": "2026-12-09",
 "closed": "2026-12-09"
+},
+"wk-5B76ED7848": {
+"url": "https://apply.workable.com/innovaccer-analytics/j/5B76ED7848/",
+"firstSeen": "2026-12-14",
+"lastListed": "2026-12-14"
 },
 "wk-7414178934": {
 "url": "https://apply.workable.com/innovaccer-analytics/j/7414178934/",

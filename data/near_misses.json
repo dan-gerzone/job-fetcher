@@ -208,15 +208,6 @@
 },
 {
 "company": "AdventHealth",
-"title": "VP CMO UCM AH GlenOaks",
-"why": "function",
-"locations": [
-"ADVENTHEALTH GLENOAKS"
-],
-"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-GLENOAKS/VP-CMO-UCM-AH-GlenOaks_R-0374850"
-},
-{
-"company": "AdventHealth",
 "title": "VP CMO Winter Garden & Clermont",
 "why": "function",
 "locations": [
@@ -378,24 +369,6 @@
 "url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Med-Grp-525-W-Brown-Rd-Suite-9/Senior-Director--Division-Operations_R4460381"
 },
 {
-"company": "ChristianaCare",
-"title": "Director, Laboratory Operations MT/MLS ASCP",
-"why": "function",
-"locations": [
-"Newark, DE"
-],
-"url": "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/Director--Laboratory-Operations---Newark_JR93801"
-},
-{
-"company": "ChristianaCare",
-"title": "Neurology Residency Program Director",
-"why": "function",
-"locations": [
-"Christiana Hospital"
-],
-"url": "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Christiana-Hospital/Neurology-Residency-Program-Director_JR87826"
-},
-{
 "company": "Gates Foundation",
 "title": "Deputy Director, Assurance and Controls",
 "why": "function",
@@ -459,6 +432,24 @@
 "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Intermountain-Medical-Center/Director-of-Cardiovascular-Research-and-Faculty_R165081-1"
 },
 {
+"company": "Marathon Health",
+"title": "Director Operations - Alaska",
+"why": "function",
+"locations": [
+"AK-Remote"
+],
+"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/AK-Remote/Director-Operations---Alaska_JR107166"
+},
+{
+"company": "Marathon Health",
+"title": "Lab Director - Claysburg & Altoona, PA",
+"why": "function",
+"locations": [
+"2 Locations"
+],
+"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Claysburg/Lab-Director---Claysburg---Altoona--PA_JR105621"
+},
+{
 "company": "Merit Medical",
 "title": "Director, Shared Services",
 "why": "function",
@@ -466,15 +457,6 @@
 "Remote - USA"
 ],
 "url": "https://merit.wd503.myworkdayjobs.com/Merit/job/Remote---USA/Director--Shared-Services_JR118040"
-},
-{
-"company": "RAND",
-"title": "Director, China Research Center, and Distinguished Tang Chair in China Research",
-"why": "function",
-"locations": [
-"3 Locations"
-],
-"url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Director--China-Research-Center--and-Distinguished-Chair-in-China-Research_R3568"
 },
 {
 "company": "Tandem Diabetes Care",
@@ -585,6 +567,25 @@
 "url": "https://aha.wd501.myworkdayjobs.com/AHA/job/Chicago/Director--Workday-Platforms_"
 },
 {
+"company": "Blue Cross Blue Shield of Massachusetts",
+"title": "Director, Government Legislative Affairs",
+"why": "location",
+"locations": [
+"Boston"
+],
+"url": "https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Boston/Director--Government-Legislative-Affairs_R08761"
+},
+{
+"company": "Blue Cross Blue Shield of Massachusetts",
+"title": "Vice President, Enterprise Risk Management",
+"why": "location",
+"locations": [
+"Boston",
+"Hingham"
+],
+"url": "https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Boston/Vice-President--Enterprise-Risk-Management_R09069-1"
+},
+{
 "company": "Cambia Health Solutions",
 "title": "Vice President Stars Performance",
 "why": "location",
@@ -619,17 +620,6 @@
 "title": "Executive Director",
 "why": "location",
 "locations": [
-"Greater New York - Westchester",
-"Melville, NY",
-"Greater New York - Long Island"
-],
-"url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/Greater-New-York---Westchester/Executive-Director_JR100716"
-},
-{
-"company": "Cystic Fibrosis Foundation",
-"title": "Executive Director",
-"why": "location",
-"locations": [
 "Palm Beach, FL",
 "West Palm Beach, FL",
 "Fort Lauderdale, FL"
@@ -647,22 +637,13 @@
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712"
 },
 {
-"company": "Lumeris",
-"title": "Director, Partner Operations",
+"company": "Gates Foundation",
+"title": "Deputy Director, Strategy Planning and Management - EO & PGRP",
 "why": "location",
 "locations": [
-"New Hampshire"
+"Nairobi, Kenya"
 ],
-"url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/New-Hampshire/Director--Partner-Operations_R0007120-1"
-},
-{
-"company": "Lumeris",
-"title": "Vice President, Product and Solutions Management \u2013 Agentic Services (Hybrid-Boston)",
-"why": "location",
-"locations": [
-"Massachusetts"
-],
-"url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/Massachusetts/Director--Product-and-Solutions-Management---Agentic-Services_R0007031"
+"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Nairobi-Kenya/Deputy-Director--Strategy-Planning-and-Management---EO---PGRP_B021930-1"
 },
 {
 "company": "ModMed",
@@ -681,6 +662,69 @@
 "Hyderabad, India"
 ],
 "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332"
+},
+{
+"company": "Point32Health",
+"title": "Director, Affordability",
+"why": "location",
+"locations": [
+"Canton, MA"
+],
+"url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Canton-MA/Director--Affordability_R9597"
+},
+{
+"company": "Point32Health",
+"title": "Director, Research Computing, Data & Technology",
+"why": "location",
+"locations": [
+"Boston, MA"
+],
+"url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Boston-MA/Director--Research--Computing--Data---Technology_R9552"
+},
+{
+"company": "Point32Health",
+"title": "Program Director",
+"why": "location",
+"locations": [
+"Canton, MA"
+],
+"url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Canton-MA/Program-Director_R9620"
+},
+{
+"company": "Prime Therapeutics",
+"title": "Director Client Financial Strategy - Remote",
+"why": "location",
+"locations": [
+"Home"
+],
+"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Director-Client-Financial-Strategy---Remote_R-17526"
+},
+{
+"company": "Prime Therapeutics",
+"title": "Director of Enterprise Integration - Remote",
+"why": "location",
+"locations": [
+"Home"
+],
+"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Director-of-Enterprise-Integration---Remote_R-17481"
+},
+{
+"company": "Prime Therapeutics",
+"title": "Director, Clinical Strategy and Integrated Specialty Solutions - Remote",
+"why": "location",
+"locations": [
+"Home"
+],
+"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Specialty-Clinical-Program-Director_R-17502"
+},
+{
+"company": "Prime Therapeutics",
+"title": "Sr Director Analytics - REMOTE",
+"why": "location",
+"locations": [
+"Home"
+],
+"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Sr-Director-Analytics---REMOTE_R-17606"
 },
 {
 "company": "Progyny",
@@ -762,14 +806,5 @@
 "Raleigh, NC"
 ],
 "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director--Enterpise-Data-Management_JR11066-1"
-},
-{
-"company": "Veradigm",
-"title": "Director, RCS Solutions",
-"why": "location",
-"locations": [
-"Raleigh, NC"
-],
-"url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director--RCS-Solutions_JR11157"
 }
 ]
