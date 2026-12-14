@@ -279,6 +279,42 @@
 "url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-HEADQUARTERS/VP--Workforce-Experience_R-0421352"
 },
 {
+"company": "Agilent",
+"title": "Director, Americas Benefits",
+"why": "function",
+"locations": [
+"2 Locations"
+],
+"url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Director--Global-Benefits_4041084"
+},
+{
+"company": "Agilent",
+"title": "Director, Automation Enablement",
+"why": "function",
+"locations": [
+"US-CA-Santa Clara"
+],
+"url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Director--Automation-Enablement_4040822"
+},
+{
+"company": "Agilent",
+"title": "Director, Services & Support",
+"why": "function",
+"locations": [
+"India-Bangalore"
+],
+"url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/India-Bangalore/Director--Services---Support_4040980"
+},
+{
+"company": "Agilent",
+"title": "Service Delivery Director",
+"why": "function",
+"locations": [
+"US-WI-Remote Location"
+],
+"url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-WI-Remote-Location/Service-Delivery-Director_4039705"
+},
+{
 "company": "Banner Health",
 "title": "Associate VP, Internal Assurance",
 "why": "function",
@@ -495,6 +531,15 @@
 "url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-TAMPA/VP--Strategy---Growth--Region-1--WFD_R-0396320"
 },
 {
+"company": "Agilent",
+"title": "Director, IP Strategy & Technology Intelligence",
+"why": "location",
+"locations": [
+"US-CA-Santa Clara"
+],
+"url": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Director--IP-Strategy---Technology-Intelligence_4040632"
+},
+{
 "company": "American Hospital Association",
 "title": "Director, AONL Member Engagement",
 "why": "location",
@@ -511,6 +556,34 @@
 "Chicago"
 ],
 "url": "https://aha.wd501.myworkdayjobs.com/AHA/job/Chicago/Director--Workday-Platforms_"
+},
+{
+"company": "Blue Cross Blue Shield Association",
+"title": "Federal Affairs Director",
+"why": "location",
+"locations": [
+"US DC 9th St NW"
+],
+"url": "https://bcbsa.wd1.myworkdayjobs.com/Careers/job/US-DC-9th-St-NW/Federal-Affairs-Director_JR5959"
+},
+{
+"company": "Blue Cross Blue Shield of Massachusetts",
+"title": "Director, Government Legislative Affairs",
+"why": "location",
+"locations": [
+"Boston"
+],
+"url": "https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Boston/Director--Government-Legislative-Affairs_R08761"
+},
+{
+"company": "Blue Cross Blue Shield of Massachusetts",
+"title": "Vice President, Enterprise Risk Management",
+"why": "location",
+"locations": [
+"Boston",
+"Hingham"
+],
+"url": "https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Boston/Vice-President--Enterprise-Risk-Management_R09069-1"
 },
 {
 "company": "Cambia Health Solutions",
@@ -575,6 +648,24 @@
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712"
 },
 {
+"company": "Enovis",
+"title": "Director Quality Assurance",
+"why": "location",
+"locations": [
+"San Daniele del Friuli, Friuli Venezia-Giulia, Italy"
+],
+"url": "https://enovis.wd5.myworkdayjobs.com/enovis/job/San-Daniele-del-Friuli-Friuli-Venezia-Giulia-Italy/Director-Quality-Assurance_R0034532"
+},
+{
+"company": "Lumeris",
+"title": "Vice President, Product and Solutions Management \u2013 Agentic Services (Hybrid-Boston)",
+"why": "location",
+"locations": [
+"Massachusetts"
+],
+"url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/Massachusetts/Director--Product-and-Solutions-Management---Agentic-Services_R0007031"
+},
+{
 "company": "ModMed",
 "title": "Director, RCM Digital Innovation",
 "why": "location",
@@ -591,6 +682,15 @@
 "Hyderabad, India"
 ],
 "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332"
+},
+{
+"company": "Progyny",
+"title": "Senior Director, Product & Member Journey Analytics",
+"why": "location",
+"locations": [
+"New York, New York"
+],
+"url": "https://progyny.wd5.myworkdayjobs.com/progyny/job/New-York-New-York/Senior-Director--Product---Member-Journey-Analytics_JR101171"
 },
 {
 "company": "SCAN Health Plan",
@@ -672,5 +772,14 @@
 "Raleigh, NC"
 ],
 "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director--RCS-Solutions_JR11157"
+},
+{
+"company": "athenahealth",
+"title": "Director of Partner Ecosystem Growth",
+"why": "location",
+"locations": [
+"Boston MA"
+],
+"url": "https://athenahealth.wd1.myworkdayjobs.com/External/job/Boston-MA/Director-of-Partner-Ecosystem-Growth_R15706"
 }
 ]
