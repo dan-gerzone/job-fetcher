@@ -64,15 +64,6 @@
 },
 {
 "company": "AdventHealth",
-"title": "Director of Consumer Access",
-"why": "function",
-"locations": [
-"ADVENTHEALTH HEADQUARTERS"
-],
-"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-HEADQUARTERS/Director-of-Consumer-Access_R-0419307"
-},
-{
-"company": "AdventHealth",
 "title": "Director of Emergency Services",
 "why": "function",
 "locations": [
@@ -133,6 +124,15 @@
 "AH SUPPORT CENTER"
 ],
 "url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/AH-SUPPORT-CENTER/Director-of-Virtual-Care_R-0413657"
+},
+{
+"company": "AdventHealth",
+"title": "Director, Cancer Institute",
+"why": "function",
+"locations": [
+"ADVENTHEALTH WATERMAN"
+],
+"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-WATERMAN/Director--Cancer-Institute_R-0413689"
 },
 {
 "company": "AdventHealth",
@@ -250,6 +250,15 @@
 "ADVENTHEALTH 6061 S WILLOW"
 ],
 "url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-6061-S-WILLOW/VP-Primary-Care-Operations---Rocky-Mountain-Region_R-0382291"
+},
+{
+"company": "AdventHealth",
+"title": "VP Risk and Safety Operations, CFD",
+"why": "function",
+"locations": [
+"ADVENTHEALTH ORLANDO"
+],
+"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-ORLANDO/VP-Risk-and-Safety-Operations--CFD_R-0419219-1"
 },
 {
 "company": "AdventHealth",
@@ -376,6 +385,42 @@
 "Intermountain Health Intermountain Medical Center"
 ],
 "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Intermountain-Medical-Center/Director-of-Cardiovascular-Research-and-Faculty_R165081-1"
+},
+{
+"company": "Marathon Health",
+"title": "Director Operations - Alaska",
+"why": "function",
+"locations": [
+"AK-Remote"
+],
+"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/AK-Remote/Director-Operations---Alaska_JR107166"
+},
+{
+"company": "Marathon Health",
+"title": "Lab Director - Claysburg & Altoona, PA",
+"why": "function",
+"locations": [
+"2 Locations"
+],
+"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Claysburg/Lab-Director---Claysburg---Altoona--PA_JR105621"
+},
+{
+"company": "Merit Medical",
+"title": "Director, Shared Services",
+"why": "function",
+"locations": [
+"Remote - USA"
+],
+"url": "https://merit.wd503.myworkdayjobs.com/Merit/job/Remote---USA/Director--Shared-Services_JR118040"
+},
+{
+"company": "RAND",
+"title": "Director, China Research Center, and Distinguished Tang Chair in China Research",
+"why": "function",
+"locations": [
+"3 Locations"
+],
+"url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Director--China-Research-Center--and-Distinguished-Chair-in-China-Research_R3568"
 },
 {
 "company": "Tandem Diabetes Care",
@@ -564,6 +609,33 @@
 "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332"
 },
 {
+"company": "Prime Therapeutics",
+"title": "Director Client Financial Strategy - Remote",
+"why": "location",
+"locations": [
+"Home"
+],
+"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Director-Client-Financial-Strategy---Remote_R-17526"
+},
+{
+"company": "Prime Therapeutics",
+"title": "Director, Clinical Strategy and Integrated Specialty Solutions - Remote",
+"why": "location",
+"locations": [
+"Home"
+],
+"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Specialty-Clinical-Program-Director_R-17502"
+},
+{
+"company": "Prime Therapeutics",
+"title": "Sr Director Analytics - REMOTE",
+"why": "location",
+"locations": [
+"Home"
+],
+"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Sr-Director-Analytics---REMOTE_R-17606"
+},
+{
 "company": "SCAN Health Plan",
 "title": "Director Market Performance",
 "why": "location",
@@ -618,6 +690,15 @@
 "url": "https://tegria.wd12.myworkdayjobs.com/EXT/job/California/Director--Payer_JR861"
 },
 {
+"company": "The Joint Commission",
+"title": "Director, Product Delivery",
+"why": "location",
+"locations": [
+"Oakbrook Terrace"
+],
+"url": "https://jointcommission.wd1.myworkdayjobs.com/JC/job/Oakbrook-Terrace/Director--Product-Delivery_JR100043"
+},
+{
 "company": "Veradigm",
 "title": "Director Product Management - Care Coordination",
 "why": "location",
@@ -634,16 +715,5 @@
 "Raleigh, NC"
 ],
 "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director--Enterpise-Data-Management_JR11066-1"
-},
-{
-"company": "Waystar",
-"title": "VP, Business Analytics",
-"why": "location",
-"locations": [
-"Atlanta, GA",
-"Louisville, KY",
-"Lehi, UT"
-],
-"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Business-Analytics_R3441"
 }
 ]

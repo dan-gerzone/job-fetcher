@@ -268,7 +268,7 @@
 "az-5979270436": {
 "url": "https://www.adzuna.com/details/5979270436?utm_medium=api&utm_source=1c17cfe4",
 "firstSeen": "2026-11-26",
-"lastListed": "2026-12-08"
+"lastListed": "2026-12-15"
 },
 "az-6002490744": {
 "url": "https://www.adzuna.com/details/6002490744?utm_medium=api&utm_source=1c17cfe4",
@@ -726,6 +726,11 @@
 "firstSeen": "2026-11-26",
 "lastListed": "2026-12-15"
 },
+"gj-colorado-5581002": {
+"url": "https://www.governmentjobs.com/careers/colorado/jobs/5581002/forensic-support-team-director-program-management-iii-forensic-services-departm",
+"firstSeen": "2026-12-15",
+"lastListed": "2026-12-15"
+},
 "goog-117790295533200070": {
 "url": "https://www.google.com/about/careers/applications/jobs/results/117790295533200070-partner-delivery-success-lead-coe",
 "firstSeen": "2026-12-11",
@@ -839,7 +844,8 @@
 "gt-101687249": {
 "url": "https://jobs.ashbyhq.com/headway/e8f3d431-5e3a-4846-99ff-664eed688ffb",
 "firstSeen": "2026-12-15",
-"lastListed": "2026-12-15"
+"lastListed": "2026-12-15",
+"closed": "2026-12-15"
 },
 "gt-101877090": {
 "url": "https://boards.greenhouse.io/precisionmedicinegroup/jobs/6275942004",
@@ -2067,9 +2073,19 @@
 "lastListed": "2026-12-01",
 "closed": "2026-12-02"
 },
+"lv-69b1e45c-901e-4971-9430-91a6a12c45df": {
+"url": "https://jobs.lever.co/aledade/69b1e45c-901e-4971-9430-91a6a12c45df",
+"firstSeen": "2026-12-15",
+"lastListed": "2026-12-15"
+},
 "lv-6d8a486b-325c-4650-af04-8774e381d72a": {
 "url": "https://jobs.lever.co/veeva/6d8a486b-325c-4650-af04-8774e381d72a",
 "firstSeen": "2026-11-11",
+"lastListed": "2026-12-15"
+},
+"lv-72762ffb-01ca-4476-bdfe-730430dee58b": {
+"url": "https://jobs.lever.co/aledade/72762ffb-01ca-4476-bdfe-730430dee58b",
+"firstSeen": "2026-12-15",
 "lastListed": "2026-12-15"
 },
 "lv-84909f18-2874-4a24-98dd-e7fdd6aed00e": {
@@ -2418,7 +2434,8 @@
 "sf-gainwell-1452385000": {
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Vice-President%2C-Rx-Engagement-Lead-MO-99999/1452385000/",
 "firstSeen": "2026-11-19",
-"lastListed": "2026-12-15"
+"lastListed": "2026-12-15",
+"closed": "2026-12-15"
 },
 "sf-gainwell-1456599500": {
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Director%2C-Program-Delivery-RI-99999/1456599500/",
@@ -3024,6 +3041,16 @@
 },
 "uhg-104617377792": {
 "url": "https://careers.unitedhealthgroup.com/job/boston/senior-director-ux-product-design-ai-and-product-office-remote/34088/104617377792",
+"firstSeen": "2026-12-15",
+"lastListed": "2026-12-15"
+},
+"uhg-104642243648": {
+"url": "https://careers.unitedhealthgroup.com/job/washington-d-c/vice-president-c-and-s-ai-technology-operations-remote/34088/104642243648",
+"firstSeen": "2026-12-15",
+"lastListed": "2026-12-15"
+},
+"uhg-104642243936": {
+"url": "https://careers.unitedhealthgroup.com/job/eden-prairie/product-director-contact-center-and-service-solutions-remote/34088/104642243936",
 "firstSeen": "2026-12-15",
 "lastListed": "2026-12-15"
 },
@@ -4211,7 +4238,7 @@
 "wd-jointcommission-JR100030": {
 "url": "https://jointcommission.wd1.myworkdayjobs.com/JC/job/United-States/Field-Director---Laboratory-Accreditation_JR100030",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-13"
+"lastListed": "2026-12-15"
 },
 "wd-labcorp-2641239": {
 "url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Durham-NC/Director--Consumer-Pricing-and-Analytics_2641239",
@@ -4362,7 +4389,7 @@
 "wd-nextgen-R-101820": {
 "url": "https://nextgen.wd5.myworkdayjobs.com/NextGen_Careers/job/Remote-GA/VP--Clinical-Affairs---Patient-Safety_R-101820",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-14"
+"lastListed": "2026-12-15"
 },
 "wd-nextgen-R-101824": {
 "url": "https://nextgen.wd5.myworkdayjobs.com/NextGen_Careers/job/Remote-GA/Director--Product-Management-Financials_R-101824",
@@ -4373,7 +4400,7 @@
 "wd-nextgen-R-101825": {
 "url": "https://nextgen.wd5.myworkdayjobs.com/NextGen_Careers/job/Remote-GA/Vice-President--Client-Management_R-101825",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-14"
+"lastListed": "2026-12-15"
 },
 "wd-nextgen-R-101833": {
 "url": "https://nextgen.wd5.myworkdayjobs.com/NextGen_Careers/job/Remote-GA/VP--RCM-Implementation---Integration_R-101833",
@@ -4383,7 +4410,7 @@
 "wd-nextgen-R-101835": {
 "url": "https://nextgen.wd5.myworkdayjobs.com/NextGen_Careers/job/Remote-GA/Director--Product-Management-Data---Analytics_R-101835",
 "firstSeen": "2026-12-04",
-"lastListed": "2026-12-14"
+"lastListed": "2026-12-15"
 },
 "wd-nextgen-R-101857": {
 "url": "https://nextgen.wd5.myworkdayjobs.com/NextGen_Careers/job/Remote-GA/Director--Client-Management_R-101857",
@@ -4547,12 +4574,14 @@
 "wd-teladoc-JR21382": {
 "url": "https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/USA---Any-Location-Remote/Director--HRIS_JR21382",
 "firstSeen": "2026-11-19",
-"lastListed": "2026-12-15"
+"lastListed": "2026-12-15",
+"closed": "2026-12-15"
 },
 "wd-teladoc-JR21425": {
 "url": "https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/USA---Any-Location-Remote/Vice-President--Clinical-Network_JR21425",
 "firstSeen": "2026-12-04",
-"lastListed": "2026-12-15"
+"lastListed": "2026-12-15",
+"closed": "2026-12-15"
 },
 "wd-tempus-JR202601135": {
 "url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Remote---California/Director--Strategy---Operations---Life-Sciences-AI-Products_JR202601135",
