@@ -1044,6 +1044,11 @@
 "firstSeen": "2026-11-17",
 "lastListed": "2026-12-16"
 },
+"gt-95736721": {
+"url": "https://boards.greenhouse.io/oscar/jobs/8237780",
+"firstSeen": "2026-12-16",
+"lastListed": "2026-12-16"
+},
 "gt-95945341": {
 "url": "https://boards.greenhouse.io/welbehealth/jobs/8841897002",
 "firstSeen": "2026-11-17",
@@ -1791,6 +1796,11 @@
 "firstSeen": "2026-12-15",
 "lastListed": "2026-12-16"
 },
+"ic-cotiviti-27353": {
+"url": "https://careers-cotiviti.icims.com/jobs/27353/vp-developer-experience/job",
+"firstSeen": "2026-12-16",
+"lastListed": "2026-12-16"
+},
 "ic-healthedge-8600": {
 "url": "https://careers-healthedge.icims.com/jobs/8600/program-management-director/job",
 "firstSeen": "2026-11-11",
@@ -2496,6 +2506,11 @@
 "firstSeen": "2026-12-12",
 "lastListed": "2026-12-16"
 },
+"sf-gainwell-1459311800": {
+"url": "https://jobs.gainwelltechnologies.com/job/West-Sacramento-Quality-Management-Director-Remote-CA-CA-95605-1630/1459311800/",
+"firstSeen": "2026-12-16",
+"lastListed": "2026-12-16"
+},
 "tb-csh-101958387520": {
 "url": "https://www.commonspirit.careers/job/centennial/director-utilization-management/35300/101958387520",
 "firstSeen": "2026-11-11",
@@ -2686,7 +2701,8 @@
 "uhg-101293195680": {
 "url": "https://careers.unitedhealthgroup.com/job/draper/director-benefits-planning-and-strategy-remote/34088/101293195680",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-12-16"
+"lastListed": "2026-12-16",
+"closed": "2026-12-16"
 },
 "uhg-101367704384": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/vice-president-market-growth-executive-payer-market-remote/34088/101367704384",
@@ -3409,7 +3425,7 @@
 "wd-caresource-R13752": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Director--Enrollment-Operations-Duals-Special-Needs-Enrollment-Experience-Required-_R13752",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-11"
+"lastListed": "2026-12-16"
 },
 "wd-caresource-R13977": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Director--Claims-Process-Optimization---Facets-Required-_R13977",
@@ -3420,7 +3436,8 @@
 "wd-caresource-R14193": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Ohio-WFH/VP--Market-Operations-Preferred-Experience-in-Managed-Care---Live-In-Ohio--_R14193",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-11"
+"lastListed": "2026-12-11",
+"closed": "2026-12-16"
 },
 "wd-caresource-R14277": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Director--Grievance-and-Appeals-Preferred-Experience-In-Managed-Care-_R14277",
@@ -3449,7 +3466,7 @@
 "wd-caresource-R14591": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/SVP--Customer-Experience-and-Service-Operations_R14591",
 "firstSeen": "2026-11-13",
-"lastListed": "2026-12-11"
+"lastListed": "2026-12-16"
 },
 "wd-caresource-R14593": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Director--Clinical-Appeals_R14593",
@@ -4360,7 +4377,7 @@
 "wd-lumeris-R0007121": {
 "url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/Remote-USA/Director-Of-Risk-Adjustment_R0007121-1",
 "firstSeen": "2026-12-11",
-"lastListed": "2026-12-15"
+"lastListed": "2026-12-16"
 },
 "wd-mckesson-JR0150126": {
 "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-TX-Irving/Senior-Director-Product-Management_JR0150126-1",
@@ -4611,8 +4628,7 @@
 "wd-premierinc-R0008651": {
 "url": "https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Remote/Senior-Director--Enterprise-Performance-Management-Office--EPMO-_R0008651",
 "firstSeen": "2026-12-12",
-"lastListed": "2026-12-12",
-"closed": "2026-12-16"
+"lastListed": "2026-12-16"
 },
 "wd-r1rcm-R260000006377": {
 "url": "https://r1rcm.wd1.myworkdayjobs.com/R1RCM/job/Remote-USA/Vice-President--Self-Pay-Performance---Client-Strategy_R260000006377",
