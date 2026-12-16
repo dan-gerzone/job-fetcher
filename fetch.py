@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 import urllib.parse
 import urllib.error
@@ -82,7 +83,7 @@ def http(url, data=None, headers=None, tries=4, timeout=40):
         except Exception as e:  # noqa
             last = e
             code = getattr(e, "code", None)
-            if code in (400, 401, 403, 404, 410, 422):
+            if code in (400, 401, 403, 404, 410, 422) or i == tries - 1:
                 break
             if code == 429:
                 ra = (getattr(e, "headers", None) or {}).get("Retry-After") or ""
@@ -94,6 +95,70 @@ def http(url, data=None, headers=None, tries=4, timeout=40):
 
 def jget(url, **kw):
     return json.loads(http(url, **kw))
+
+
+# Workday tenants share a few data centers (wd1, wd3, wd5...), and since December 2026 those
+# answer 429 when too many requests arrive at once, whichever employers they are for. So every
+# Workday request goes through one gate per data center: requests start at least `gap` seconds
+# apart, and a 429 pauses the whole data center and widens the gap.
+WD_GAP = float(CFG.get("workdayGapSeconds", 0.5))
+WD_GAP_MAX = float(CFG.get("workdayGapMaxSeconds", 3))
+WD_BUDGET = float(CFG.get("workdayBudgetMinutes", 25)) * 60
+WD_TRIES = 5
+WD_START = time.time()
+
+
+class Gate:
+    def __init__(self, gap):
+        self.lock, self.gap, self.next, self.hits = threading.Lock(), gap, 0.0, 0
+
+    def wait(self, deadline=None):
+        with self.lock:
+            at = max(time.time(), self.next)
+            if deadline and at > deadline:
+                raise RuntimeError("Workday time budget used up before this request")
+            self.next = at + self.gap
+        time.sleep(max(0, at - time.time()))
+
+    def limited(self, sent, retry_after, attempt):
+        """A 429 came back for a request sent at `sent`: pause everyone, once per burst."""
+        with self.lock:
+            self.hits += 1
+            pause = retry_after if retry_after else 15 * 2 ** attempt
+            until = time.time() + min(pause, 120)
+            if sent >= getattr(self, "last_slow", 0):
+                self.gap = min(self.gap * 1.5, max(WD_GAP_MAX, WD_GAP))
+                self.last_slow = time.time()
+            self.next = max(self.next, until)
+
+
+GATES, GATES_LOCK = {}, threading.Lock()
+
+
+def wd_gate(host):
+    parts = host.split(".")
+    dc = parts[1] if len(parts) > 3 else host
+    with GATES_LOCK:
+        return GATES.setdefault(dc, Gate(WD_GAP))
+
+
+def wd_jget(url, data=None):
+    gate = wd_gate(urllib.parse.urlsplit(url).netloc)
+    for i in range(WD_TRIES):
+        gate.wait(WD_START + WD_BUDGET)
+        sent = time.time()
+        try:
+            return jget(url, data=data, tries=1)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or i == WD_TRIES - 1:
+                if e.code in (400, 401, 403, 404, 410, 422, 429) or i == WD_TRIES - 1:
+                    raise
+                continue
+            ra = (e.headers or {}).get("Retry-After") or ""
+            gate.limited(sent, int(ra) if ra.isdigit() else 0, i)
+        except Exception:
+            if i == WD_TRIES - 1:
+                raise
 
 
 def text_of(s):
@@ -363,7 +428,7 @@ def workday(w):
     seen, listing = set(), []
 
     def page(q, off):
-        return jget(f"{base}/jobs", data={"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q})
+        return wd_jget(f"{base}/jobs", data={"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q})
 
     def take(jp):
         for x in jp:
@@ -394,7 +459,7 @@ def workday(w):
                 near(w["company"], x.get("title"), "function", [x.get("locationsText", "")], f"https://{w['host']}/{w['site']}{x['externalPath']}")
 
     def detail(x):
-        j = jget(base + x["externalPath"])
+        j = wd_jget(base + x["externalPath"])
         p = j.get("jobPostingInfo") or {}
         locs = [p.get("location", "")] + list(p.get("additionalLocations") or [])
         t = text_of(p.get("jobDescription"))
@@ -1586,6 +1651,10 @@ def verify_one(item):
         w = next((w for w in CFG["workday"] if w["host"] == m.group(1)), None)
         if not w:
             return "unknown"
+        try:
+            wd_gate(w["host"]).wait(WD_START + WD_BUDGET)
+        except RuntimeError:
+            return "unknown"
         st, _, body = check_url(f"https://{w['host']}/wday/cxs/{w['tenant']}/{w['site']}{m.group(3)}")
         if st == 200 and "jobPostingInfo" in body:
             return "open"
@@ -1684,8 +1753,9 @@ def main():
     if os.environ.get("USAJOBS_KEY") and os.environ.get("USAJOBS_EMAIL"):
         tasks.append(("usajobs", usajobs))
     tasks += [("uhg", uhg), ("zelis", zelis), ("amazon", amazon), ("google", google), ("microsoft", microsoft)]
-    with cf.ThreadPoolExecutor(12) as ex:
-        futs = {ex.submit(run_source, k, fn): k for k, fn in tasks}
+    # Workday gets its own pool: its tasks mostly wait on the gates and would hold up everything else
+    with cf.ThreadPoolExecutor(12) as ex, cf.ThreadPoolExecutor(24) as wex:
+        futs = {(wex if k.startswith("workday:") else ex).submit(run_source, k, fn): k for k, fn in tasks}
         for f in cf.as_completed(futs):
             jobs.extend(f.result())
     nk = lambda j: (re.sub(r"[^a-z0-9]", "", (j.get("company") or "").lower())[:14], re.sub(r"[^a-z0-9]", "", (j.get("title") or "").lower()))
@@ -1708,6 +1778,8 @@ def main():
     json.dump({k: sorted(v) for k, v in sorted(ALL_IDS.items())}, open(os.path.join(OUT, "all_ids.json"), "w"))
     verify = verify_all(cands, now[:10])
     json.dump({"checkedAt": now, "status": verify}, open(os.path.join(OUT, "verify.json"), "w"), indent=1)
+    for dc, g in sorted(GATES.items()):
+        COUNTS[f"workdayGate:{dc}"] = {"rateLimited": g.hits, "gapSeconds": round(g.gap, 2)}
     run = {"fetchedAt": now, "sources": len(tasks), "sourcesFailed": len(ERRORS), "candidates": len(cands),
            "errors": ERRORS, "counts": dict(sorted(COUNTS.items()))}
     json.dump(run, open(os.path.join(OUT, "run.json"), "w"), indent=1)

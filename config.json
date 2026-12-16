@@ -1163,7 +1163,7 @@
   "levelGoogleExtra": "\\b(lead|principal)\\b",
   "dropLevel": "associate director|assistant director|associate vice president|\\bavp\\b",
   "excludeTitle": "sales|account (exec|manag|director)|strategic accounts?|business development|partnership|contract|negotiat|marketing|recruit|legal|counsel|litigation|finance|fp&a|financial planning|accounting|controller|medical director|chief medical|\\bnurs|clinical operations|pharmac|engineer|software|security|infrastructure|data center|architect|customer success|client success|machine learning|\\bml\\b|scientist|data science|revenue|people|talent|\\bhr\\b|human resources|total rewards|tax|treasury|payroll|brand|communications|social media|creative|devops|facilities|real estate|procurement|supply chain|manufacturing|regulatory|compliance|privacy|actuar|underwrit|audit|cyber|cloud|physician|therap|psychiatr|government affairs|public affairs|state affairs|chief of staff|leave of absence|workforce management|learning & development|learning and development|clinical director|clinical training|care management|hospice|telecom|network engineering|fiber",
-  "broadFunction": "analytic|\\bdata\\b|insight|informatic|report|intelligence|\\bproduct|population health|value[- ]based|quality|network|strateg|digital|performance|outcomes|measurement|evaluation|transformation|innovation|health economics|\\bheor\\b|real[- ]world|evidence|interoperab|registry|payer|provider|medicaid|medicare|\\bai\\b|claims|enrollment|health plan|utilization|revenue cycle|managed care|government programs"
+  "broadFunction": "analytic|\\bdata\\b|insight|informatic|report|intelligence|\\bproduct|population health|value[- ]based|quality|network|strateg|digital|performance|outcomes|measurement|evaluation|transformation|innovation|health economics|\\bheor\\b|real[- ]world|evidence|interoperab|registry|payer|provider|medicaid|medicare|\\bai\\b|claims|enrollment|health plan|utilization|revenue cycle|managed care|government programs|decision support|scorecard"
  },
  "talentbrew": [
   {
@@ -1422,7 +1422,8 @@
   "director",
   "vice president",
   "head of",
-  "chief"
+  "chief",
+  "vp"
  ],
  "breezy": [
   {
@@ -1601,7 +1602,11 @@
    "director quality reporting",
    "chief data",
    "director insights",
-   "director business intelligence"
+   "director business intelligence",
+   "enterprise analytics",
+   "chief analytics officer",
+   "decision support",
+   "performance insights"
   ],
   "remoteQueries": [
    "healthcare analytics director",
@@ -1613,7 +1618,13 @@
    "value-based care analytics",
    "provider data director",
    "claims analytics director",
-   "healthcare business intelligence director"
+   "healthcare business intelligence director",
+   "vp enterprise analytics healthcare",
+   "chief analytics officer healthcare",
+   "vice president business intelligence healthcare",
+   "decision support director healthcare",
+   "health services analytics vice president",
+   "performance insights healthcare director"
   ],
   "adzunaQueries": [
    "director healthcare analytics",
@@ -1623,7 +1634,10 @@
    "director population health analytics",
    "director value based care analytics",
    "director healthcare business intelligence",
-   "director provider data"
+   "director provider data",
+   "vice president enterprise analytics healthcare",
+   "chief analytics officer healthcare",
+   "healthcare decision support director"
   ],
   "usajobsQueries": [
    "health data analytics director",
@@ -1634,5 +1648,8 @@
   "health": "health|medic|clinic|hospital|patient|payer|payor|pharma|biotech|\\bcare\\b|life sciences|wellness|therap|nurs|medicaid|medicare",
   "healthStrong": "healthcare|health care|health plan|health system|hospital|patient|clinical|payer|payor|medicaid|medicare|value-based|population health|life sciences|provider network|medical",
   "notHealth": "casualty|property|workers.? comp|umbrella|\\bauto\\b|\\bp&c\\b|reinsurance|annuit|retirement|wealth|mortgage|banking"
- }
+ },
+ "workdayGapSeconds": 0.5,
+ "workdayGapMaxSeconds": 3,
+ "workdayBudgetMinutes": 25
 }
