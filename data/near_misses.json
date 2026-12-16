@@ -591,31 +591,22 @@
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712"
 },
 {
-"company": "Lumeris",
-"title": "Director, Partner Operations",
+"company": "Point32Health",
+"title": "Director, Affordability",
 "why": "location",
 "locations": [
-"New Hampshire"
+"Canton, MA"
 ],
-"url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/New-Hampshire/Director--Partner-Operations_R0007120-1"
+"url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Canton-MA/Director--Affordability_R9597"
 },
 {
-"company": "ModMed",
-"title": "Director, RCM Digital Innovation",
+"company": "Point32Health",
+"title": "Director, Research Computing, Data & Technology",
 "why": "location",
 "locations": [
-"Hyderabad, India"
+"Boston, MA"
 ],
-"url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Digital-Innovation_R5348"
-},
-{
-"company": "ModMed",
-"title": "Director, RCM Performance & Enablement",
-"why": "location",
-"locations": [
-"Hyderabad, India"
-],
-"url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332"
+"url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Boston-MA/Director--Research--Computing--Data---Technology_R9552"
 },
 {
 "company": "Point32Health",
@@ -697,5 +688,34 @@
 "Raleigh, NC"
 ],
 "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director--Enterpise-Data-Management_JR11066-1"
+},
+{
+"company": "Waystar",
+"title": "VP, Business Analytics",
+"why": "location",
+"locations": [
+"Atlanta, GA",
+"Louisville, KY",
+"Lehi, UT"
+],
+"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Business-Analytics_R3441"
+},
+{
+"company": "athenahealth",
+"title": "Director of Partner Ecosystem Growth",
+"why": "location",
+"locations": [
+"Boston MA"
+],
+"url": "https://athenahealth.wd1.myworkdayjobs.com/External/job/Boston-MA/Director-of-Partner-Ecosystem-Growth_R15706"
+},
+{
+"company": "athenahealth",
+"title": "Executive Director of Strategic Planning",
+"why": "location",
+"locations": [
+"Boston MA"
+],
+"url": "https://athenahealth.wd1.myworkdayjobs.com/External/job/Boston-MA/Executive-Director-of-Strategic-Planning_R15704"
 }
 ]
