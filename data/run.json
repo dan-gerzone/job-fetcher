@@ -1,106 +1,108 @@
 {
- "fetchedAt": "2026-12-16T07:39:51Z",
+ "fetchedAt": "2026-12-16T16:54:37Z",
  "sources": 346,
- "sourcesFailed": 92,
- "candidates": 335,
+ "sourcesFailed": 94,
+ "candidates": 345,
  "errors": {
   "greenhouse:hs": "HTTPError: HTTP Error 404: Not Found",
   "greenhouse:qgenda": "HTTPError: HTTP Error 404: Not Found",
   "lever:zushealth": "HTTPError: HTTP Error 404: Not Found",
   "ashby:cedar": "HTTPError: HTTP Error 404: Not Found",
-  "workday:cvs": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:cen": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:evo": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:davita": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:elv": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:denverhealth": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:marathonhealth": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:cochlear": "HTTPError: HTTP Error 429: Too Many Requests",
   "workday:terumo": "HTTPError: HTTP Error 429: Too Many Requests",
   "workday:hum": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:guidehouse": "HTTPError: HTTP Error 429: Too Many Requests",
+  "workday:cvs": "HTTPError: HTTP Error 429: Too Many Requests",
+  "workday:bcbsnc": "HTTPError: HTTP Error 429: Too Many Requests",
   "workday:icf": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:huron": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:cigna": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:pcg": "HTTPError: HTTP Error 429: Too Many Requests",
   "workday:vizient": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:hcsc": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:bcbsa": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:highmarkhealth": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:premera": "HTTPError: HTTP Error 429: Too Many Requests",
+  "workday:cochlear": "HTTPError: HTTP Error 429: Too Many Requests",
+  "workday:huron": "HTTPError: HTTP Error 429: Too Many Requests",
   "workday:point32health": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:caresource": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:availity": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:iqvia": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:chenmed": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:lumeris": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:ensemblehp": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:waystar": "RuntimeError: 1/1 detail requests failed",
   "workday:r1rcm": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:healthfirst": "RuntimeError: 2/2 detail requests failed",
-  "workday:teladoc": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:ccf": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:trinityhealth": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:cityblockhealth": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:geisinger": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:athenahealth": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:massgeneralbrigham": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:medtronic": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:aah": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:gehc": "HTTPError: HTTP Error 429: Too Many Requests",
+  "workday:hcsc": "HTTPError: HTTP Error 429: Too Many Requests",
+  "workday:highmarkhealth": "HTTPError: HTTP Error 429: Too Many Requests",
+  "workday:lumeris": "HTTPError: HTTP Error 429: Too Many Requests",
+  "workday:availity": "RuntimeError: 1/2 detail requests failed",
+  "workday:denverhealth": "HTTPError: HTTP Error 429: Too Many Requests",
+  "workday:ensemblehp": "HTTPError: HTTP Error 429: Too Many Requests",
+  "workday:pcg": "RuntimeError: 1/1 detail requests failed",
+  "workday:healthfirst": "HTTPError: HTTP Error 429: Too Many Requests",
   "workday:philips": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:baxter": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:illumina": "HTTPError: HTTP Error 429: Too Many Requests",
+  "workday:trinityhealth": "HTTPError: HTTP Error 429: Too Many Requests",
+  "workday:elv": "HTTPError: HTTP Error 429: Too Many Requests",
+  "workday:progyny": "RuntimeError: 1/1 detail requests failed",
+  "workday:cityblockhealth": "RuntimeError: 1/1 detail requests failed",
+  "workday:geisinger": "RuntimeError: Workday time budget used up before this request",
+  "workday:edwards": "RuntimeError: Workday time budget used up before this request",
+  "workday:irhythmtech": "RuntimeError: Workday time budget used up before this request",
+  "workday:cigna": "RuntimeError: Workday time budget used up before this request",
+  "workday:gehc": "RuntimeError: Workday time budget used up before this request",
+  "workday:abbott": "RuntimeError: Workday time budget used up before this request",
+  "workday:tempus": "RuntimeError: Workday time budget used up before this request",
+  "workday:insulet": "RuntimeError: Workday time budget used up before this request",
+  "workday:aamc": "RuntimeError: Workday time budget used up before this request",
+  "workday:aafp": "RuntimeError: Workday time budget used up before this request",
+  "workday:asco": "RuntimeError: Workday time budget used up before this request",
+  "workday:bcbsma": "RuntimeError: Workday time budget used up before this request",
+  "workday:davita": "RuntimeError: Workday time budget used up before this request",
+  "workday:primetherapeutics": "RuntimeError: Workday time budget used up before this request",
+  "workday:crossoverhealth": "RuntimeError: Workday time budget used up before this request",
+  "workday:oneoncology": "RuntimeError: Workday time budget used up before this request",
+  "workday:medtronic": "RuntimeError: Workday time budget used up before this request",
+  "workday:nextgen": "RuntimeError: Workday time budget used up before this request",
+  "workday:phreesia": "RuntimeError: Workday time budget used up before this request",
+  "workday:corrohealth": "RuntimeError: Workday time budget used up before this request",
+  "workday:goodrx": "RuntimeError: Workday time budget used up before this request",
+  "workday:jj": "RuntimeError: Workday time budget used up before this request",
+  "workday:smithnephew": "RuntimeError: Workday time budget used up before this request",
+  "workday:labcorp": "RuntimeError: Workday time budget used up before this request",
+  "workday:agilent": "RuntimeError: Workday time budget used up before this request",
+  "workday:danaher": "RuntimeError: Workday time budget used up before this request",
+  "workday:cardinalhealth": "RuntimeError: Workday time budget used up before this request",
+  "workday:stryker": "RuntimeError: Workday time budget used up before this request",
+  "workday:zoll": "RuntimeError: Workday time budget used up before this request",
+  "workday:enovis": "RuntimeError: Workday time budget used up before this request",
+  "workday:integralife": "RuntimeError: Workday time budget used up before this request",
+  "workday:jointcommission": "RuntimeError: Workday time budget used up before this request",
+  "workday:alcon": "RuntimeError: Workday time budget used up before this request",
+  "workday:globusmedical": "RuntimeError: Workday time budget used up before this request",
+  "workday:bdx": "RuntimeError: Workday time budget used up before this request",
+  "workday:vumc": "RuntimeError: Workday time budget used up before this request",
+  "workday:ochsner": "RuntimeError: Workday time budget used up before this request",
+  "workday:memorialhermann": "RuntimeError: Workday time budget used up before this request",
+  "workday:multicare": "RuntimeError: Workday time budget used up before this request",
+  "workday:allina": "RuntimeError: Workday time budget used up before this request",
+  "workday:mercy": "RuntimeError: Workday time budget used up before this request",
+  "workday:jefferson": "RuntimeError: Workday time budget used up before this request",
+  "workday:christianacare": "RuntimeError: Workday time budget used up before this request",
+  "workday:wellstar": "RuntimeError: Workday time budget used up before this request",
+  "workday:bilh": "RuntimeError: Workday time budget used up before this request",
+  "workday:pewtrusts": "RuntimeError: Workday time budget used up before this request",
+  "workday:leidos": "RuntimeError: Workday time budget used up before this request",
+  "workday:rwjf": "RuntimeError: Workday time budget used up before this request",
+  "workday:path": "RuntimeError: Workday time budget used up before this request",
+  "workday:guidehouse": "RuntimeError: Workday time budget used up before this request",
+  "workday:gatesfoundation": "RuntimeError: Workday time budget used up before this request",
+  "workday:caresource": "RuntimeError: Workday time budget used up before this request",
+  "workday:ccf": "RuntimeError: Workday time budget used up before this request",
+  "workday:bcbst": "RuntimeError: Workday time budget used up before this request",
+  "workday:aah": "RuntimeError: Workday time budget used up before this request",
+  "workday:baxter": "RuntimeError: Workday time budget used up before this request",
   "workday:resmed": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:bdx": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:insulet": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:edwards": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:irhythmtech": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:abbott": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:jointcommission": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:path": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:dexcom": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:gatesfoundation": "RuntimeError: 1/1 detail requests failed",
-  "workday:stryker": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:bcbst": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:crossoverhealth": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:oneoncology": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:phreesia": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:corrohealth": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:primetherapeutics": "RuntimeError: 2/3 detail requests failed",
-  "workday:jj": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:nextgen": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:agilent": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:danaher": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:sentara": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:mckesson": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:cardinalhealth": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:smithnephew": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:zoll": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:enovis": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:integralife": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:labcorp": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:vumc": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:globusmedical": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:ochsner": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:multicare": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:jefferson": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:wellstar": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:alcon": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:christianacare": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:roche": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:memorialhermann": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:pewtrusts": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:leidos": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:bilh": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:allina": "HTTPError: HTTP Error 429: Too Many Requests",
-  "workday:mercy": "HTTPError: HTTP Error 429: Too Many Requests",
-  "govjobs:colorado": "URLError: <urlopen error timed out>"
+  "workday:sentara": "RuntimeError: Workday time budget used up before this request",
+  "workday:dexcom": "RuntimeError: Workday time budget used up before this request",
+  "workday:athenahealth": "RuntimeError: Workday time budget used up before this request",
+  "workday:iqvia": "RuntimeError: Workday time budget used up before this request",
+  "workday:illumina": "RuntimeError: Workday time budget used up before this request",
+  "workday:chenmed": "RuntimeError: Workday time budget used up before this request",
+  "workday:massgeneralbrigham": "RuntimeError: Workday time budget used up before this request",
+  "workday:roche": "RuntimeError: Workday time budget used up before this request",
+  "workday:cen": "RuntimeError: Workday time budget used up before this request",
+  "workday:mckesson": "RuntimeError: Workday time budget used up before this request"
  },
  "counts": {
   "adp:cdcf": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.2
   },
   "adp:cdcf:all": 20,
   "adp:cdcf:sample": "Senior Technical Assistance Manager",
@@ -111,24 +113,24 @@
   "adp:chcs:all": 0,
   "adp:civhc": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.3
   },
   "adp:civhc:all": 1,
   "adp:civhc:sample": "Strategic Partnerships Specialist",
   "adp:pcori": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.4
   },
   "adp:pcori:all": 9,
   "adp:pcori:sample": "Program Manager 2, Office of the Chief of Program Operations",
   "adzuna": {
    "candidates": 2,
-   "secs": 22.1
+   "secs": 39.7
   },
-  "adzuna:all": 21,
+  "adzuna:all": 19,
   "amazon": {
    "candidates": 0,
-   "secs": 3.8
+   "secs": 5.2
   },
   "amazon:all": 358,
   "ashby:1uphealth": {
@@ -138,27 +140,27 @@
   "ashby:1uphealth:all": 2,
   "ashby:abridge": {
    "candidates": 4,
-   "secs": 0.2
+   "secs": 0.3
   },
   "ashby:abridge:all": 32,
   "ashby:akasa": {
    "candidates": 2,
-   "secs": 0.3
+   "secs": 0.4
   },
   "ashby:akasa:all": 9,
   "ashby:ambiencehealthcare": {
    "candidates": 0,
-   "secs": 0.4
+   "secs": 0.0
   },
   "ashby:ambiencehealthcare:all": 19,
   "ashby:anglehealth": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 1.1
   },
   "ashby:anglehealth:all": 2,
   "ashby:assorthealth": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.2
   },
   "ashby:assorthealth:all": 30,
   "ashby:candidhealth": {
@@ -168,24 +170,24 @@
   "ashby:candidhealth:all": 28,
   "ashby:centivo": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.1
   },
   "ashby:centivo:all": 3,
   "ashby:certifyos": {
    "candidates": 1,
-   "secs": 0.4
+   "secs": 2.8
   },
-  "ashby:certifyos:all": 21,
+  "ashby:certifyos:all": 20,
   "ashby:chartis": {
    "candidates": 0,
-   "secs": 0.6
+   "secs": 1.9
   },
-  "ashby:chartis:all": 38,
+  "ashby:chartis:all": 37,
   "ashby:color-health": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 1.9
   },
-  "ashby:color-health:all": 14,
+  "ashby:color-health:all": 16,
   "ashby:commure": {
    "candidates": 0,
    "secs": 0.4
@@ -193,52 +195,52 @@
   "ashby:commure:all": 72,
   "ashby:develop-health": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.1
   },
   "ashby:develop-health:all": 16,
   "ashby:finni-health": {
    "candidates": 0,
-   "secs": 0.5
+   "secs": 0.1
   },
-  "ashby:finni-health:all": 141,
+  "ashby:finni-health:all": 142,
   "ashby:gravie": {
    "candidates": 2,
-   "secs": 0.3
+   "secs": 1.7
   },
-  "ashby:gravie:all": 22,
+  "ashby:gravie:all": 21,
   "ashby:grow-therapy": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.1
   },
   "ashby:grow-therapy:all": 25,
   "ashby:headway": {
    "candidates": 1,
-   "secs": 0.5
+   "secs": 0.1
   },
   "ashby:headway:all": 71,
   "ashby:healthgorilla": {
    "candidates": 0,
-   "secs": 0.0
+   "secs": 0.2
   },
   "ashby:healthgorilla:all": 0,
   "ashby:hellobrightline": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.8
   },
   "ashby:hellobrightline:all": 20,
   "ashby:hellopatient": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 1.3
   },
   "ashby:hellopatient:all": 7,
   "ashby:hinge-health": {
    "candidates": 1,
-   "secs": 0.6
+   "secs": 2.6
   },
   "ashby:hinge-health:all": 74,
   "ashby:infinitus": {
    "candidates": 0,
-   "secs": 0.5
+   "secs": 0.0
   },
   "ashby:infinitus:all": 9,
   "ashby:nabla": {
@@ -250,15 +252,15 @@
    "candidates": 1,
    "secs": 0.1
   },
-  "ashby:nirvana:all": 7,
+  "ashby:nirvana:all": 6,
   "ashby:notable": {
    "candidates": 0,
-   "secs": 0.4
+   "secs": 0.2
   },
   "ashby:notable:all": 8,
   "ashby:nuna": {
    "candidates": 0,
-   "secs": 0.4
+   "secs": 1.1
   },
   "ashby:nuna:all": 5,
   "ashby:openevidence": {
@@ -268,57 +270,57 @@
   "ashby:openevidence:all": 0,
   "ashby:pearlhealth": {
    "candidates": 1,
-   "secs": 0.3
+   "secs": 1.0
   },
   "ashby:pearlhealth:all": 8,
   "ashby:pomelo-care": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.1
   },
-  "ashby:pomelo-care:all": 69,
+  "ashby:pomelo-care:all": 68,
   "ashby:rula": {
    "candidates": 2,
-   "secs": 0.4
+   "secs": 0.2
   },
   "ashby:rula:all": 32,
   "ashby:serifhealth": {
    "candidates": 0,
-   "secs": 0.4
+   "secs": 0.6
   },
   "ashby:serifhealth:all": 0,
   "ashby:sondermind": {
    "candidates": 0,
-   "secs": 0.4
+   "secs": 0.2
   },
   "ashby:sondermind:all": 132,
   "ashby:sprinter-health": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.2
   },
   "ashby:sprinter-health:all": 13,
   "ashby:stedi": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.1
   },
   "ashby:stedi:all": 27,
   "ashby:stellar-health": {
    "candidates": 3,
-   "secs": 0.4
+   "secs": 2.3
   },
   "ashby:stellar-health:all": 11,
   "ashby:talkiatry": {
-   "candidates": 2,
-   "secs": 0.5
+   "candidates": 1,
+   "secs": 2.9
   },
-  "ashby:talkiatry:all": 180,
+  "ashby:talkiatry:all": 179,
   "ashby:tennr": {
    "candidates": 0,
-   "secs": 0.4
+   "secs": 0.0
   },
   "ashby:tennr:all": 27,
   "ashby:thyme-care": {
    "candidates": 3,
-   "secs": 0.5
+   "secs": 2.3
   },
   "ashby:thyme-care:all": 49,
   "ashby:turquoise-health": {
@@ -328,199 +330,204 @@
   "ashby:turquoise-health:all": 6,
   "ashby:virtahealth": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.2
   },
   "ashby:virtahealth:all": 13,
   "ashby:vori": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.1
   },
   "ashby:vori:all": 11,
   "bamboohr:contexture": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.2
   },
   "bamboohr:contexture:all": 9,
   "bamboohr:eonhealth": {
    "candidates": 0,
-   "secs": 0.5
+   "secs": 0.3
   },
   "bamboohr:eonhealth:all": 13,
   "bamboohr:kff": {
    "candidates": 0,
-   "secs": 0.5
+   "secs": 0.3
   },
   "bamboohr:kff:all": 0,
   "bamboohr:lightbeamhealth": {
    "candidates": 0,
-   "secs": 0.7
+   "secs": 0.2
   },
   "bamboohr:lightbeamhealth:all": 0,
   "bamboohr:taskforce": {
    "candidates": 0,
-   "secs": 0.5
+   "secs": 0.3
   },
   "bamboohr:taskforce:all": 4,
   "breezy:the-sequoia-project": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 0.0
   },
   "breezy:the-sequoia-project:all": 1,
-  "discovery:candidates": 90,
-  "discovery:duplicates": 47,
+  "discovery:candidates": 96,
+  "discovery:duplicates": 55,
   "getro:careers.flarecapital.com": {
-   "candidates": 3,
-   "secs": 10.4
+   "candidates": 4,
+   "secs": 2.3
   },
-  "getro:careers.flarecapital.com:all": 57,
+  "getro:careers.flarecapital.com:all": 58,
   "getro:jobs.406ventures.com": {
    "candidates": 3,
-   "secs": 1.0
+   "secs": 0.9
   },
-  "getro:jobs.406ventures.com:all": 38,
+  "getro:jobs.406ventures.com:all": 41,
   "getro:jobs.8vc.com": {
    "candidates": 6,
-   "secs": 12.9
+   "secs": 13.6
   },
   "getro:jobs.8vc.com:all": 977,
   "getro:jobs.accel.com": {
    "candidates": 1,
-   "secs": 17.3
+   "secs": 14.9
   },
-  "getro:jobs.accel.com:all": 1363,
+  "getro:jobs.accel.com:all": 1365,
   "getro:jobs.alleycorp.com": {
    "candidates": 3,
-   "secs": 11.8
+   "secs": 7.3
   },
-  "getro:jobs.alleycorp.com:all": 292,
+  "getro:jobs.alleycorp.com:all": 291,
   "getro:jobs.blueventurefund.com": {
    "candidates": 3,
-   "secs": 9.9
+   "secs": 1.4
   },
-  "getro:jobs.blueventurefund.com:all": 101,
+  "getro:jobs.blueventurefund.com:all": 104,
   "getro:jobs.foundrygroup.com": {
    "candidates": 0,
-   "secs": 1.7
+   "secs": 2.1
   },
-  "getro:jobs.foundrygroup.com:all": 109,
+  "getro:jobs.foundrygroup.com:all": 110,
   "getro:jobs.fprimecapital.com": {
    "candidates": 2,
-   "secs": 4.1
+   "secs": 3.9
   },
-  "getro:jobs.fprimecapital.com:all": 277,
+  "getro:jobs.fprimecapital.com:all": 272,
   "getro:jobs.generalcatalyst.com": {
    "candidates": 16,
-   "secs": 24.5
+   "secs": 28.1
   },
-  "getro:jobs.generalcatalyst.com:all": 1238,
+  "getro:jobs.generalcatalyst.com:all": 1245,
   "getro:jobs.insightpartners.com": {
-   "candidates": 10,
-   "secs": 12.2
+   "candidates": 11,
+   "secs": 13.4
   },
-  "getro:jobs.insightpartners.com:all": 1011,
+  "getro:jobs.insightpartners.com:all": 1005,
   "getro:jobs.khoslaventures.com": {
-   "candidates": 4,
-   "secs": 7.7
+   "candidates": 5,
+   "secs": 8.2
   },
-  "getro:jobs.khoslaventures.com:all": 493,
+  "getro:jobs.khoslaventures.com:all": 489,
   "getro:jobs.oakhcft.com": {
    "candidates": 4,
-   "secs": 4.9
+   "secs": 5.1
   },
-  "getro:jobs.oakhcft.com:all": 301,
+  "getro:jobs.oakhcft.com:all": 297,
   "getro:jobs.signalfire.com": {
    "candidates": 2,
-   "secs": 2.4
+   "secs": 4.0
   },
-  "getro:jobs.signalfire.com:all": 127,
+  "getro:jobs.signalfire.com:all": 125,
   "getro:jobs.techstars.com": {
    "candidates": 5,
-   "secs": 6.1
+   "secs": 8.4
   },
-  "getro:jobs.techstars.com:all": 440,
+  "getro:jobs.techstars.com:all": 442,
   "getro:jobs.thrivecap.com": {
-   "candidates": 6,
-   "secs": 12.3
+   "candidates": 7,
+   "secs": 12.4
   },
-  "getro:jobs.thrivecap.com:all": 859,
+  "getro:jobs.thrivecap.com:all": 850,
   "getro:jobs.venrock.com": {
-   "candidates": 8,
-   "secs": 11.9
+   "candidates": 10,
+   "secs": 6.9
   },
-  "getro:jobs.venrock.com:all": 186,
+  "getro:jobs.venrock.com:all": 185,
   "google": {
-   "candidates": 4,
-   "secs": 12.1
+   "candidates": 3,
+   "secs": 9.4
   },
   "google:all": 43,
+  "govjobs:colorado": {
+   "candidates": 4,
+   "secs": 14.7
+  },
+  "govjobs:colorado:all": 40,
   "greenhouse:abacusinsights": {
    "candidates": 1,
-   "secs": 0.3
+   "secs": 0.4
   },
   "greenhouse:abacusinsights:all": 12,
   "greenhouse:acog": {
    "candidates": 0,
    "secs": 0.2
   },
-  "greenhouse:acog:all": 9,
+  "greenhouse:acog:all": 10,
   "greenhouse:agilesix": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.1
   },
   "greenhouse:agilesix:all": 0,
   "greenhouse:akidolabs": {
    "candidates": 0,
-   "secs": 0.6
+   "secs": 0.4
   },
   "greenhouse:akidolabs:all": 31,
   "greenhouse:americaninstitutesforresearch": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.5
   },
   "greenhouse:americaninstitutesforresearch:all": 25,
   "greenhouse:amwell": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.4
   },
-  "greenhouse:amwell:all": 1,
+  "greenhouse:amwell:all": 0,
   "greenhouse:belonghealth": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.4
   },
   "greenhouse:belonghealth:all": 4,
   "greenhouse:blinkhealth": {
    "candidates": 0,
-   "secs": 0.4
+   "secs": 0.2
   },
   "greenhouse:blinkhealth:all": 64,
   "greenhouse:butterflynetwork": {
    "candidates": 0,
-   "secs": 0.4
+   "secs": 0.1
   },
-  "greenhouse:butterflynetwork:all": 17,
+  "greenhouse:butterflynetwork:all": 16,
   "greenhouse:carrotfertility": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.4
   },
-  "greenhouse:carrotfertility:all": 12,
+  "greenhouse:carrotfertility:all": 11,
   "greenhouse:chanzuckerberginitiative": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.3
   },
   "greenhouse:chanzuckerberginitiative:all": 3,
   "greenhouse:charliehealth": {
    "candidates": 0,
-   "secs": 0.6
+   "secs": 0.3
   },
   "greenhouse:charliehealth:all": 278,
   "greenhouse:civicactions": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.1
   },
   "greenhouse:civicactions:all": 1,
   "greenhouse:cloverhealth": {
    "candidates": 1,
-   "secs": 0.4
+   "secs": 0.6
   },
   "greenhouse:cloverhealth:all": 51,
   "greenhouse:codeforamerica": {
@@ -529,68 +536,68 @@
   },
   "greenhouse:codeforamerica:all": 9,
   "greenhouse:coherehealth": {
-   "candidates": 1,
-   "secs": 0.2
+   "candidates": 2,
+   "secs": 0.5
   },
-  "greenhouse:coherehealth:all": 60,
+  "greenhouse:coherehealth:all": 61,
   "greenhouse:collectivehealth": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.4
   },
   "greenhouse:collectivehealth:all": 6,
   "greenhouse:concertai": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.4
   },
   "greenhouse:concertai:all": 12,
   "greenhouse:cortica": {
    "candidates": 0,
-   "secs": 0.7
+   "secs": 1.1
   },
   "greenhouse:cortica:all": 48,
   "greenhouse:datavant2": {
    "candidates": 2,
-   "secs": 1.1
+   "secs": 1.7
   },
-  "greenhouse:datavant2:all": 167,
+  "greenhouse:datavant2:all": 163,
   "greenhouse:definitivehc": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.6
   },
   "greenhouse:definitivehc:all": 30,
   "greenhouse:doximity": {
    "candidates": 2,
-   "secs": 0.3
+   "secs": 0.4
   },
   "greenhouse:doximity:all": 14,
   "greenhouse:elationhealth": {
    "candidates": 1,
-   "secs": 0.3
+   "secs": 0.4
   },
   "greenhouse:elationhealth:all": 15,
   "greenhouse:evergreennephrology": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.7
   },
   "greenhouse:evergreennephrology:all": 4,
   "greenhouse:firsthand": {
    "candidates": 1,
-   "secs": 0.3
+   "secs": 0.7
   },
-  "greenhouse:firsthand:all": 28,
+  "greenhouse:firsthand:all": 31,
   "greenhouse:flatironhealth": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.3
   },
   "greenhouse:flatironhealth:all": 14,
   "greenhouse:freenome": {
    "candidates": 2,
-   "secs": 0.4
+   "secs": 0.6
   },
   "greenhouse:freenome:all": 25,
   "greenhouse:garnerhealth": {
    "candidates": 2,
-   "secs": 0.2
+   "secs": 0.5
   },
   "greenhouse:garnerhealth:all": 53,
   "greenhouse:healthie": {
@@ -600,22 +607,22 @@
   "greenhouse:healthie:all": 11,
   "greenhouse:healthjoy": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.3
   },
   "greenhouse:healthjoy:all": 1,
   "greenhouse:healthverity": {
    "candidates": 0,
-   "secs": 0.5
+   "secs": 0.8
   },
   "greenhouse:healthverity:all": 13,
   "greenhouse:intersystems": {
    "candidates": 0,
-   "secs": 0.6
+   "secs": 0.7
   },
-  "greenhouse:intersystems:all": 77,
+  "greenhouse:intersystems:all": 78,
   "greenhouse:interwellhealth": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.4
   },
   "greenhouse:interwellhealth:all": 6,
   "greenhouse:judihealth": {
@@ -625,97 +632,97 @@
   "greenhouse:judihealth:all": 58,
   "greenhouse:komodohealth": {
    "candidates": 1,
-   "secs": 0.4
+   "secs": 0.3
   },
   "greenhouse:komodohealth:all": 17,
   "greenhouse:lumahealth": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.6
   },
   "greenhouse:lumahealth:all": 1,
   "greenhouse:machinifyinc": {
    "candidates": 1,
-   "secs": 0.4
+   "secs": 0.7
   },
   "greenhouse:machinifyinc:all": 53,
   "greenhouse:mainstreethealth": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.2
   },
   "greenhouse:mainstreethealth:all": 11,
   "greenhouse:mavenclinic": {
    "candidates": 3,
-   "secs": 0.4
+   "secs": 0.7
   },
-  "greenhouse:mavenclinic:all": 32,
+  "greenhouse:mavenclinic:all": 31,
   "greenhouse:modernhealth": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.5
   },
   "greenhouse:modernhealth:all": 6,
   "greenhouse:moxehealth": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.7
   },
   "greenhouse:moxehealth:all": 2,
   "greenhouse:natera": {
    "candidates": 2,
-   "secs": 0.7
+   "secs": 1.0
   },
-  "greenhouse:natera:all": 200,
+  "greenhouse:natera:all": 202,
   "greenhouse:navapbc": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.2
   },
   "greenhouse:navapbc:all": 19,
   "greenhouse:neuehealth": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.4
   },
-  "greenhouse:neuehealth:all": 7,
+  "greenhouse:neuehealth:all": 8,
   "greenhouse:omadahealth": {
    "candidates": 2,
-   "secs": 0.4
+   "secs": 0.3
   },
   "greenhouse:omadahealth:all": 27,
   "greenhouse:onemedical": {
    "candidates": 0,
-   "secs": 1.0
+   "secs": 1.9
   },
-  "greenhouse:onemedical:all": 297,
+  "greenhouse:onemedical:all": 292,
   "greenhouse:oscar": {
    "candidates": 2,
-   "secs": 1.1
+   "secs": 1.4
   },
-  "greenhouse:oscar:all": 165,
+  "greenhouse:oscar:all": 162,
   "greenhouse:oshihealth": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.5
   },
   "greenhouse:oshihealth:all": 2,
   "greenhouse:pathai": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   "greenhouse:pathai:all": 19,
   "greenhouse:pinnacolassurance": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   "greenhouse:pinnacolassurance:all": 4,
   "greenhouse:prenuvo": {
    "candidates": 0,
-   "secs": 0.4
+   "secs": 0.8
   },
-  "greenhouse:prenuvo:all": 26,
+  "greenhouse:prenuvo:all": 25,
   "greenhouse:qventus": {
    "candidates": 2,
-   "secs": 0.2
+   "secs": 0.5
   },
-  "greenhouse:qventus:all": 12,
+  "greenhouse:qventus:all": 11,
   "greenhouse:resolvetosavelives": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   "greenhouse:resolvetosavelives:all": 2,
   "greenhouse:rightway": {
@@ -725,7 +732,7 @@
   "greenhouse:rightway:all": 4,
   "greenhouse:rvohealth": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.4
   },
   "greenhouse:rvohealth:all": 32,
   "greenhouse:sidecarhealth": {
@@ -735,390 +742,390 @@
   "greenhouse:sidecarhealth:all": 10,
   "greenhouse:smithrx": {
    "candidates": 3,
-   "secs": 0.3
+   "secs": 0.8
   },
   "greenhouse:smithrx:all": 14,
   "greenhouse:strivehealth": {
    "candidates": 6,
-   "secs": 0.8
+   "secs": 1.3
   },
   "greenhouse:strivehealth:all": 38,
   "greenhouse:suki": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.4
   },
   "greenhouse:suki:all": 7,
   "greenhouse:swordhealth": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.4
   },
   "greenhouse:swordhealth:all": 22,
   "greenhouse:tebra": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.6
   },
   "greenhouse:tebra:all": 14,
   "greenhouse:truveta": {
    "candidates": 0,
-   "secs": 0.4
+   "secs": 0.6
   },
   "greenhouse:truveta:all": 33,
   "greenhouse:twinhealth": {
    "candidates": 0,
-   "secs": 0.4
+   "secs": 0.1
   },
   "greenhouse:twinhealth:all": 35,
   "greenhouse:twochairs": {
    "candidates": 2,
-   "secs": 0.4
+   "secs": 0.3
   },
   "greenhouse:twochairs:all": 42,
   "greenhouse:uniteus": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 0.3
   },
   "greenhouse:uniteus:all": 8,
   "greenhouse:upwardhealth": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 1.0
   },
   "greenhouse:upwardhealth:all": 46,
   "greenhouse:veranahealth": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   "greenhouse:veranahealth:all": 3,
   "greenhouse:waymark": {
    "candidates": 1,
-   "secs": 0.3
+   "secs": 0.4
   },
   "greenhouse:waymark:all": 20,
   "greenhouse:wellthy": {
    "candidates": 0,
-   "secs": 0.4
+   "secs": 0.2
   },
-  "greenhouse:wellthy:all": 15,
+  "greenhouse:wellthy:all": 14,
   "greenhouse:zocdoc": {
    "candidates": 0,
-   "secs": 0.7
+   "secs": 1.0
   },
   "greenhouse:zocdoc:all": 63,
   "htn": {
    "candidates": 1,
-   "secs": 42.6
+   "secs": 0.5
   },
   "htn:all": 53,
   "hudson": {
    "candidates": 0,
-   "secs": 2.8
+   "secs": 1.3
   },
   "hudson:all": 50,
   "icims:aphl": {
    "candidates": 0,
-   "secs": 0.7
+   "secs": 0.6
   },
   "icims:aphl:all": 7,
   "icims:ashp": {
    "candidates": 0,
-   "secs": 0.5
+   "secs": 0.4
   },
   "icims:ashp:all": 6,
   "icims:brookings": {
    "candidates": 0,
-   "secs": 0.7
+   "secs": 0.5
   },
   "icims:brookings:all": 4,
   "icims:capbluecross": {
    "candidates": 1,
-   "secs": 1.4
+   "secs": 0.6
   },
   "icims:capbluecross:all": 26,
   "icims:cotiviti": {
    "candidates": 7,
-   "secs": 6.6
+   "secs": 2.1
   },
-  "icims:cotiviti:all": 58,
+  "icims:cotiviti:all": 59,
   "icims:curanahealth": {
    "candidates": 0,
-   "secs": 3.6
+   "secs": 3.1
   },
-  "icims:curanahealth:all": 241,
+  "icims:curanahealth:all": 244,
   "icims:healthedge": {
    "candidates": 2,
-   "secs": 1.7
+   "secs": 0.9
   },
-  "icims:healthedge:all": 29,
+  "icims:healthedge:all": 28,
   "icims:healthmanagement": {
    "candidates": 0,
-   "secs": 1.6
+   "secs": 0.7
   },
   "icims:healthmanagement:all": 6,
   "icims:heart": {
    "candidates": 0,
-   "secs": 2.8
+   "secs": 1.4
   },
-  "icims:heart:all": 100,
+  "icims:heart:all": 99,
   "icims:iehp": {
    "candidates": 1,
-   "secs": 3.5
+   "secs": 1.7
   },
   "icims:iehp:all": 38,
   "icims:navitus": {
    "candidates": 2,
-   "secs": 2.0
+   "secs": 1.2
   },
-  "icims:navitus:all": 78,
+  "icims:navitus:all": 77,
   "icims:personifyhealth": {
    "candidates": 1,
-   "secs": 1.5
+   "secs": 1.3
   },
   "icims:personifyhealth:all": 21,
   "icims:piedmont": {
    "candidates": 0,
-   "secs": 16.2
+   "secs": 8.7
   },
-  "icims:piedmont:all": 1786,
+  "icims:piedmont:all": 1785,
   "icims:symplr": {
    "candidates": 0,
-   "secs": 0.7
+   "secs": 0.4
   },
   "icims:symplr:all": 3,
   "jibe:acentra": {
    "candidates": 8,
-   "secs": 2.7
+   "secs": 2.3
   },
-  "jibe:acentra:all": 107,
+  "jibe:acentra:all": 108,
   "jibe:innovage": {
    "candidates": 2,
-   "secs": 2.2
+   "secs": 1.3
   },
-  "jibe:innovage:all": 183,
+  "jibe:innovage:all": 186,
   "jibe:rti": {
    "candidates": 0,
-   "secs": 0.8
+   "secs": 0.4
   },
   "jibe:rti:all": 25,
   "lever:acumenllc": {
    "candidates": 0,
-   "secs": 0.0
+   "secs": 0.5
   },
   "lever:acumenllc:all": 0,
   "lever:aledade": {
    "candidates": 5,
    "secs": 1.2
   },
-  "lever:aledade:all": 63,
+  "lever:aledade:all": 64,
   "lever:altarum": {
    "candidates": 0,
-   "secs": 0.2
+   "secs": 0.8
   },
   "lever:altarum:all": 7,
   "lever:arcadia": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 1.6
   },
   "lever:arcadia:all": 11,
   "lever:artera": {
    "candidates": 0,
-   "secs": 1.7
+   "secs": 0.6
   },
   "lever:artera:all": 6,
   "lever:bellese": {
    "candidates": 0,
-   "secs": 0.0
+   "secs": 0.5
   },
   "lever:bellese:all": 1,
   "lever:canvasmedical": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 2.8
   },
   "lever:canvasmedical:all": 6,
   "lever:clarifyhealth": {
    "candidates": 0,
-   "secs": 0.0
+   "secs": 0.6
   },
   "lever:clarifyhealth:all": 3,
   "lever:everlywell": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 1.5
   },
   "lever:everlywell:all": 15,
   "lever:h1": {
    "candidates": 0,
-   "secs": 0.0
+   "secs": 1.5
   },
   "lever:h1:all": 14,
   "lever:hhaexchange": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 1.7
   },
-  "lever:hhaexchange:all": 31,
+  "lever:hhaexchange:all": 29,
   "lever:includedhealth": {
    "candidates": 1,
-   "secs": 0.1
+   "secs": 0.7
   },
   "lever:includedhealth:all": 29,
   "lever:leantaas": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 0.7
   },
   "lever:leantaas:all": 4,
   "lever:lyrahealth": {
    "candidates": 1,
-   "secs": 0.8
+   "secs": 1.7
   },
-  "lever:lyrahealth:all": 399,
+  "lever:lyrahealth:all": 398,
   "lever:nomihealth": {
    "candidates": 1,
-   "secs": 0.1
+   "secs": 0.6
   },
   "lever:nomihealth:all": 5,
   "lever:pointclickcare": {
    "candidates": 3,
-   "secs": 0.5
+   "secs": 5.5
   },
-  "lever:pointclickcare:all": 76,
+  "lever:pointclickcare:all": 77,
   "lever:quantum-health": {
    "candidates": 3,
-   "secs": 0.7
+   "secs": 1.6
   },
   "lever:quantum-health:all": 26,
   "lever:redoxengine": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 5.4
   },
-  "lever:redoxengine:all": 5,
+  "lever:redoxengine:all": 4,
   "lever:ribbon": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 0.4
   },
   "lever:ribbon:all": 3,
   "lever:ro": {
    "candidates": 1,
-   "secs": 0.1
+   "secs": 1.2
   },
   "lever:ro:all": 54,
   "lever:sanabenefits": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 0.6
   },
   "lever:sanabenefits:all": 10,
   "lever:smiledigitalhealth": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 4.8
   },
   "lever:smiledigitalhealth:all": 14,
   "lever:veeva": {
    "candidates": 54,
-   "secs": 7.3
+   "secs": 4.9
   },
   "lever:veeva:all": 873,
   "madgex:mgma": {
    "candidates": 0,
-   "secs": 4.7
+   "secs": 6.0
   },
-  "madgex:mgma:all": 52,
+  "madgex:mgma:all": 57,
   "microsoft": {
    "candidates": 0,
-   "secs": 192.2
+   "secs": 164.8
   },
-  "microsoft:all": 55,
+  "microsoft:all": 22,
   "microsoft:partial": "HTTP Error 429: Too Many Requests",
   "naylor:careers.amcp.org": {
-   "candidates": 0,
-   "secs": 54.3
+   "candidates": 2,
+   "secs": 74.7
   },
-  "naylor:careers.amcp.org:all": 7,
+  "naylor:careers.amcp.org:all": 131,
   "naylor:careers.amga.org": {
-   "candidates": 0,
-   "secs": 49.3
+   "candidates": 1,
+   "secs": 65.3
   },
-  "naylor:careers.amga.org:all": 227,
+  "naylor:careers.amga.org:all": 440,
   "naylor:careers.apha.org": {
-   "candidates": 0,
-   "secs": 49.6
+   "candidates": 1,
+   "secs": 74.2
   },
-  "naylor:careers.apha.org:all": 252,
+  "naylor:careers.apha.org:all": 503,
   "naylor:careers.chausa.org": {
    "candidates": 0,
-   "secs": 53.3
+   "secs": 74.9
   },
-  "naylor:careers.chausa.org:all": 4,
+  "naylor:careers.chausa.org:all": 18,
   "naylor:careers.shsmd.org": {
    "candidates": 0,
-   "secs": 52.5
+   "secs": 75.6
   },
-  "naylor:careers.shsmd.org:all": 7,
+  "naylor:careers.shsmd.org:all": 42,
   "naylor:jobs.healthcareercenter.com": {
-   "candidates": 0,
-   "secs": 41.5
+   "candidates": 1,
+   "secs": 62.3
   },
-  "naylor:jobs.healthcareercenter.com:all": 252,
+  "naylor:jobs.healthcareercenter.com:all": 505,
   "oracle:abt": {
    "candidates": 0,
-   "secs": 1.9
+   "secs": 2.1
   },
   "oracle:abt:all": 8,
   "oracle:bcbsm": {
    "candidates": 0,
-   "secs": 1.9
+   "secs": 2.0
   },
   "oracle:bcbsm:all": 2,
   "oracle:bsca": {
    "candidates": 1,
-   "secs": 5.2
+   "secs": 7.6
   },
   "oracle:bsca:all": 44,
   "oracle:guidewell": {
    "candidates": 0,
-   "secs": 3.4
+   "secs": 3.9
   },
-  "oracle:guidewell:all": 19,
+  "oracle:guidewell:all": 20,
   "oracle:mayo": {
    "candidates": 0,
-   "secs": 3.0
+   "secs": 5.4
   },
   "oracle:mayo:all": 91,
   "paylocity:mgma": {
    "candidates": 1,
-   "secs": 1.2
+   "secs": 0.9
   },
   "paylocity:mgma:all": 5,
   "paylocity:mgma:sample": "Building Services Director",
   "paylocity:ncqa": {
    "candidates": 0,
-   "secs": 0.6
+   "secs": 0.4
   },
-  "paylocity:ncqa:all": 5,
-  "paylocity:ncqa:sample": "AVP, Organization Design & Workforce Strategy",
+  "paylocity:ncqa:all": 6,
+  "paylocity:ncqa:sample": "Proposal and Business Development Lead",
   "remoteboards": {
-   "candidates": 58,
-   "secs": 20.4
+   "candidates": 61,
+   "secs": 24.9
   },
-  "remoteboards:all": 409,
+  "remoteboards:all": 438,
   "rippling:arine": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   "rippling:arine:all": 11,
   "rippling:evidation": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   "rippling:evidation:all": 3,
   "rippling:findhelp": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   "rippling:findhelp:all": 23,
   "rippling:ursahealth": {
    "candidates": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   "rippling:ursahealth:all": 2,
   "smartrecruiters:evidation": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.2
   },
   "smartrecruiters:evidation:all": 8,
   "smartrecruiters:guidehealth": {
@@ -1133,44 +1140,44 @@
   "smartrecruiters:healthpartners:all": 7,
   "smartrecruiters:intuitive": {
    "candidates": 0,
-   "secs": 3.1
+   "secs": 3.0
   },
-  "smartrecruiters:intuitive:all": 839,
+  "smartrecruiters:intuitive:all": 836,
   "smartrecruiters:priviahealth": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.4
   },
   "smartrecruiters:priviahealth:all": 42,
   "successfactors:bsci": {
    "candidates": 0,
-   "secs": 2.5
+   "secs": 3.3
   },
-  "successfactors:bsci:all": 48,
+  "successfactors:bsci:all": 49,
   "successfactors:gainwell": {
    "candidates": 6,
-   "secs": 5.8
+   "secs": 4.7
   },
-  "successfactors:gainwell:all": 37,
+  "successfactors:gainwell:all": 47,
   "talentbrew:csh": {
    "candidates": 1,
-   "secs": 4.9
+   "secs": 5.0
   },
   "talentbrew:csh:all": 409,
   "talentbrew:kp": {
-   "candidates": 2,
-   "secs": 8.3
+   "candidates": 3,
+   "secs": 10.5
   },
-  "talentbrew:kp:all": 407,
+  "talentbrew:kp:all": 405,
   "talentbrew:mol": {
    "candidates": 10,
-   "secs": 5.0
+   "secs": 4.8
   },
-  "talentbrew:mol:all": 171,
+  "talentbrew:mol:all": 172,
   "uhg": {
-   "candidates": 43,
-   "secs": 23.4
+   "candidates": 41,
+   "secs": 17.7
   },
-  "uhg:all": 440,
+  "uhg:all": 439,
   "ukg:ddco": {
    "candidates": 0,
    "secs": 0.2
@@ -1178,233 +1185,251 @@
   "ukg:ddco:all": 0,
   "ukg:milliman": {
    "candidates": 0,
-   "secs": 0.7
+   "secs": 1.6
   },
   "ukg:milliman:all": 102,
   "usajobs": {
    "candidates": 0,
-   "secs": 3.4
+   "secs": 1.6
   },
   "usajobs:all": 8,
   "workable:cirrusmd": {
    "candidates": 0,
-   "secs": 120.5
+   "secs": 0.6
   },
   "workable:cirrusmd:all": 1,
   "workable:innovaccer-analytics": {
    "candidates": 3,
-   "secs": 120.9
+   "secs": 1.5
   },
   "workable:innovaccer-analytics:all": 78,
   "workable:softheon": {
    "candidates": 0,
-   "secs": 120.3
-  },
-  "workable:softheon:all": 1,
-  "workday:aafp": {
-   "candidates": 0,
    "secs": 0.6
   },
-  "workday:aafp:all": 1,
-  "workday:aafp:total": 1,
-  "workday:aamc": {
-   "candidates": 0,
-   "secs": 8.6
-  },
-  "workday:aamc:all": 9,
-  "workday:aamc:total": 9,
+  "workable:softheon:all": 1,
   "workday:adventhealth": {
    "candidates": 0,
-   "secs": 38.3
+   "secs": 74.6
   },
   "workday:adventhealth:all": 1140,
   "workday:adventhealth:total": 2000,
   "workday:agilonhealth": {
    "candidates": 0,
-   "secs": 0.5
+   "secs": 245.2
   },
   "workday:agilonhealth:all": 8,
   "workday:agilonhealth:total": 8,
   "workday:aha": {
    "candidates": 0,
-   "secs": 0.7
+   "secs": 6.3
   },
   "workday:aha:all": 7,
   "workday:aha:total": 7,
   "workday:alignmenthealthcare": {
    "candidates": 7,
-   "secs": 2.4
+   "secs": 5.2
   },
-  "workday:alignmenthealthcare:all": 61,
-  "workday:alignmenthealthcare:total": 61,
-  "workday:asco": {
-   "candidates": 0,
-   "secs": 24.4
-  },
-  "workday:asco:all": 7,
-  "workday:asco:total": 7,
+  "workday:alignmenthealthcare:all": 58,
+  "workday:alignmenthealthcare:total": 58,
   "workday:bannerhealth": {
    "candidates": 0,
-   "secs": 54.4
+   "secs": 73.3
   },
-  "workday:bannerhealth:all": 1344,
-  "workday:bannerhealth:total": 1344,
-  "workday:bcbsma": {
-   "candidates": 0,
-   "secs": 18.1
+  "workday:bannerhealth:all": 1351,
+  "workday:bannerhealth:total": 1351,
+  "workday:bcbsa": {
+   "candidates": 1,
+   "secs": 168.9
   },
-  "workday:bcbsma:all": 46,
-  "workday:bcbsma:total": 46,
-  "workday:bcbsnc": {
-   "candidates": 0,
-   "secs": 49.5
-  },
-  "workday:bcbsnc:all": 29,
-  "workday:bcbsnc:total": 29,
+  "workday:bcbsa:all": 20,
+  "workday:bcbsa:total": 20,
   "workday:cambiahealth": {
    "candidates": 0,
-   "secs": 2.1
+   "secs": 2.7
   },
   "workday:cambiahealth:all": 72,
   "workday:cambiahealth:total": 72,
   "workday:careoregon": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 0.6
   },
   "workday:careoregon:all": 0,
   "workday:careoregon:total": 0,
   "workday:cff": {
    "candidates": 0,
-   "secs": 0.9
+   "secs": 2.5
   },
   "workday:cff:all": 10,
   "workday:cff:total": 10,
   "workday:devoted": {
    "candidates": 0,
-   "secs": 17.5
+   "secs": 825.8
   },
-  "workday:devoted:all": 79,
-  "workday:devoted:total": 79,
-  "workday:goodrx": {
-   "candidates": 0,
-   "secs": 0.5
+  "workday:devoted:all": 80,
+  "workday:devoted:total": 80,
+  "workday:evo": {
+   "candidates": 3,
+   "secs": 77.6
   },
-  "workday:goodrx:all": 0,
-  "workday:goodrx:total": 0,
+  "workday:evo:all": 39,
+  "workday:evo:total": 39,
   "workday:hc": {
    "candidates": 0,
-   "secs": 8.3
+   "secs": 1.8
   },
   "workday:hc:all": 5,
   "workday:hc:total": 5,
   "workday:imh": {
    "candidates": 0,
-   "secs": 54.7
+   "secs": 76.9
   },
-  "workday:imh:all": 1437,
-  "workday:imh:total": 1437,
+  "workday:imh:all": 1458,
+  "workday:imh:total": 1458,
+  "workday:marathonhealth": {
+   "candidates": 0,
+   "secs": 255.4
+  },
+  "workday:marathonhealth:all": 523,
+  "workday:marathonhealth:total": 523,
   "workday:merative": {
-   "candidates": 2,
-   "secs": 1.0
+   "candidates": 0,
+   "secs": 1.1
   },
-  "workday:merative:all": 24,
-  "workday:merative:total": 24,
+  "workday:merative:all": 22,
+  "workday:merative:total": 22,
   "workday:merit": {
    "candidates": 0,
-   "secs": 2.0
+   "secs": 19.9
   },
   "workday:merit:all": 90,
   "workday:merit:total": 90,
   "workday:modmed": {
    "candidates": 1,
-   "secs": 1.8
+   "secs": 21.4
   },
-  "workday:modmed:all": 88,
-  "workday:modmed:total": 88,
+  "workday:modmed:all": 86,
+  "workday:modmed:total": 86,
   "workday:ntst": {
    "candidates": 0,
-   "secs": 9.7
+   "secs": 869.7
   },
   "workday:ntst:all": 53,
   "workday:ntst:total": 53,
-  "workday:premierinc": {
-   "candidates": 2,
-   "secs": 89.7
+  "workday:premera": {
+   "candidates": 0,
+   "secs": 327.1
   },
-  "workday:premierinc:all": 38,
-  "workday:premierinc:total": 38,
+  "workday:premera:all": 21,
+  "workday:premera:total": 21,
+  "workday:premierinc": {
+   "candidates": 3,
+   "secs": 395.6
+  },
+  "workday:premierinc:all": 39,
+  "workday:premierinc:total": 39,
   "workday:pressganey": {
    "candidates": 0,
-   "secs": 0.3
+   "secs": 4.7
   },
   "workday:pressganey:all": 0,
   "workday:pressganey:total": 0,
-  "workday:progyny": {
-   "candidates": 0,
-   "secs": 8.5
-  },
-  "workday:progyny:all": 15,
-  "workday:progyny:total": 15,
   "workday:rand": {
    "candidates": 0,
-   "secs": 0.6
+   "secs": 2.8
   },
   "workday:rand:all": 9,
   "workday:rand:total": 9,
-  "workday:rwjf": {
-   "candidates": 0,
-   "secs": 8.4
-  },
-  "workday:rwjf:all": 1,
-  "workday:rwjf:total": 1,
   "workday:scanhealthplan": {
    "candidates": 0,
-   "secs": 3.6
+   "secs": 5.0
   },
-  "workday:scanhealthplan:all": 97,
-  "workday:scanhealthplan:total": 97,
+  "workday:scanhealthplan:all": 95,
+  "workday:scanhealthplan:total": 95,
   "workday:surescripts": {
    "candidates": 1,
-   "secs": 9.1
+   "secs": 1.3
   },
   "workday:surescripts:all": 39,
   "workday:surescripts:total": 39,
   "workday:tandemdiabetes": {
    "candidates": 0,
-   "secs": 0.8
+   "secs": 1.1
   },
   "workday:tandemdiabetes:all": 35,
   "workday:tandemdiabetes:total": 35,
   "workday:tegria": {
    "candidates": 1,
-   "secs": 0.6
+   "secs": 1.6
   },
-  "workday:tegria:all": 10,
-  "workday:tegria:total": 10,
-  "workday:tempus": {
-   "candidates": 2,
-   "secs": 118.6
+  "workday:tegria:all": 11,
+  "workday:tegria:total": 11,
+  "workday:teladoc": {
+   "candidates": 1,
+   "secs": 18.7
   },
-  "workday:tempus:all": 202,
-  "workday:tempus:total": 202,
+  "workday:teladoc:all": 67,
+  "workday:teladoc:total": 67,
   "workday:urban": {
    "candidates": 1,
-   "secs": 0.9
+   "secs": 26.6
   },
   "workday:urban:all": 6,
   "workday:urban:total": 6,
   "workday:veradigm": {
    "candidates": 1,
-   "secs": 2.3
+   "secs": 4.1
   },
-  "workday:veradigm:all": 95,
-  "workday:veradigm:total": 95,
+  "workday:veradigm:all": 93,
+  "workday:veradigm:total": 93,
+  "workday:waystar": {
+   "candidates": 0,
+   "secs": 663.3
+  },
+  "workday:waystar:all": 28,
+  "workday:waystar:total": 28,
   "workday:wellsky": {
    "candidates": 0,
-   "secs": 0.6
+   "secs": 240.8
   },
-  "workday:wellsky:all": 20,
-  "workday:wellsky:total": 20,
+  "workday:wellsky:all": 19,
+  "workday:wellsky:total": 19,
+  "workdayGate:wd1": {
+   "rateLimited": 200,
+   "gapSeconds": 3.0
+  },
+  "workdayGate:wd108": {
+   "rateLimited": 0,
+   "gapSeconds": 0.5
+  },
+  "workdayGate:wd115": {
+   "rateLimited": 22,
+   "gapSeconds": 3.0
+  },
+  "workdayGate:wd12": {
+   "rateLimited": 0,
+   "gapSeconds": 0.5
+  },
+  "workdayGate:wd3": {
+   "rateLimited": 21,
+   "gapSeconds": 3.0
+  },
+  "workdayGate:wd5": {
+   "rateLimited": 83,
+   "gapSeconds": 3.0
+  },
+  "workdayGate:wd501": {
+   "rateLimited": 6,
+   "gapSeconds": 3.0
+  },
+  "workdayGate:wd503": {
+   "rateLimited": 2,
+   "gapSeconds": 1.12
+  },
+  "workdayGate:wd504": {
+   "rateLimited": 0,
+   "gapSeconds": 0.5
+  },
   "zelis": {
    "candidates": 0,
    "secs": 2.2

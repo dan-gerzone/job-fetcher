@@ -536,8 +536,7 @@
 "gh-8013515003": {
 "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8013515003",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-12-01",
-"closed": "2026-12-01"
+"lastListed": "2026-12-16"
 },
 "gh-8024699": {
 "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8024699",
@@ -794,7 +793,8 @@
 "goog-88315269641839302": {
 "url": "https://www.google.com/about/careers/applications/jobs/results/88315269641839302-lead-data-and-modeling-workplace-programs",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-12-16"
+"lastListed": "2026-12-16",
+"closed": "2026-12-16"
 },
 "gt-100046210": {
 "url": "https://proscia.bamboohr.com/careers/275",
@@ -895,6 +895,21 @@
 "gt-102746015": {
 "url": "https://jobs.ashbyhq.com/Inovalon/9b3e2122-5aba-440d-bd70-b2afded93544",
 "firstSeen": "2026-12-12",
+"lastListed": "2026-12-16"
+},
+"gt-103155616": {
+"url": "https://jobs.lever.co/crossfit/929d092a-f57b-4e6a-b581-9ddfc1863808",
+"firstSeen": "2026-12-16",
+"lastListed": "2026-12-16"
+},
+"gt-103155844": {
+"url": "https://jobs.ashbyhq.com/a-place-for-mom/ddc6528c-d43f-42b4-8343-8f9e62584a48",
+"firstSeen": "2026-12-16",
+"lastListed": "2026-12-16"
+},
+"gt-103168346": {
+"url": "https://boards.greenhouse.io/rightwayhealthcare/jobs/8232628003",
+"firstSeen": "2026-12-16",
 "lastListed": "2026-12-16"
 },
 "gt-54547661": {
@@ -1460,12 +1475,17 @@
 "hm-med-metrix--vice-president-transformation-services-accounts-receivable-optimization": {
 "url": "https://himalayas.app/companies/med-metrix/jobs/vice-president-transformation-services-accounts-receivable-optimization",
 "firstSeen": "2026-12-11",
-"lastListed": "2026-12-13"
+"lastListed": "2026-12-16"
 },
 "hm-med-metrix--vice-president-transformation-services-coding-cdi": {
 "url": "https://himalayas.app/companies/med-metrix/jobs/vice-president-transformation-services-coding-cdi",
 "firstSeen": "2026-11-17",
 "lastListed": "2026-11-17"
+},
+"hm-med-metrix--vice-president-transformation-services-denials-prevention": {
+"url": "https://himalayas.app/companies/med-metrix/jobs/vice-president-transformation-services-denials-prevention",
+"firstSeen": "2026-12-16",
+"lastListed": "2026-12-16"
 },
 "hm-med-metrix--vice-president-transformation-services-patient-access-8041515498": {
 "url": "https://himalayas.app/companies/med-metrix/jobs/vice-president-transformation-services-patient-access-8041515498",
@@ -1620,7 +1640,7 @@
 "hm-sca-health--vice-president-data-and-artificial-intelligence": {
 "url": "https://himalayas.app/companies/sca-health/jobs/vice-president-data-and-artificial-intelligence",
 "firstSeen": "2026-11-17",
-"lastListed": "2026-11-21"
+"lastListed": "2026-12-16"
 },
 "hm-sharp-healthcare--director-population-health-medical-management-shp-health-services-day-shi": {
 "url": "https://himalayas.app/companies/sharp-healthcare/jobs/director-population-health-medical-management-shp-health-services-day-shi",
@@ -1923,6 +1943,11 @@
 "url": "https://jobicy.com/jobs/166318-director-product-management",
 "firstSeen": "2026-12-03",
 "lastListed": "2026-12-04"
+},
+"jy-169444": {
+"url": "https://jobicy.com/jobs/169444-director-clinical-product-payer-outcomes",
+"firstSeen": "2026-12-16",
+"lastListed": "2026-12-16"
 },
 "lv-001617c4-fe76-496e-8cd0-ccfba2e4de54": {
 "url": "https://jobs.lever.co/veeva/001617c4-fe76-496e-8cd0-ccfba2e4de54",
@@ -2504,6 +2529,11 @@
 "firstSeen": "2026-12-05",
 "lastListed": "2026-12-16"
 },
+"tb-kp-104675679824": {
+"url": "https://www.kaiserpermanentejobs.org/job/oakland/senior-director-national-health-plan-enablement-and-integration/641/104675679824",
+"firstSeen": "2026-12-16",
+"lastListed": "2026-12-16"
+},
 "tb-kp-98768964080": {
 "url": "https://www.kaiserpermanentejobs.org/job/oakland/vp-advanced-analytics-risk-adjustment/641/98768964080",
 "firstSeen": "2026-11-11",
@@ -2566,32 +2596,32 @@
 "lastListed": "2026-12-16"
 },
 "tb-mol-104648297392": {
-"url": "https://careers.molinahealthcare.com/job/missouri-city/program-director-missouri-health-plan-remote/21726/104648297392",
+"url": "https://careers.molinahealthcare.com/job/missouri/program-director-missouri-health-plan-remote/21726/104648297392",
 "firstSeen": "2026-12-16",
 "lastListed": "2026-12-16"
 },
 "tb-mol-104648297440": {
-"url": "https://careers.molinahealthcare.com/job/missouri-city/director-healthcare-services-remote-in-mo/21726/104648297440",
+"url": "https://careers.molinahealthcare.com/job/missouri/director-healthcare-services-remote-in-mo/21726/104648297440",
 "firstSeen": "2026-12-16",
 "lastListed": "2026-12-16"
 },
 "tb-mol-104648297504": {
-"url": "https://careers.molinahealthcare.com/job/missouri-city/director-behavioral-health-special-programs-coordinator-remote-in-mo/21726/104648297504",
+"url": "https://careers.molinahealthcare.com/job/missouri/director-behavioral-health-special-programs-coordinator-remote-in-mo/21726/104648297504",
 "firstSeen": "2026-12-16",
 "lastListed": "2026-12-16"
 },
 "tb-mol-104655621264": {
-"url": "https://careers.molinahealthcare.com/job/missouri-city/director-health-plan-provider-relations-missouri-health-plan-remote/21726/104655621264",
+"url": "https://careers.molinahealthcare.com/job/missouri/director-health-plan-provider-relations-missouri-health-plan-remote/21726/104655621264",
 "firstSeen": "2026-12-16",
 "lastListed": "2026-12-16"
 },
 "tb-mol-104655621280": {
-"url": "https://careers.molinahealthcare.com/job/missouri-city/director-health-plan-provider-engagement-missouri-health-plan-remote/21726/104655621280",
+"url": "https://careers.molinahealthcare.com/job/missouri/director-health-plan-provider-engagement-missouri-health-plan-remote/21726/104655621280",
 "firstSeen": "2026-12-16",
 "lastListed": "2026-12-16"
 },
 "tb-mol-104655621888": {
-"url": "https://careers.molinahealthcare.com/job/missouri-city/director-health-plan-network-management-and-operations-missouri-health-plan-remote/21726/104655621888",
+"url": "https://careers.molinahealthcare.com/job/missouri/director-health-plan-network-management-and-operations-missouri-health-plan-remote/21726/104655621888",
 "firstSeen": "2026-12-16",
 "lastListed": "2026-12-16"
 },
@@ -2706,7 +2736,8 @@
 "uhg-102203339408": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-payment-products-remote/34088/102203339408",
 "firstSeen": "2026-12-14",
-"lastListed": "2026-12-16"
+"lastListed": "2026-12-16",
+"closed": "2026-12-16"
 },
 "uhg-102207980656": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/director-product-management-notional-products-remote/34088/102207980656",
@@ -3016,7 +3047,8 @@
 "uhg-104134271392": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/sr-director-digital-product-providers-apps-oi-product-remote/34088/104134271392",
 "firstSeen": "2026-12-04",
-"lastListed": "2026-12-16"
+"lastListed": "2026-12-16",
+"closed": "2026-12-16"
 },
 "uhg-104134271632": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/sr-director-digital-product-consumer-experience-oi-product-remote/34088/104134271632",
@@ -3326,7 +3358,7 @@
 "wd-bcbsa-JR6048": {
 "url": "https://bcbsa.wd1.myworkdayjobs.com/Careers/job/US-DC-9th-St-NW/Director--Federal-Agency-Relations_JR6048",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-15"
+"lastListed": "2026-12-16"
 },
 "wd-bcbsa-JR6049": {
 "url": "https://bcbsa.wd1.myworkdayjobs.com/Careers/job/Chicago-or-Washington-DC/Director--Financial-Program-Services_JR6049",
@@ -4087,17 +4119,17 @@
 "wd-evo-JR-917021": {
 "url": "https://evolent.wd1.myworkdayjobs.com/External/job/Work-at-Home/VP--Growth---ESM_JR-917021",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-12-15"
+"lastListed": "2026-12-16"
 },
 "wd-evo-JR-917032": {
 "url": "https://evolent.wd1.myworkdayjobs.com/External/job/Work-at-Home/Director--ERP---People-Systems_JR-917032",
 "firstSeen": "2026-12-11",
-"lastListed": "2026-12-15"
+"lastListed": "2026-12-16"
 },
 "wd-evo-JR-917054": {
 "url": "https://evolent.wd1.myworkdayjobs.com/External/job/Work-at-Home/Director--Operational-Reporting---Analytics_JR-917054-1",
 "firstSeen": "2026-12-11",
-"lastListed": "2026-12-15"
+"lastListed": "2026-12-16"
 },
 "wd-gehc-R4047229": {
 "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Krakow/AIS-ISC-Digital---AI-Capabilities--Director_R4047229-2",
@@ -4425,12 +4457,14 @@
 "wd-merative-JR01771": {
 "url": "https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Portfolio-Manager--Technology-Product-Management_JR01771",
 "firstSeen": "2026-12-14",
-"lastListed": "2026-12-16"
+"lastListed": "2026-12-16",
+"closed": "2026-12-16"
 },
 "wd-merative-JR01772": {
 "url": "https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Manager--Product-Operations---UX_JR01772",
 "firstSeen": "2026-12-14",
-"lastListed": "2026-12-16"
+"lastListed": "2026-12-16",
+"closed": "2026-12-16"
 },
 "wd-modmed-R4635": {
 "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Remote---USA/Director--Implementation-Services--Enterprise_R4635-1",
@@ -4520,7 +4554,7 @@
 "wd-premierinc-R0008363": {
 "url": "https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Remote/Director-Advisory-Services_R0008363",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-12"
+"lastListed": "2026-12-16"
 },
 "wd-premierinc-R0008448": {
 "url": "https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Remote/Senior-Director-Advisory-Services_R0008448",
