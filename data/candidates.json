@@ -1,24 +1,5 @@
 [
  {
-  "id": "az-5979270436",
-  "source": "adzuna",
-  "board": "Adzuna",
-  "company": "COMAGINE HEALTH",
-  "title": "Director of Data & AI",
-  "locations": [
-   "US",
-   "(mentions remote)"
-  ],
-  "url": "https://www.adzuna.com/details/5979270436?utm_medium=api&utm_source=1c17cfe4",
-  "posted": "2026-11-26",
-  "pay": [
-   "$145,000 - $182,000 (from Adzuna)"
-  ],
-  "eligibility": [],
-  "excerpt": "Director of Data & AI Remote | United States | Full-Time | Exempt Lead the Future of Data & AI in Healthcare Why Comagine Health? At Comagine Health, our work improves the quality, safety, and value of healthcare across the country. You'll join a collaborative, mission-driven organization where innovation, curiosity, and continuous improvement are encouraged. This is an opportunity to shape our AI strategy while making a meaningful impact on the lives of patients and communities. What We Offer \u2026",
-  "discovery": true
- },
- {
   "id": "az-6002490744",
   "source": "adzuna",
   "board": "Adzuna",
@@ -341,6 +322,25 @@
   "excerpt": "About Stellar Health:\n\nHistorically, US Healthcare has relied on a fee-for-service reimbursement system where providers are paid based on the quantity of patient visits and procedures, rather than the quality of health outcomes.\n\nAt Stellar Health, we help primary care providers put patient health first. Our platform - a mix of technology, people, and analytics - supports providers at the point of care, delivering real-time patient information, activating practice staff, and empowering providers and care teams with incentives that reward the work they are already doing to keep patients healthy. Using the Stellar App, our web-based, point-of-care tool; practices receive a simple checklist of recommended actions that support the best quality care. Providers and care teams are then paid monthly for each action they complete, and Payors save money in reduced healthcare costs along the way.\n\nStellar is a US-based Health-tech backed by Top VCs (General Atlantic, Point72, & Primary Venture Partners)  with an established product & proven operating model. We\u2019ve shown that we make a real difference for physician practices and their patients.\n\n\nABOUT THE ROLE\n\nTechnical Implementations (TI) owns how data gets into the Stellar Platform and how trustworthy it is once it arrives. The team owns new Customer implementations end to end, builds and runs its own ETL jobs, manages EHR integration "
  },
  {
+  "id": "ab-f1671e5f-4252-47a5-b851-b7c5ee0c9960",
+  "source": "ashby",
+  "board": "stellar-health",
+  "company": "stellar-health",
+  "title": "Senior Director, Commercial Operations",
+  "locations": [
+   "New York City HQ",
+   "Denver Metro"
+  ],
+  "workplace": "hybrid",
+  "url": "https://jobs.ashbyhq.com/stellar-health/f1671e5f-4252-47a5-b851-b7c5ee0c9960",
+  "posted": "2026-12-16",
+  "pay": [
+   "$190K \u2013 $230K \u2022 Offers Equity \u2022 Offers Bonus"
+  ],
+  "eligibility": [],
+  "excerpt": "About Stellar Health:\n\nHistorically, US Healthcare has relied on a fee-for-service reimbursement system where providers are paid based on the quantity of patient visits and procedures, rather than the quality of health outcomes.\n\nAt Stellar Health, we help primary care providers put patient health first. Our platform - a mix of technology, people, and analytics - supports providers at the point of care, delivering real-time patient information, activating practice staff, and empowering providers and care teams with incentives that reward the work they are already doing to keep patients healthy. Using the Stellar App, our web-based, point-of-care tool; practices receive a simple checklist of recommended actions that support the best quality care. Providers and care teams are then paid monthly for each action they complete, and Payors save money in reduced healthcare costs along the way.\n\nStellar is a US-based Health-tech backed by Top VCs (General Atlantic, Point72, & Primary Venture Partners)  with an established product & proven operating model. We\u2019ve shown that we make a real difference for physician practices and their patients.\n\nOverview\n\nThe Senior Director, Commercial Operations will manage and run the revenue operations backbone of our Commercial function and will be the first leader of Commercial Ops. The role defines what our revenue and sales systems must do to drive "
+ },
+ {
   "id": "ab-740a063b-714f-4638-8284-d5946a3f2e4f",
   "source": "ashby",
   "board": "talkiatry",
@@ -445,7 +445,7 @@
    "$145,000 - $167,000 per year (from job board)"
   ],
   "eligibility": [],
-  "excerpt": "",
+  "excerpt": "Director, Retrieval Operations (Inventory Strategy) at Datavant \u2014 United States | LinkedIn Jobs \n Skip to main content\n LinkedIn \n Director, Retrieval Operations (Inventory Strategy) in Des Moines, IA\n Expand search \n This button displays the currently selected search type. When expanded it provides a list of search options that will switch the search inputs to match the current selection. \n Jobs\n People\n Learning\n Clear text \n Clear text \n Clear text \n Clear text \n Clear text \n Sign in\n Join now\n Director, Retrieval Operations (Inventory Strategy)\n Datavant \n United States \n Apply\n Join or sign in to find your next job\n Join to apply for the Director, Retrieval Operations (Inventory Strategy) role at Datavant \n Email or phone\n Password\n Show \n Forgot password? \n Sign in\n Sign in with Email \n or\n New to LinkedIn? Join now \n By clicking Continue to join or sign in, you agree to LinkedIn\u2019s User Agreement , Privacy Policy , and Cookie Policy .\n Director, Retrieval Operations (Inventory Strategy)\n Datavant\n United States\n 1 week ago\n Over 200 applicants\n See who Datavant has hired for this role\n Apply\n Join or sign in to find your next job\n Join to apply for the Director, Retrieval Operations (Inventory Strategy) role at Datavant \n Email or phone\n Password\n Show \n Forgot password? \n Sign in\n Sign in with Email \n or\n New to LinkedIn? Join now \n By clicking Continue to join or sign i",
   "discovery": true
  },
  {
@@ -565,25 +565,6 @@
   "posted": "2026-12-10",
   "pay": [
    "$144,368 - $216,552 per year (from job board)"
-  ],
-  "eligibility": [],
-  "excerpt": "",
-  "discovery": true
- },
- {
-  "id": "gt-78100102",
-  "source": "getro",
-  "board": "8VC",
-  "company": "Cityblock Health",
-  "title": "Director, Analytics",
-  "locations": [
-   "United States",
-   "Utah, USA"
-  ],
-  "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/USA/Director--Data-Analytics_R-1456",
-  "posted": "2026-05-09",
-  "pay": [
-   "$140,000 - $185,000 per year (from job board)"
   ],
   "eligibility": [],
   "excerpt": "",
@@ -1246,7 +1227,7 @@
   "posted": "",
   "pay": [],
   "eligibility": [],
-  "excerpt": "Head of CX AI and Knowledge, gTech Ads \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,734 jobs matched\n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Associate Partner Solutions Engineer, gTech Ads Sellside\n San Francisco, CA, USA \n KYC/AML Specialist, Google Payments Compliance India (Fixed-Term Contract)\n Gurugram, Haryana, India \n Staff Software Engineer, Vertex GenAI, Infrastructure and Features\n Warsaw, Poland \n Research Engineer, Polaris, DeepMind\n Mountain View, CA, USA \n Senior Research Data Scientist, Storage Analytics -\n Sunnyvale, CA, USA \n Account Executive, New Business Sales, UKI (English)\n Dublin, Ireland \n Director, Strategy and Business Operations, Modular Infrastructure, Global Data Centers\n Sunnyvale, CA, USA ; Atlanta, GA, USA \n Senior Account Strategist, Mid-Market Sal"
+  "excerpt": "Head of CX AI and Knowledge, gTech Ads \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,732 jobs matched\n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Associate Partner Solutions Engineer, gTech Ads Sellside\n San Francisco, CA, USA \n Research Engineer, Polaris, DeepMind\n Mountain View, CA, USA \n KYC/AML Specialist, Google Payments Compliance India (Fixed-Term Contract)\n Gurugram, Haryana, India \n Staff Software Engineer, Vertex GenAI, Infrastructure and Features\n Warsaw, Poland \n Senior Research Data Scientist, Storage Analytics -\n Sunnyvale, CA, USA \n Account Executive, New Business Sales, UKI (English)\n Dublin, Ireland \n Director, Strategy and Business Operations, Modular Infrastructure, Global Data Centers\n Sunnyvale, CA, USA ; Atlanta, GA, USA \n Senior Designer, Brand Studio\n Los Angele"
  },
  {
   "id": "goog-88315269641839302",
@@ -1264,7 +1245,7 @@
   "posted": "",
   "pay": [],
   "eligibility": [],
-  "excerpt": "Lead, Data and Modeling, Workplace Programs \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,734 jobs matched\n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Associate Partner Solutions Engineer, gTech Ads Sellside\n San Francisco, CA, USA \n KYC/AML Specialist, Google Payments Compliance India (Fixed-Term Contract)\n Gurugram, Haryana, India \n Staff Software Engineer, Vertex GenAI, Infrastructure and Features\n Warsaw, Poland \n Research Engineer, Polaris, DeepMind\n Mountain View, CA, USA \n Senior Research Data Scientist, Storage Analytics -\n Sunnyvale, CA, USA \n Account Executive, New Business Sales, UKI (English)\n Dublin, Ireland \n Director, Strategy and Business Operations, Modular Infrastructure, Global Data Centers\n Sunnyvale, CA, USA ; Atlanta, GA, USA \n Senior Account Strategist, Mid-Marke"
+  "excerpt": "Lead, Data and Modeling, Workplace Programs \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,732 jobs matched\n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Associate Partner Solutions Engineer, gTech Ads Sellside\n San Francisco, CA, USA \n Research Engineer, Polaris, DeepMind\n Mountain View, CA, USA \n KYC/AML Specialist, Google Payments Compliance India (Fixed-Term Contract)\n Gurugram, Haryana, India \n Staff Software Engineer, Vertex GenAI, Infrastructure and Features\n Warsaw, Poland \n Senior Research Data Scientist, Storage Analytics -\n Sunnyvale, CA, USA \n Account Executive, New Business Sales, UKI (English)\n Dublin, Ireland \n Director, Strategy and Business Operations, Modular Infrastructure, Global Data Centers\n Sunnyvale, CA, USA ; Atlanta, GA, USA \n Senior Designer, Brand Studio\n Los A"
  },
  {
   "id": "goog-117790295533200070",
@@ -1283,7 +1264,7 @@
   "posted": "",
   "pay": [],
   "eligibility": [],
-  "excerpt": "Partner Delivery Success Lead, CoE \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,734 jobs matched\n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Associate Partner Solutions Engineer, gTech Ads Sellside\n San Francisco, CA, USA \n KYC/AML Specialist, Google Payments Compliance India (Fixed-Term Contract)\n Gurugram, Haryana, India \n Staff Software Engineer, Vertex GenAI, Infrastructure and Features\n Warsaw, Poland \n Research Engineer, Polaris, DeepMind\n Mountain View, CA, USA \n Senior Research Data Scientist, Storage Analytics -\n Sunnyvale, CA, USA \n Account Executive, New Business Sales, UKI (English)\n Dublin, Ireland \n Director, Strategy and Business Operations, Modular Infrastructure, Global Data Centers\n Sunnyvale, CA, USA ; Atlanta, GA, USA \n Senior Account Strategist, Mid-Market Sales, "
+  "excerpt": "Partner Delivery Success Lead, CoE \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,732 jobs matched\n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Associate Partner Solutions Engineer, gTech Ads Sellside\n San Francisco, CA, USA \n Research Engineer, Polaris, DeepMind\n Mountain View, CA, USA \n KYC/AML Specialist, Google Payments Compliance India (Fixed-Term Contract)\n Gurugram, Haryana, India \n Staff Software Engineer, Vertex GenAI, Infrastructure and Features\n Warsaw, Poland \n Senior Research Data Scientist, Storage Analytics -\n Sunnyvale, CA, USA \n Account Executive, New Business Sales, UKI (English)\n Dublin, Ireland \n Director, Strategy and Business Operations, Modular Infrastructure, Global Data Centers\n Sunnyvale, CA, USA ; Atlanta, GA, USA \n Senior Designer, Brand Studio\n Los Angeles, C"
  },
  {
   "id": "goog-125857790303314630",
@@ -1301,7 +1282,7 @@
   "posted": "",
   "pay": [],
   "eligibility": [],
-  "excerpt": "Senior Program and Operations Lead IV, Content PMO \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,734 jobs matched\n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Associate Partner Solutions Engineer, gTech Ads Sellside\n San Francisco, CA, USA \n KYC/AML Specialist, Google Payments Compliance India (Fixed-Term Contract)\n Gurugram, Haryana, India \n Staff Software Engineer, Vertex GenAI, Infrastructure and Features\n Warsaw, Poland \n Research Engineer, Polaris, DeepMind\n Mountain View, CA, USA \n Senior Research Data Scientist, Storage Analytics -\n Sunnyvale, CA, USA \n Account Executive, New Business Sales, UKI (English)\n Dublin, Ireland \n Director, Strategy and Business Operations, Modular Infrastructure, Global Data Centers\n Sunnyvale, CA, USA ; Atlanta, GA, USA \n Senior Account Strategist, Mi"
+  "excerpt": "Senior Program and Operations Lead IV, Content PMO \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,732 jobs matched\n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Associate Partner Solutions Engineer, gTech Ads Sellside\n San Francisco, CA, USA \n Research Engineer, Polaris, DeepMind\n Mountain View, CA, USA \n KYC/AML Specialist, Google Payments Compliance India (Fixed-Term Contract)\n Gurugram, Haryana, India \n Staff Software Engineer, Vertex GenAI, Infrastructure and Features\n Warsaw, Poland \n Senior Research Data Scientist, Storage Analytics -\n Sunnyvale, CA, USA \n Account Executive, New Business Sales, UKI (English)\n Dublin, Ireland \n Director, Strategy and Business Operations, Modular Infrastructure, Global Data Centers\n Sunnyvale, CA, USA ; Atlanta, GA, USA \n Senior Designer, Brand Studio"
  },
  {
   "id": "gj-colorado-5562722",
@@ -1349,7 +1330,7 @@
   "company": "State of Colorado - Colorado Department of Human Services",
   "title": "Forensic Support Team Director/Program Management III - Forensic Services Department",
   "locations": [
-   "Statewide, CO"
+   "Denver, CO"
   ],
   "url": "https://www.governmentjobs.com/careers/colorado/jobs/5581002/forensic-support-team-director-program-management-iii-forensic-services-departm",
   "posted": "",
@@ -1418,22 +1399,22 @@
   "excerpt": "At Clover, the Business Enablement team leads our technological advancement while ensuring robust security and compliance. We deliver user-friendly corporate applications, manage complex data ecosystems, and provide efficient tech solutions across the organization. Our goal is simple: we make it easy for the business to do what\u2019s right for Clover.\n We\u2019re hiring a Director of Product to build and lead a product function in Clover's new R&D function. Reporting directly to the CTO, the scope of you and your team will span health-plan, care services, and corporate technology.\n This is a player-coach role. You will personally work through difficult product questions while developing a small, flat team of product managers and embedded product operations staff. Most PM assignments will pursue one or two defined outcomes through repeated research and experiments. A small number of senior assignments will require judgment across ambiguous problem spaces to identify and shape the next project worth doing.\n You will lead product craft across R&D from the outset, while drawing on the product expertise of Counterpart, our separate technology subsidiary. The surface area is large, and Product missions and capacity will evolve with the business needs and evidence.\n You\u2019ll work with empowered teams and individuals: our engineers work directly with users, exercise product judgment, and own tech"
  },
  {
-  "id": "gh-8250006",
+  "id": "gh-8232558003",
   "source": "greenhouse",
-  "board": "cloverhealth",
-  "company": "Clover Health",
-  "title": "Director, Enterprise Portfolio Management",
+  "board": "coherehealth",
+  "company": "Cohere Health",
+  "title": "Payer Strategy Director",
   "locations": [
-   "Remote - USA",
-   "Remote - USA"
+   "United States",
+   "United States"
   ],
-  "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8250006",
-  "posted": "2026-10-05",
+  "url": "https://job-boards.greenhouse.io/coherehealth/jobs/8232558003",
+  "posted": "2026-12-15",
   "pay": [
-   "$150,000 \u2014 $195,000 USD"
+   "The salary range for this position is $177,000 to $195,000 annually; as part of a total benefits package which includes health insurance, 401k and bonus"
   ],
   "eligibility": [],
-  "excerpt": "Clover Health\u2019s People Operations team is the strategic force behind our human capital management. We attract and recruit top talent, manage employee lifecycle processes, and foster career development and continuous learning. We\u2019re proud of our data-driven approach to talent engagement and feel privileged to support our global workforce.\n We are seeking a Director, Enterprise Initiatives & Enablement, to lead change management across employee-impacting initiatives and help our people understand, adopt, and sustain changes that improve how we work. Reporting to our Chief People Officer, you will connect enterprise priorities with the planning, communication, training, and follow-through needed to make employee-impacting initiatives successful. Your focus will be on internally facing change across technology, operations, policies, and ways of working, including initiatives with broader business implications. You will work across People Operations, technology and architecture, internal communications, business teams, and executive leadership. You will bring a clear view of the portfolio, surface dependencies and risks early, help teams make decisions, and stay engaged through adoption. As the work grows, this role may lead portfolio operations or initiative delivery staff.\n As a Director, Enterprise Portfolio Management, you will: \n Own a coherent view of major employee-impacting "
+  "excerpt": "Opportunity Overview: \n We are seeking a Payer Strategy Director to join our Growth team. In this role, you will partner closely with the sales, implementation, and product to lead the process to help prospects develop the strategy and business case for UM transformation. This is an opportunity to partner directly with health plan executives and play a critical role in shaping and closing transformative partnerships that drive Cohere's growth strategy!\n What you\u2019ll do: \n Become an expert on market and technology trends impacting utilization management and related clinical functions within health plans (e.g., care management, digital health, value-based care, interoperability, etc.)\n Engage with payer executives as a thought partner, advising them on market trends, best practices, and opportunities to drive more business value from their UM function\n Serve as a Cohere SME on sales calls with payer executives, capable of leading demonstrations and speaking to the value and differentiation of the Cohere platform\n Lead consultative process to scope client partnerships and help prospects develop the strategy and business case for UM transformation\n Contribute to growth function by identifying opportunities to improve our internal processes and deliverables to build a scalable and high impact enterprise sales model\n What you\u2019ll need: \n 12+ years of experience in a similar role for a "
  },
  {
   "id": "gh-5418964008",
@@ -1730,24 +1711,6 @@
   ],
   "eligibility": [],
   "excerpt": "Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife \u2014 improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com\n An award-winning culture working towards an important mission \u2013&nbsp; Maven Clinic is a recipient of over 30 workplace and innovation awards, including:&nbsp; \n TIME 100 Most Influential Companies (2023, 2026"
- },
- {
-  "id": "gh-6274165004",
-  "source": "greenhouse",
-  "board": "natera",
-  "company": "Natera",
-  "title": "Director, Data & AI Governance",
-  "locations": [
-   "US Remote",
-   "US - TX"
-  ],
-  "url": "https://job-boards.greenhouse.io/natera/jobs/6274165004",
-  "posted": "2026-12-07",
-  "pay": [
-   "$186,700 \u2014 $233,400 USD"
-  ],
-  "eligibility": [],
-  "excerpt": "About the role \n Natera's data and AI footprint is growing fast and we are hiring our first Head of Data & AI Governance. You will build and lead a small governance team, chair the cross-functional Data & AI Governance Council, and own the standards, tooling and operating rhythm that let business teams own their data, engineering teams build the controls, in alignment with compliance, legal, and privacy. \n Responsibilities \n Define the Governance strategy \n Define Natera's data and AI governance strategy, standards and processes, and keep them simple enough that teams follow them. \n Own the enterprise business glossary, data classification scheme, and intake process for new data domains and AI systems. \n Design data management strategy resulting in high quality data assets that can be used by AI agents without hallucination \n Design and operate a tiered governance review model that is adaptable to low-risk and high-risk use cases. Most work should be self-service without touching governance. \n Maintain the AI Risk Assessment Register and the risk-tiering framework, aligned to NIST AI RMF, ISO 42001 and diagnostics-specific requirements (FDA SaMD, CLIA, GMLP). \n Chair and operate the council \n Charter, build and chair the Data & AI Governance Council: a team of business data owners and stewards, risk partners, business operations, and application owners. \n Set the agenda, drive "
  },
  {
   "id": "gh-6255037004",
@@ -2139,6 +2102,24 @@
   "excerpt": "About Waymark \n Waymark is a mission-driven team of healthcare providers, technologists, and builders working to transform care for people with Medicaid benefits. We partner with communities to deliver technology-enabled, human-centered support that helps patients stay healthy and thrive. We\u2019re designing tools and systems that bring care directly to those who need it most\u2014removing barriers and reimagining what\u2019s possible in Medicaid healthcare delivery.\n Our Values\n At Waymark, our values are the foundation of how we work, grow, and support one another:\n Bold Builders: We tackle the toughest challenges in care delivery by harnessing the power of community and technology.\n Humble Learners: We seek feedback, embrace diverse perspectives, and welcome challenges to our assumptions.\n Experiment to Improve: We use data to inform decisions and continuously assess our performance.\n Focused Urgency: Our mission drives us to act swiftly and relentlessly in pursuit of meaningful results.\n If this resonates with you, we invite you to bring your creativity, energy, and curiosity to Waymark.\n About This Role \n As the Director of California Operations for Waymark, you will be a key leader in our operations, directly overseeing our local managers and the patient-facing care teams within your assigned state with responsibility for delivering on operational, clinical, and financial goals. You ar"
  },
  {
+  "id": "gh-4554914009",
+  "source": "greenhouse",
+  "board": "firsthand",
+  "company": "firsthand Health",
+  "title": "Director of Healthcare Economics & Analytics",
+  "locations": [
+   "United States",
+   "Remote"
+  ],
+  "url": "https://job-boards.greenhouse.io/firsthand/jobs/4554914009",
+  "posted": "2026-12-15",
+  "pay": [
+   "$160,000 \u2014 $170,000 USD"
+  ],
+  "eligibility": [],
+  "excerpt": "firsthand supports individuals living with SMI (serious mental illness). Our holistic approach includes a team of peer recovery specialists, benefits specialists and clinicians. Our teams focus on meeting each individual where they are and walking with them side by side as a trusted guide and partner on their journey to better health.\n firsthand's team members use their lived experience to build trust with these individuals and support them in reconnecting to the healthcare they need, while minimizing inappropriate healthcare utilization. Together with our health plan partners, we are changing the way our society supports those most impacted by SMI.\n We are cultivating a team of deeply passionate problem-solvers to tackle significant and complex healthcare challenges with us. This is more than a job\u2014it's a calling. Every day, you will engage in work that resonates with purpose, gain wisdom from motivated colleagues, and thrive in an environment that celebrates continuous learning, creativity, and fun.\n The Director of Healthcare Economics & Analytics is a senior leader responsible for shaping how the organization measures, interprets, and improves the financial and clinical performance of its value-based care programs. This role combines actuarial modeling, healthcare economics, and applied health services research to ensure programs deliver measurable improvements in cost, qua"
+ },
+ {
   "id": "hm-aledade--senior-director-strategy-operations-point-of-care",
   "source": "himalayas",
   "board": "Himalayas",
@@ -2285,22 +2266,22 @@
   "discovery": true
  },
  {
-  "id": "hm-cotiviti--vp-product-interoperability",
+  "id": "hm-comagine-health--director-of-data-ai",
   "source": "himalayas",
   "board": "Himalayas",
-  "company": "Cotiviti",
-  "title": "VP Product Interoperability",
+  "company": "Comagine Health",
+  "title": "Director of Data & AI",
   "locations": [
    "Remote",
    "United States"
   ],
-  "url": "https://himalayas.app/companies/cotiviti/jobs/vp-product-interoperability",
-  "posted": "2026-12-04",
+  "url": "https://himalayas.app/companies/comagine-health/jobs/director-of-data-ai",
+  "posted": "2026-11-26",
   "pay": [
-   "$225,000 - $265,000 (annual, from Himalayas)"
+   "$145,000 - $182,000 (annual, from Himalayas)"
   ],
   "eligibility": [],
-  "excerpt": "Overview\n As VP Product, Interoperability, you will own and execute Cotiviti \u2019s market strategy, product roadmap and commercial growth for health plan interoperability \u2014 extending our leading industry position and expanding our impact into broader payer / provider collaboration. You will bring unique insight into payer priorities, challenges, and blind spots; prioritize market needs; run competitive analysis; engage experts within and outside our organization; and lead product launches that expand our client value proposition and advance Cotiviti \u2019s market position. Hands-on knowledge of payer administrative processes and payer / provider interoperability is essential, along with a genuine passion for solving hard problems and improving the healthcare system.\n Reporting to the SVP of Product, you will have full ownership and accountability for product vision, definition, packaging, and market success across Cotiviti \u2019s interoperability platform and commercial solutions. You will lead a matrixed, multi-level team, prioritizing and enhancing our existing solutions while delivering next-generation payer / provider collaboration solutions. You will bridge product vision, operational design, and commercial success \u2014 defining Cotiviti \u2019s approach across the product lines you support. You will advocate and solution to ensure that all Cotiviti \u2019s product offerings are FHIR native and l",
+  "excerpt": "Director of Data & AI\n Remote | United States | Full-Time | Exempt\n Lead the Future of Data & AI in Healthcare\n Why Comagine Health ?\n At Comagine Health , our work improves the quality, safety, and value of healthcare across the country. You'll join a collaborative, mission-driven organization where innovation, curiosity, and continuous improvement are encouraged. This is an opportunity to shape our AI strategy while making a meaningful impact on the lives of patients and communities.\n What We Offer\n Fully remote work environment (U.S.)\n Comprehensive medical, dental, and vision coverage\n 401(k) with company match\n Generous paid time off and holidays\n Professional development opportunities\n A collaborative culture focused on innovation and purpose\n Are you passionate about building modern data platforms and transforming organizations through responsible AI? Comagine Health is seeking a Director of Data & AI to lead our enterprise data engineering strategy and accelerate AI adoption across the organization.\n In this highly collaborative leadership role, you'll partner with business, product, and technology leaders to develop scalable data solutions, enable AI-driven innovation, and help improve healthcare outcomes nationwide.\n What You'll Do\n Lead enterprise data engineering and AI enablement initiatives aligned with business strategy.\n Design and evolve modern cloud-based data",
   "discovery": true
  },
  {
@@ -2880,23 +2861,6 @@
   "discovery": true
  },
  {
-  "id": "hm-emmes--director-scientific-statistical-and-data-coordinating-center",
-  "source": "himalayas",
-  "board": "Himalayas",
-  "company": "The Emmes Company, LLC",
-  "title": "Director, Scientific Statistical and Data Coordinating Center",
-  "locations": [
-   "Remote",
-   "United States"
-  ],
-  "url": "https://himalayas.app/companies/emmes/jobs/director-scientific-statistical-and-data-coordinating-center",
-  "posted": "2026-12-15",
-  "pay": [],
-  "eligibility": [],
-  "excerpt": "Overview\n Scientific Director, Statistical and Data Coordinating Center\n US Remote\n Emmes Group: Building a better future for us all.\n Emmes Group is transforming the future of clinical research, bringing the promise of new medical discovery closer within reach for patients. Emmes Group was founded as Emmes more than 47 years ago, becoming one of the primary clinical research providers to the US government before expanding into public-private partnerships and commercial biopharma. Emmes has built industry leading capabilities in cell and gene therapy, vaccines and infectious diseases, ophthalmology, rare diseases, and neuroscience.\n We believe the work we do will have a direct impact on patients\u2019 lives and act accordingly. We strive to build a collaborative culture at the intersection of being a performance and people driven company. We\u2019re looking for talented professionals eager to help advance clinical research as we work to embed innovation into the fabric of our company. If you share our motivations and passion in research, come join us!\n Primary Purpose\n The Scientific Director, Statistical and Data Coordinating Center (SDCC), will lead large complex multi-center and multi-protocol clinical trial programs that are sponsored by the US Government, including the National Institutes of Health. The scientific director will build and maintain relationships with external governme",
-  "discovery": true
- },
- {
   "id": "hm-united-therapeutics--field-director-heor",
   "source": "himalayas",
   "board": "Himalayas",
@@ -3041,6 +3005,23 @@
   "excerpt": "Director Product Management in Remote | Careers at US Nationwide Remote \n Please Enable Cookies to Continue\nPlease enable cookies in your browser to experience all the personalized features of this site, including the ability to apply for a job.\n Welcome page \nReturning Candidate?\nLog back in! \nDirector Product Management\n Job Locations \nUS-Remote \n ID \n2026-20439 \n Category \nProduct Management \n Position Type \nFull-Time \nOverview\n Director, Product Management for value-based payments is a senior leadership role responsible for overseeing, developing, and executing the product strategy for the business. This role typically involves a combination of strategic thinking, team leadership, and hands-on involvement in product development and lifecycle management. \n In this role, using subject matter expertise and market insights, you will support the current solution/product offerings and will be instrumental in guiding the development of new product offerings, delivering value with existing customers, and driving revenue opportunities. You will work with current clients as well as sales prospects to advance product innovation and growth in value-based care contracting and performance with payers and providers. The successful candidate will have experience working with or in a health plan, devising and implementing various value-based care contracting models with providers. \n You wil"
  },
  {
+  "id": "ic-cotiviti-24744",
+  "source": "icims",
+  "board": "cotiviti",
+  "company": "Cotiviti",
+  "title": "Medical Policy Director",
+  "locations": [
+   "US-Remote"
+  ],
+  "url": "https://careers-cotiviti.icims.com/jobs/24744/medical-policy-director/job",
+  "posted": "",
+  "pay": [
+   "Base compensation ranges from $123,000 to $148,000 per year"
+  ],
+  "eligibility": [],
+  "excerpt": "Medical Policy Director in Remote | Careers at US Nationwide Remote \n Please Enable Cookies to Continue\nPlease enable cookies in your browser to experience all the personalized features of this site, including the ability to apply for a job.\n Welcome page \nReturning Candidate?\nLog back in! \nMedical Policy Director\n Job Locations \nUS-Remote \n ID \n2026-24744 \n Category \nClient Services \n Position Type \nFull-Time \nOverview\n The Medical Policy Director (MPD) is a key member of the Go To Market team. Along with the Client Engagement Leader, Client Medical Director (CMD), the MPD co-captains the team serving the Prospective Payment Management (PPM) client team at the health plan. The MPDs role is to serve as a coding and medical payment policy subject matter expert (SME), with the assistance of a CMD. The MPD is responsible for directing the Medical Policy Committee (joint committee with health plan MD, coding experts, and payment integrity). The MPD will develop a relationship with the client, review their data, select medical policy to present, serve as SME for clinical and coding expertise, and back-end support for Structure Health\u2019s and the client\u2019s Medical Directors. The MPD will evolve as the trusted advisor for the Health Plan in terms of medical payment policy. \nResponsibilities\n Act as a knowledgebase expert regarding the Structure Health Medical Policy library. \n Gain an un"
+ },
+ {
   "id": "ic-cotiviti-22826",
   "source": "icims",
   "board": "cotiviti",
@@ -3073,7 +3054,7 @@
    "Base compensation ranges from $250,000 to $280,000 per year"
   ],
   "eligibility": [],
-  "excerpt": "VP FinOps in Remote | Careers at US Nationwide Remote \n Please Enable Cookies to Continue\nPlease enable cookies in your browser to experience all the personalized features of this site, including the ability to apply for a job.\n Welcome page \nReturning Candidate?\nLog back in! \nVP FinOps\n Job Locations \nUS-Remote \n ID \n2026-27351 \n Category \nEngineering/IT \n Position Type \nFull-Time \nOverview\n The Vice President, FinOps owns the economics of Structure Health's technology estate: public cloud, data centers, SaaS, and AI/ML. The role makes cost a design input for engineering and product decisions, not something reviewed only after the money is spent. \n This leader builds and runs the FinOps practice, partners with Finance on forecasting and allocation, and works with engineering leaders to deliver structural savings through architecture and platform changes, not only rightsizing and discounts. The role is accountable for unit economics that tie technology spend to gross margin by product and by customer. \nResponsibilities\n Strategy and Governance \n Define the FinOps strategy, operating model, and maturity roadmap, aligned to the FinOps Foundation framework, with Technology Business Management (TBM) taxonomy where it aids Finance Integration \n Own policy for tagging and cost-allocation taxonomy, showback and chargeback, budget guardrails, and cost review before new workloads launch"
+  "excerpt": "VP FinOps in Remote | Careers at US Nationwide Remote \n Please Enable Cookies to Continue\nPlease enable cookies in your browser to experience all the personalized features of this site, including the ability to apply for a job.\n Welcome page \nReturning Candidate?\nLog back in! \nVP FinOps\n Job Locations \nUS-Remote \n ID \n2026-27351 \n Category \nEngineering/IT \n Position Type \nFull-Time \nOverview\n The Vice President, FinOps owns the economics of Structure Health's technology estate: public cloud, data centers, SaaS, and AI/ML. The role makes cost a design input for engineering and product decisions, not something reviewed only after the money is spent. \n This leader builds and runs the FinOps practice, partners with Finance on forecasting and allocation, and works with engineering leaders to deliver structural savings through architecture and platform changes, not only rightsizing and discounts. The role is accountable for unit economics that tie technology spend to gross margin by product and by customer. \nResponsibilities\n Strategy and Governance \n Define the FinOps strategy, operating model, and maturity roadmap, aligned to the FinOps Foundation framework, with Technology Business Management (TBM) taxonomy where it aids Finance Integration. \n Own policy for tagging and cost-allocation taxonomy, show back and chargeback, budget guardrails, and cost review before new workloads laun"
  },
  {
   "id": "ic-cotiviti-24546",
@@ -3221,6 +3202,30 @@
   "excerpt": "Company Overview\n Acentra Health exists to empower better health outcomes through technology, services, and clinical expertise. Our mission is to innovate health solutions that deliver maximum value and impact. \n Lead the Way is our rallying cry at Acentra Health. Think of it as an open invitation to embrace the mission of the company; to actively engage in problem-solving; and to take ownership of your work every day. Acentra Health offers you unparalleled opportunities. In fact, you have all you need to take charge of your career and accelerate better outcomes \u2013 making this a great time to join our team of passionate individuals dedicated to being a vital partner for health solutions in the public sector. \n At Acentra Health, we embrace emerging technologies, including artificial intelligence and advanced analytics that can be utilized to improve processes, enhance decision-making, and drive better health outcomes. We value professionals who are curious about new technologies and motivated to use innovative tools to increase efficiency, quality, and impact in their roles. \nJob Summary and Responsibilities\n Acentra Health is looking for a IHS Delivery, VP to join our growing team. \n Job Summary: \n The Vice President, IHS Delivery provides executive leadership for the relationship and coordinated delivery of Global Delivery Organization (GDO) services to Integrated health Solut"
  },
  {
+  "id": "jb-acentra-10183",
+  "source": "jibe",
+  "company": "Acentra Health",
+  "title": "Director, Clinical Quality & Training - IHS",
+  "locations": [
+   "New York, United States; Albany, New York; Manhattan, New York; New Jersey, United States; Connecticut, United States",
+   "New York",
+   "NY Albany-Home",
+   "NY Manhattan-Home",
+   "New Jersey",
+   "Connecticut",
+   "(posting says remote)"
+  ],
+  "url": "https://careers.acentra.com/jobs/10183",
+  "posted": "2026-12-15",
+  "pay": [
+   "USD $128,080.00 - USD $175,000"
+  ],
+  "eligibility": [
+   "**Preferred candidates will reside in the NY State, NJ or CT"
+  ],
+  "excerpt": "Company Overview\n Acentra Health exists to empower better health outcomes through technology, services, and clinical expertise. Our mission is to innovate health solutions that deliver maximum value and impact. \n Lead the Way is our rallying cry at Acentra Health. Think of it as an open invitation to embrace the mission of the company; to actively engage in problem-solving; and to take ownership of your work every day. Acentra Health offers you unparalleled opportunities. In fact, you have all you need to take charge of your career and accelerate better outcomes \u2013 making this a great time to join our team of passionate individuals dedicated to being a vital partner for health solutions in the public sector. \n At Acentra Health, we embrace emerging technologies, including artificial intelligence and advanced analytics that can be utilized to improve processes, enhance decision-making, and drive better health outcomes. We value professionals who are curious about new technologies and motivated to use innovative tools to increase efficiency, quality, and impact in their roles. \nJob Summary and Responsibilities\n Acentra Health is looking for a Clinical Quality & Training Director to join our growing Integrated Health Services team. \n Job Summary: \n The Director Quality & Training plays a pivotal role in directing clinical quality management and training functions for State programs"
+ },
+ {
   "id": "jb-acentra-6275",
   "source": "jibe",
   "company": "Acentra Health",
@@ -3263,6 +3268,32 @@
    "*Preferred candidate will reside in NY or neighboring states"
   ],
   "excerpt": "Company Overview\n Acentra Health exists to empower better health outcomes through technology, services, and clinical expertise. Our mission is to innovate health solutions that deliver maximum value and impact. \n Lead the Way is our rallying cry at Acentra Health. Think of it as an open invitation to embrace the mission of the company; to actively engage in problem-solving; and to take ownership of your work every day. Acentra Health offers you unparalleled opportunities. In fact, you have all you need to take charge of your career and accelerate better outcomes \u2013 making this a great time to join our team of passionate individuals dedicated to being a vital partner for health solutions in the public sector. \n At Acentra Health, we embrace emerging technologies, including artificial intelligence and advanced analytics that can be utilized to improve processes, enhance decision-making, and drive better health outcomes. We value professionals who are curious about new technologies and motivated to use innovative tools to increase efficiency, quality, and impact in their roles.\nJob Summary and Responsibilities\n Acentra Health is looking for a Program Director to join our growing NY Medicaid Provider Services Management team. \n As the New York Program Director/Account Manager for the Provider Services Management (PSM) program, you will provide strategic leadership and operational ov"
+ },
+ {
+  "id": "jb-acentra-10182",
+  "source": "jibe",
+  "company": "Acentra Health",
+  "title": "VP of Business Operations, IHS",
+  "locations": [
+   "New York, United States; Massachusetts, United States; New Jersey, United States; Connecticut, United States; Mc Lean, Virginia; Virginia, United States; Pennsylvania, United States",
+   "New York",
+   "Massachusetts",
+   "New Jersey",
+   "Connecticut",
+   "VA Tysons-Acentra",
+   "Virginia",
+   "Pennsylvania",
+   "(posting says remote)"
+  ],
+  "url": "https://careers.acentra.com/jobs/10182",
+  "posted": "2026-12-15",
+  "pay": [
+   "USD $185,920.00 - USD $250,000"
+  ],
+  "eligibility": [
+   "*Ideal Candidate will reside in Eastern Time Zone"
+  ],
+  "excerpt": "Company Overview\n Acentra Health exists to empower better health outcomes through technology, services, and clinical expertise. Our mission is to innovate health solutions that deliver maximum value and impact. \n Lead the Way is our rallying cry at Acentra Health. Think of it as an open invitation to embrace the mission of the company; to actively engage in problem-solving; and to take ownership of your work every day. Acentra Health offers you unparalleled opportunities. In fact, you have all you need to take charge of your career and accelerate better outcomes \u2013 making this a great time to join our team of passionate individuals dedicated to being a vital partner for health solutions in the public sector. \n At Acentra Health, we embrace emerging technologies, including artificial intelligence and advanced analytics that can be utilized to improve processes, enhance decision-making, and drive better health outcomes. We value professionals who are curious about new technologies and motivated to use innovative tools to increase efficiency, quality, and impact in their roles. \nJob Summary and Responsibilities\n Acentra is currently searching for a VP of Business Operations to join our growing Integrated Health Solutions (IHS) team. \n The Vice President oversees Workforce Management, Vendor Management, Quality & Training, and Program Management & Operational Governance for assigned"
  },
  {
   "id": "jb-acentra-10179",
@@ -3439,7 +3470,7 @@
    "salaryRange $162,000 - $218,000 per-year-salary"
   ],
   "eligibility": [],
-  "excerpt": "Too many patients never receive the primary care we know works (e.g. mammograms for breast cancer, medicines for high blood pressure, statins for high cholesterol). Aledade is building the next-generation, AI-enabled care model to close that gap with more than 3,000 primary care partners in 46 states and the District of Columbia, including more than 370 community health centers. We see a near future in which agentic services work 24/7 to help primary care clinics deliver proactive, relationship-based care for all of their patients, with the primary care provider (PCP) as the quarterback.\n What is this role? \nThe Director, Strategy & Operations helps decide which new ideas for that care model Aledade should pursue, then makes sure the most promising ones reach the practices and patients they were built for. This role is part of Aledade's Care Innovation team, a lab inside the national organization that leads a rapid-cycle incubation platform for AI-enabled models of primary care. We test new ways to improve care, increase quality, and make care more affordable with PCPs across the country and the millions of patients who trust them.\n Your responsibilities will include finding and sizing the next big opportunities for the care model, building the business cases and budgets with Finance, and owning a set of pilots from first idea through launch with practices and handoff to the te"
+  "excerpt": "Too many patients never receive the primary care we know works (e.g. mammograms for breast cancer, medicines for high blood pressure, statins for high cholesterol). Aledade is building the next-generation, AI-enabled care model to close that gap with more than 3,000 primary care partners in 46 states and the District of Columbia, including more than 370 community health centers. We see a near future in which agentic services work 24/7 to help primary care clinics deliver proactive, relationship-based care for all of their patients, with the primary care provider (PCP) as the quarterback.\n What is this role? \nThe Director, Strategy & Operations helps decide which new ideas for that care model Aledade should pursue, then makes sure the most promising ones reach the practices and patients they were built for. This role is part of Aledade's Care Innovation team, a lab inside the national organization that leads a rapid-cycle incubation platform for AI-enabled models of primary care. We test new ways to improve care, increase quality, and make care more affordable with PCPs across the country and the millions of patients who trust them.\n Your responsibilities will include finding and sizing the next big opportunities for the care model, building the business cases and budgets with Finance, and running a set of pilots from first idea through launch with practices. You will manage the"
  },
  {
   "id": "lv-4fb7632b-ff05-4a77-a1ae-b8bc8b241587",
@@ -4784,29 +4815,8 @@
   "url": "https://www.commonspirit.careers/job/chicago/sys-vp-clinical-informatics-care-transformation/35300/104426916944",
   "posted": "2026-12-10",
   "pay": [],
-  "eligibility": [
-   "Englewood, Colorado, Remote"
-  ],
+  "eligibility": [],
   "excerpt": "Sys VP Clinical Informatics Care Transformation at CommonSpirit Health \n Skip to main content \n Talent Network \n Team Members \n Saved Jobs \n Log In \n Go to homepage \n View CHI Jobs \n View Dignity Health Jobs \n View Virginia Mason Franciscan Health Jobs \n Menu \n Mission, Vision & Values \n Working Here \n About Us \n Pathways Into Healthcare \n Diversity & Inclusion \n Events \n Executives \n FAQs \n Military \n News & Stories \n Nursing \n Nurse Residency \n Providers \n Total Rewards \n Our Locations \n Our Opportunities \n Administrative Fellowship \n Corporate \n Home Health & Hospice \n Imaging \n Information Technology \n Lab Sciences \n Nursing \n Advanced Practice \n Cath Lab Nursing \n Emergency Nursing \n Home Health & Hospice \n ICU Nurse \n Labor and Delivery Nursing \n New Grad Nursing \n Nursing Leadership \n Staff Nurse \n Surgical Services Nursing \n Travel Nursing \n All Nursing Opportunities \n Pharmacy \n Providers \n Therapy \n Talent Network \n Team Members \n Saved Jobs \n Log In \n Welcome to CommonSpirit Careers \n The power of humankindness works here\n Search Jobs \n Keyword Search \n Location \n Search radius \n Radius \n 5 miles \n 15 miles \n 25 miles \n 35 miles \n 50 miles \n Search \n Sys VP Clinical Informatics Care Transformation\n Dignity Health\n Chicago, Illinois, Remote\n Apply \n Save for Later \n Share \n About Us\n Inspired by faith. Driven by innovation. Powered by humankindness. CommonSpirit Healt"
- },
- {
-  "id": "tb-csh-104396804288",
-  "source": "talentbrew-csh",
-  "company": "CommonSpirit Health",
-  "title": "System VP Quality Safety Infection Prevention & High Reliability",
-  "locations": [
-   "CommonSpirit Health",
-   "CHICAGO, IL",
-   ", ",
-   "(posting says remote)"
-  ],
-  "url": "https://www.commonspirit.careers/job/chicago/system-vp-quality-safety-infection-prevention-and-high-reliability/35300/104396804288",
-  "posted": "2026-12-09",
-  "pay": [],
-  "eligibility": [
-   "Englewood, Colorado, Remote"
-  ],
-  "excerpt": "System VP Quality Safety Infection Prevention & High Reliability at CommonSpirit Health \n Skip to main content \n Talent Network \n Team Members \n Saved Jobs \n Log In \n Go to homepage \n View CHI Jobs \n View Dignity Health Jobs \n View Virginia Mason Franciscan Health Jobs \n Menu \n Mission, Vision & Values \n Working Here \n About Us \n Pathways Into Healthcare \n Diversity & Inclusion \n Events \n Executives \n FAQs \n Military \n News & Stories \n Nursing \n Nurse Residency \n Providers \n Total Rewards \n Our Locations \n Our Opportunities \n Administrative Fellowship \n Corporate \n Home Health & Hospice \n Imaging \n Information Technology \n Lab Sciences \n Nursing \n Advanced Practice \n Cath Lab Nursing \n Emergency Nursing \n Home Health & Hospice \n ICU Nurse \n Labor and Delivery Nursing \n New Grad Nursing \n Nursing Leadership \n Staff Nurse \n Surgical Services Nursing \n Travel Nursing \n All Nursing Opportunities \n Pharmacy \n Providers \n Therapy \n Talent Network \n Team Members \n Saved Jobs \n Log In \n Welcome to CommonSpirit Careers \n The power of humankindness works here\n Search Jobs \n Keyword Search \n Location \n Search radius \n Radius \n 5 miles \n 15 miles \n 25 miles \n 35 miles \n 50 miles \n Search \n System VP Quality Safety Infection Prevention & High Reliability\n CommonSpirit Health\n Chicago, Illinois, Remote\n Apply \n Save for Later \n Share \n About Us\n Inspired by faith. Driven by innovation. Power"
  },
  {
   "id": "tb-kp-104210092720",
@@ -4855,6 +4865,28 @@
   "excerpt": "VP, Advanced Analytics, Risk Adjustment at Kaiser Permanente \n Skip to main content \n --> \n --> \n Our careers website is undergoing maintenance. During this time, you may be unable to apply for open positions and complete pending submissions. We apologize for any inconvenience and appreciate your patience.\n--> \nMenu \n Close \n Who We Are \n Mission & History \n Our Difference \n Locations \n Innovation \n Stories & Resources \n Life & Culture \n Accessibility Support \n Benefits \n Career Growth \n Inclusion and Belonging \n Military \n Our Community \n Career Areas \n Clinical Careers \n All Clinical Careers \n Care at Home \n Mental Health \n Nursing Careers \n Nurse Management Careers \n Pharmacy Careers \n Rehab Services \n Early Careers \n Early Careers \n Nurse Residency \n Internships \n Business Careers \n All Business Careers \n Sales & Marketing \n IT Careers \n All IT Careers \n Digital Careers \n Exec & Leaders \n Physicians & Dentists \n Contingent Careers \n Our Hiring Process \n Accommodations \n FAQs \n Hiring Process Overview \n Pre-Hire Assessments \n Searching Jobs & Submitting Interest \n Talent Network \n Job Search Job Search \n Search by Keyword \n Search by Location \n Radius \n Radius \n 5 miles \n 15 miles \n 25 miles \n 35 miles \n 50 miles \n Search Jobs \n My Profile \n Saved Jobs \n (0) \n Employee Job Search \n campaign-Day hours_per_week-40 industry-NUE-Executives|NUE|Non-Union-Employee job_level-Execut"
  },
  {
+  "id": "tb-mol-104648297504",
+  "source": "talentbrew-mol",
+  "company": "Molina Healthcare",
+  "title": "Director, Behavioral Health \u2013 Special Programs Coordinator (Remote in MO)",
+  "locations": [
+   "Missouri City, MO, United States;",
+   "Missouri City, MO",
+   "(posting says remote)"
+  ],
+  "url": "https://careers.molinahealthcare.com/job/missouri-city/director-behavioral-health-special-programs-coordinator-remote-in-mo/21726/104648297504",
+  "posted": "2026-12-15",
+  "pay": [
+   "Pay Range: $88,453 - $172,484 / ANNUAL"
+  ],
+  "eligibility": [
+   "Director, Behavioral Health \u2013 Special Programs Coordinator (Remote in MO) at Molina Healthcare",
+   "Director, Behavioral Health \u2013 Special Programs Coordinator (Remote in MO)",
+   "Pharmacy Customer Service, Remote *Must Reside in NM*"
+  ],
+  "excerpt": "Director, Behavioral Health \u2013 Special Programs Coordinator (Remote in MO) at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Business Development & Strategy \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Missouri \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Ann Arbor \n Arlington \n Arlington Heights \n Ashtabula \n Ashville \n Athens \n Atlantic \n Aurora \n Baraboo \n Barnesville \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Bellaire \n Belleville \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n Byesville \n Byron \n Cadiz \n Caledonia \n C"
+ },
+ {
   "id": "tb-mol-104438349264",
   "source": "talentbrew-mol",
   "company": "Molina Healthcare",
@@ -4869,10 +4901,69 @@
    "Pay Range: $79,607.91 - $169,483"
   ],
   "eligibility": [
-   "Representative, Health Plan Provider Relations - Remote Must reside in Surrounding area of San Diego",
    "Pharmacy Customer Service, Remote *Must Reside in NM*"
   ],
-  "excerpt": "Director, Delegation Oversight (California Health Plan / Utilization Management) - REMOTE at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Ann Arbor \n Arlington \n Arlington Heights \n Ashtabula \n Ashville \n Athens \n Aurora \n Baraboo \n Barnesville \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Bellaire \n Belleville \n Bellevue \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n Byesville \n Byron \n Cadiz \n Caledonia \n Cambridge \n Canal Winchester \n"
+  "excerpt": "Director, Delegation Oversight (California Health Plan / Utilization Management) - REMOTE at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Business Development & Strategy \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Missouri \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Ann Arbor \n Arlington \n Arlington Heights \n Ashtabula \n Ashville \n Athens \n Atlantic \n Aurora \n Baraboo \n Barnesville \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Bellaire \n Belleville \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n Byesville \n Byron \n Cadiz"
+ },
+ {
+  "id": "tb-mol-104655621888",
+  "source": "talentbrew-mol",
+  "company": "Molina Healthcare",
+  "title": "Director, Health Plan Network Management & Operations (Missouri Health Plan) - REMOTE",
+  "locations": [
+   "Missouri City, MO, United States;",
+   "Missouri City, MO",
+   "(posting says remote)"
+  ],
+  "url": "https://careers.molinahealthcare.com/job/missouri-city/director-health-plan-network-management-and-operations-missouri-health-plan-remote/21726/104655621888",
+  "posted": "2026-12-15",
+  "pay": [
+   "Pay Range: $97,299 - $189,732.18 / ANNUAL"
+  ],
+  "eligibility": [
+   "Pharmacy Customer Service, Remote *Must Reside in NM*"
+  ],
+  "excerpt": "Director, Health Plan Network Management & Operations (Missouri Health Plan) - REMOTE at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Business Development & Strategy \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Missouri \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Ann Arbor \n Arlington \n Arlington Heights \n Ashtabula \n Ashville \n Athens \n Atlantic \n Aurora \n Baraboo \n Barnesville \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Bellaire \n Belleville \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n Byesville \n Byron \n Cadiz \n C"
+ },
+ {
+  "id": "tb-mol-104655621280",
+  "source": "talentbrew-mol",
+  "company": "Molina Healthcare",
+  "title": "Director, Health Plan Provider Engagement (Missouri Health Plan) - REMOTE",
+  "locations": [
+   "Missouri City, MO, United States;",
+   "Missouri City, MO",
+   "(posting says remote)"
+  ],
+  "url": "https://careers.molinahealthcare.com/job/missouri-city/director-health-plan-provider-engagement-missouri-health-plan-remote/21726/104655621280",
+  "posted": "2026-12-15",
+  "pay": [
+   "Pay Range: $97,299 - $189,732.18 / ANNUAL"
+  ],
+  "eligibility": [
+   "Pharmacy Customer Service, Remote *Must Reside in NM*"
+  ],
+  "excerpt": "Director, Health Plan Provider Engagement (Missouri Health Plan) - REMOTE at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Business Development & Strategy \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Missouri \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Ann Arbor \n Arlington \n Arlington Heights \n Ashtabula \n Ashville \n Athens \n Atlantic \n Aurora \n Baraboo \n Barnesville \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Bellaire \n Belleville \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n Byesville \n Byron \n Cadiz \n Caledonia \n C"
+ },
+ {
+  "id": "tb-mol-104655621264",
+  "source": "talentbrew-mol",
+  "company": "Molina Healthcare",
+  "title": "Director, Health Plan Provider Relations (Missouri Health Plan) - REMOTE",
+  "locations": [
+   "Missouri City, MO, United States;",
+   "Missouri City, MO",
+   "(posting says remote)"
+  ],
+  "url": "https://careers.molinahealthcare.com/job/missouri-city/director-health-plan-provider-relations-missouri-health-plan-remote/21726/104655621264",
+  "posted": "2026-12-15",
+  "pay": [
+   "Pay Range: $97,299 - $189,732.18 / ANNUAL"
+  ],
+  "eligibility": [
+   "Pharmacy Customer Service, Remote *Must Reside in NM*"
+  ],
+  "excerpt": "Director, Health Plan Provider Relations (Missouri Health Plan) - REMOTE at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Business Development & Strategy \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Missouri \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Ann Arbor \n Arlington \n Arlington Heights \n Ashtabula \n Ashville \n Athens \n Atlantic \n Aurora \n Baraboo \n Barnesville \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Bellaire \n Belleville \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n Byesville \n Byron \n Cadiz \n Caledonia \n Ca"
  },
  {
   "id": "tb-mol-102298321904",
@@ -4893,9 +4984,9 @@
   "eligibility": [
    "Director, Health Plan Quality Program Management & Performance (Remote in New York) at Molina Healthcare",
    "Director, Health Plan Quality Program Management & Performance (Remote in New York)",
-   "Representative, Health Plan Provider Relations - Remote Must reside in Surrounding area of San Diego"
+   "Pharmacy Customer Service, Remote *Must Reside in NM*"
   ],
-  "excerpt": "Director, Health Plan Quality Program Management & Performance (Remote in New York) at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Ann Arbor \n Arlington \n Arlington Heights \n Ashtabula \n Ashville \n Athens \n Aurora \n Baraboo \n Barnesville \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Bellaire \n Belleville \n Bellevue \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n Byesville \n Byron \n Cadiz \n Caledonia \n Cambridge \n Canal Winchester \n Canto"
+  "excerpt": "Director, Health Plan Quality Program Management & Performance (Remote in New York) at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Business Development & Strategy \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Missouri \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Ann Arbor \n Arlington \n Arlington Heights \n Ashtabula \n Ashville \n Athens \n Atlantic \n Aurora \n Baraboo \n Barnesville \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Bellaire \n Belleville \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n Byesville \n Byron \n Cadiz \n Cal"
  },
  {
   "id": "tb-mol-102298321888",
@@ -4916,9 +5007,51 @@
   "eligibility": [
    "Director, Health Plan Quality Program Management & Performance (Remote in New York) at Molina Healthcare",
    "Director, Health Plan Quality Program Management & Performance (Remote in New York)",
-   "Representative, Health Plan Provider Relations - Remote Must reside in Surrounding area of San Diego"
+   "Pharmacy Customer Service, Remote *Must Reside in NM*"
   ],
-  "excerpt": "Director, Health Plan Quality Program Management & Performance (Remote in New York) at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Ann Arbor \n Arlington \n Arlington Heights \n Ashtabula \n Ashville \n Athens \n Aurora \n Baraboo \n Barnesville \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Bellaire \n Belleville \n Bellevue \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n Byesville \n Byron \n Cadiz \n Caledonia \n Cambridge \n Canal Winchester \n Canto"
+  "excerpt": "Director, Health Plan Quality Program Management & Performance (Remote in New York) at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Business Development & Strategy \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Missouri \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Ann Arbor \n Arlington \n Arlington Heights \n Ashtabula \n Ashville \n Athens \n Atlantic \n Aurora \n Baraboo \n Barnesville \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Bellaire \n Belleville \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n Byesville \n Byron \n Cadiz \n Cal"
+ },
+ {
+  "id": "tb-mol-104648297440",
+  "source": "talentbrew-mol",
+  "company": "Molina Healthcare",
+  "title": "Director, Healthcare Services (Remote in MO)",
+  "locations": [
+   "Missouri City, MO, United States;",
+   "Missouri City, MO",
+   "(posting says remote)"
+  ],
+  "url": "https://careers.molinahealthcare.com/job/missouri-city/director-healthcare-services-remote-in-mo/21726/104648297440",
+  "posted": "2026-12-15",
+  "pay": [
+   "Pay Range: $88,453 - $172,484 / ANNUAL"
+  ],
+  "eligibility": [
+   "Director, Healthcare Services (Remote in MO) at Molina Healthcare",
+   "Director, Healthcare Services (Remote in MO)",
+   "Pharmacy Customer Service, Remote *Must Reside in NM*"
+  ],
+  "excerpt": "Director, Healthcare Services (Remote in MO) at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Business Development & Strategy \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Missouri \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Ann Arbor \n Arlington \n Arlington Heights \n Ashtabula \n Ashville \n Athens \n Atlantic \n Aurora \n Baraboo \n Barnesville \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Bellaire \n Belleville \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n Byesville \n Byron \n Cadiz \n Caledonia \n Cambridge \n Canal Winchester \n"
+ },
+ {
+  "id": "tb-mol-104648297392",
+  "source": "talentbrew-mol",
+  "company": "Molina Healthcare",
+  "title": "Program Director (Missouri Health Plan) - REMOTE",
+  "locations": [
+   "Missouri City, MO, United States;",
+   "Missouri City, MO",
+   "(posting says remote)"
+  ],
+  "url": "https://careers.molinahealthcare.com/job/missouri-city/program-director-missouri-health-plan-remote/21726/104648297392",
+  "posted": "2026-12-15",
+  "pay": [
+   "Pay Range: $80,412 - $156,803.45 / ANNUAL"
+  ],
+  "eligibility": [
+   "Pharmacy Customer Service, Remote *Must Reside in NM*"
+  ],
+  "excerpt": "Program Director (Missouri Health Plan) - REMOTE at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Business Development & Strategy \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Missouri \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Ann Arbor \n Arlington \n Arlington Heights \n Ashtabula \n Ashville \n Athens \n Atlantic \n Aurora \n Baraboo \n Barnesville \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Bellaire \n Belleville \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n Byesville \n Byron \n Cadiz \n Caledonia \n Cambridge \n Canal Winchest"
  },
  {
   "id": "tb-mol-104404260768",
@@ -4940,9 +5073,9 @@
   "eligibility": [
    "Program Director, Tribal Affairs- (Remote in WA) at Molina Healthcare",
    "Program Director, Tribal Affairs- (Remote in WA)",
-   "Representative, Health Plan Provider Relations - Remote Must reside in Surrounding area of San Diego"
+   "Pharmacy Customer Service, Remote *Must Reside in NM*"
   ],
-  "excerpt": "Program Director, Tribal Affairs- (Remote in WA) at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Ann Arbor \n Arlington \n Arlington Heights \n Ashtabula \n Ashville \n Athens \n Aurora \n Baraboo \n Barnesville \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Bellaire \n Belleville \n Bellevue \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n Byesville \n Byron \n Cadiz \n Caledonia \n Cambridge \n Canal Winchester \n Canton \n Cape Coral \n Capron \n Carlinvil"
+  "excerpt": "Program Director, Tribal Affairs- (Remote in WA) at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Business Development & Strategy \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Missouri \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Ann Arbor \n Arlington \n Arlington Heights \n Ashtabula \n Ashville \n Athens \n Atlantic \n Aurora \n Baraboo \n Barnesville \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Bellaire \n Belleville \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n Byesville \n Byron \n Cadiz \n Caledonia \n Cambridge \n Canal Winchest"
  },
  {
   "id": "uhg-98813790736",
@@ -5338,42 +5471,6 @@
   "excerpt": "le-led, responsible AI while Caring. Connecting. Growing together. \n The Senior Director, Payment Guarantee leads the strategy, development and commercialization of Payment Guarantee and related payment products within Optum Insight. This leader takes the offering from market need through validated, scalable product by defining the value proposition, economics, risk model, capability roadmap, pilot design and commercial approach. The role also connects Payment Guarantee with Optum Insight products that deliver revenue integrity, creating integrated solutions that improve revenue certainty and financial outcomes for healthcare providers. \n You'll enjoy the flexibility to work remotely * from anywhere within the U.S. as you take on some tough challenges. For all hires in the Minneapolis or Washington, D.C. area, you will be required to work in the office a minimum of four days per week. \n Primary Responsibilities: \n Define and execute the Payment Guarantee strategy, value proposition, target market, capability roadmap and commercialization plan \n Design the product economics, including pricing, funding, float, risk sharing, provider value capture and sustainable margin \n Establish the financial, operational, settlement, liquidity and performance risk controls required to launch and scale \n Translate provider revenue cycle needs and payer payment dynamics into differentiated payment products and client solutions \n Connect Payment Guarantee with Optum Insight capabilities across "
  },
  {
-  "id": "uhg-104494810064",
-  "source": "uhg",
-  "company": "UnitedHealth Group / Optum",
-  "title": "Senior Director of Strategic Transformation - Remote (MN Preferred)",
-  "locations": [
-   "Eden Prairie, Minnesota",
-   "Remote"
-  ],
-  "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-of-strategic-transformation-remote-mn-preferred/34088/104494810064",
-  "posted": "2026-12-11",
-  "pay": [
-   " The salary for this role will range from $159,300 - $273,200 annually based on full-time employment"
-  ],
-  "eligibility": [],
-  "excerpt": "vance multiple high-priority initiatives. \n This individual will partner closely with senior business and technology leaders to translate strategic priorities into actionable plans, establish accountability, and accelerate execution across complex organizational structures. \n The ideal candidate brings strong enterprise program leadership experience, exceptional executive communication skills, and the ability to operate with urgency in a rapidly evolving environment. An AI-first mindset is essential, including a demonstrated commitment to using AI to solve business problems, improve operational efficiency, and accelerate transformation. \n You'll enjoy the flexibility to work remotely * from anywhere within the U.S. as you take on some tough challenges. For all hires in the Minneapolis or Washington, D.C. area, you will be required to work in the office a minimum of four days per week. \n Primary Responsibilities: \n Own and drive the UHC frontier AI model and enterprise connectivity strategy and roadmap, aligning investments across business and technology organizations while eliminating duplicative efforts \n Establish and manage a single strategic AI backlog with clear governance and decision rights spanning technical, legal, privacy, security, procurement, and commercial requirements \n Lead strategic engagements with frontier AI and technology partners, coordinating with Optum Insight and UHG to maintain a consistent enterprise engagement model and evaluate partner value \n Par"
- },
- {
-  "id": "uhg-103380577408",
-  "source": "uhg",
-  "company": "UnitedHealth Group / Optum",
-  "title": "Senior Director, Back Operations - Collections - Remote",
-  "locations": [
-   "Englewood, Colorado",
-   "Remote"
-  ],
-  "url": "https://careers.unitedhealthgroup.com/job/englewood/senior-director-back-operations-collections-remote/34088/103380577408",
-  "posted": "2026-12-10",
-  "pay": [
-   " The salary for this role will range from $159,300 - $273,200 annually based on full-time employment"
-  ],
-  "eligibility": [
-   "Englewood, Colorado"
-  ],
-  "excerpt": "xpectations, quality standards, escalation pathways, and reporting. \n In addition to direct responsibility for domestic collections, this position provides strategic and operational oversight across the broader back-end revenue cycle, including billing, global collections, denial management, and cash posting. These functions do not report directly to this position. The Senior Director is responsible for ensuring strong cross-functional coordination, identifying dependencies and barriers, facilitating resolution of issues impacting collections performance, and promoting accountability for overall back-end revenue cycle outcomes. \n You'll\u00e2\u0080\u00afenjoy the flexibility to work remotely * from anywhere within the U.S. as you take on some tough challenges.\u00c2 \u00c2 \u00c2 \u00c2 For all hires in the Minneapolis or Washington, D.C. area, you will be required to work in the office a minimum of four days per week. \n Primary Responsibilities: \u00c2 \n Domestic Collections Leadership and Performance Provide direct leadership and accountability for domestic collections operations across hospital and professional accounts receivable portfolios \n Lead a large, distributed organization through directors, managers, supervisors, and frontline collections teams \n Own domestic collections performance related to cash, days in A/R, aging, inventory reduction, productivity, quality, cost to collect, service levels, and client commitments \n Establish priorities for collections activities based on payer, aging, balance, acco"
- },
- {
   "id": "uhg-102478377920",
   "source": "uhg",
   "company": "UnitedHealth Group / Optum",
@@ -5389,23 +5486,6 @@
   ],
   "eligibility": [],
   "excerpt": "l research initiatives. The role will balance external scientific and client engagement with internal team leadership, study oversight, quality review, issue resolution, and organizational management. \n The Senior Director will also leverage and encourage responsible use of enterprise-approved AI, analytics, and automation capabilities to enhance the efficiency, scalability, and quality of epidemiology workflows while maintaining appropriate scientific oversight, transparency, validation, and governance. AI will support scientific excellence and operational effectiveness rather than serve as the primary selection criterion for the role. \n You'll enjoy the flexibility to work remotely * from anywhere within the U.S. as you take on some tough challenges. For all hires in the Minneapolis or Washington, D.C. area, you will be required to work in the office a minimum of four days per week. \n Primary Responsibilities: \n Scientific Leadership Provide strategic leadership across epidemiology, pharmacoepidemiology, real-world evidence, safety research, post-authorization research, post-market research, and non-interventional research initiatives \n Ensure scientific rigor and quality throughout study design, protocol development, analysis, interpretation, and client deliverables \n Provide senior scientific oversight for teams executing epidemiology studies and client engagements \n Review scientific outputs, address quality concerns, resolve escalations, and ensure study execution meets"
- },
- {
-  "id": "uhg-103432678720",
-  "source": "uhg",
-  "company": "UnitedHealth Group / Optum",
-  "title": "Senior Director, Healthcare Technology Alliances - Remote",
-  "locations": [
-   "Eden Prairie, Minnesota",
-   "Remote"
-  ],
-  "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-healthcare-technology-alliances-remote/34088/103432678720",
-  "posted": "2026-11-17",
-  "pay": [
-   " The salary for this role will range from $159,300 - $273,200 annually based on full-time employment"
-  ],
-  "eligibility": [],
-  "excerpt": "t strengthen Optum Insight's data, analytics, and care delivery capabilities. They will work closely with internal product, platform, and commercial teams to define co-build, co-sell, and integration strategies, while establishing scalable commercial models and governance structures. \n The focus is on creating a differentiated, health-tech partnership ecosystem that expands Optum Insight's relevance, reach, and revenue impact across payers, providers, and life sciences customers. \n You'll enjoy the flexibility to work remotely * from anywhere within the U.S. as you take on some tough challenges. For all hires in the Minneapolis or Washington, D.C. area, you will be required to work in the office a minimum of four days per week collaborating with peers and partners to the product organization. Minneapolis, MN; Washington DC; Raleigh, NC; and Nashville, TN are our preferred locations. \u00c2 \n Primary Responsibilities: \n Partnership Strategy & Governance Define and execute a comprehensive partnership strategy for healthcare technology firms aligned with Optum Insight's product and market roadmap \n Establish clear governance processes - executive reviews, partner scorecards, business plans, and success KPIs \n Serve as the primary executive interface for strategic health-tech partners, ensuring alignment and shared outcomes \n Collaborate with internal leaders across product, engineering, and commercial organizations to ensure partnerships are embedded in business priorities \n Partner "
  },
  {
   "id": "uhg-103090915792",
@@ -5874,6 +5954,24 @@
   "excerpt": "Alignment Health is breaking the mold in conventional health care, committed to serving seniors and those who need it most: the chronically ill and frail. It takes an entire team of passionate and caring people, united in our mission to put the senior first. We have built a team of talented and experienced people who are passionate about transforming the lives of the seniors we serve. In this fast-growing company, you will find ample room for growth and innovation alongside the Alignment Health community. Working at Alignment Health provides an opportunity to do work that really matters, not only changing lives but saving them. Together. \nThe Director, Claims Process Improvement is responsible for establishing and leading the enterprise claims process improvement strategy across the organization. This role provides strategic leadership for initiatives that improve claims performance, increase auto-adjudication, reduce administrative costs, strengthen financial accuracy, enhance regulatory compliance, and advance operational scalability. The Director serves as a key partner to executive leadership, Claims Operations, Configuration, IT, Finance, Compliance, and vendor organizations to identify process improvement opportunities, prioritize initiatives, and deliver measurable business outcomes. \nAs the leader of the Claims Process Improvement function, this role develops the long-t"
  },
  {
+  "id": "wd-alignmenthealthcare-R2433",
+  "source": "workday-alignmenthealthcare",
+  "board": "alignmenthealthcare",
+  "company": "Alignment Health",
+  "title": "Remote Sr. Director, Healthcare Analytics",
+  "locations": [
+   "Anywhere in the U.S."
+  ],
+  "workplace": "Fully Remote",
+  "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/ahc_external/job/Anywhere-in-the-US/Remote-Sr-Director--Healthcare-Analytics_R2433-1",
+  "posted": "2026-12-15",
+  "pay": [
+   "Pay Range: $172,364.00 - $258,547"
+  ],
+  "eligibility": [],
+  "excerpt": "Alignment Health is breaking the mold in conventional health care, committed to serving seniors and those who need it most: the chronically ill and frail. It takes an entire team of passionate and caring people, united in our mission to put the senior first. We have built a team of talented and experienced people who are passionate about transforming the lives of the seniors we serve. In this fast-growing company, you will find ample room for growth and innovation alongside the Alignment Health community. Working at Alignment Health provides an opportunity to do work that really matters, not only changing lives but saving them. Together. \nThe Remote Senior Director, Healthcare Analytics is accountable for building and leading the organization\u2019s program evaluation and causal analytics capability, designing and executing rigorous assessments of clinical, operational, and benefit interventions (e.g., care management, utilization management, pharmacy programs, network initiatives, supplemental benefits, and value-based arrangements). This leader translates healthcare data into credible causal impact estimates, quantifies savings/ROI and quality outcomes, and establishes evaluation standards, governance, and analytic best practices across the enterprise. This role partners closely with Clinical Operations, UM, Finance, Product, Network, and IT/Data teams to ensure interventions are "
+ },
+ {
   "id": "wd-alignmenthealthcare-R2774",
   "source": "workday-alignmenthealthcare",
   "board": "alignmenthealthcare",
@@ -5930,23 +6028,23 @@
   "excerpt": "Alignment Health is breaking the mold in conventional health care, committed to serving seniors and those who need it most: the chronically ill and frail. It takes an entire team of passionate and caring people, united in our mission to put the senior first. We have built a team of talented and experienced people who are passionate about transforming the lives of the seniors we serve. In this fast-growing company, you will find ample room for growth and innovation alongside the Alignment Health community. Working at Alignment Health provides an opportunity to do work that really matters, not only changing lives but saving them. Together. \nThe Vice President, Payment Integrity serves as the senior executive accountable for Alignment Health's enterprise Payment Integrity function and its contribution to payment accuracy, affordability, and medical cost performance. This leader will develop and lead execution of the Payment Integrity strategy, build and scale a high-performing organization, and establish the optimal mix of internal capabilities, technology, and strategic vendor partnerships across prepay and postpay programs. \nAlignment's Payment Integrity program currently combines a small internal team with a large vendor footprint. The VP will provide executive leadership over the evolution of the Payment Integrity ecosystem, recommending build, buy, consolidate, insource, and "
  },
  {
-  "id": "wd-jointcommission-JR100030",
-  "source": "workday-jointcommission",
-  "board": "jointcommission",
-  "company": "The Joint Commission",
-  "title": "Pathologist - Field Director",
+  "id": "wd-cityblockhealth-R-1456",
+  "source": "workday-cityblockhealth",
+  "board": "cityblockhealth",
+  "company": "Cityblock Health",
+  "title": "Director, Analytics",
   "locations": [
-   "United States"
+   "USA",
+   "(description says remote/virtual)"
   ],
-  "workplace": "",
-  "url": "https://jointcommission.wd1.myworkdayjobs.com/JC/job/United-States/Field-Director---Laboratory-Accreditation_JR100030",
-  "posted": "2026-11-13",
+  "workplace": "Remote",
+  "url": "https://cityblockhealth.wd1.myworkdayjobs.com/CityblockExternalCareerSite/job/USA/Director--Data-Analytics_R-1456",
+  "posted": "2026-12-10",
   "pay": [
-   "$121,000.00",
-   "$161,000.00\n We are an Equal Opportunity Employer"
+   "$180,000 - $210,000"
   ],
   "eligibility": [],
-  "excerpt": "We are seeking a Pathologist for the Field Director for lab accreditation and certification operations is responsible for oversight and day to day operations of the Joint Commission (JC) survey and review process, surveyors, and reviewers (field representatives). The role is critical to the Joint Commission\u2019s strategy for inspiring safer, higher quality, and more equitable care across the healthcare industry and improvement across all TJC accredited and certified organizations. Oversight responsibilities include consistent execution of the Accreditation and Certification Operations (ACO) and the Joint Commission strategic agenda. Field directors have responsibility for day-to-day survey and certification operational oversight to include hiring, training, and managing field representatives. The field director works across different ACO teams to ensure effective scheduling and performance of surveys and reviews, ensures accredited and certified organizations receive excellent service, and that the on-site accreditation and certification needs of accredited organizations are met. Provides program specific knowledge and information to internal and external customers. Pathologist\n Responsibilities: \n Executes Accreditation and Certification Operations long and short-term goals and plans for ensuring that healthcare organizations receive the full continuum of accreditation and certif"
+  "excerpt": "Job Description: \n The role \nThe Analytics Director leads an analytics sub-department made up of multiple squads. You manage, mentor, and motivate the team; align them with collaborators across data science, engineering, product, clinical, and market operations; and create a data strategy that treats data as a key asset \u2014 fostering data-informed decision-making through scalable, product-first analytics.\n Responsibilities \n Technical capability \u2014 Steward the sub-department's technical direction and standards (dbt, semantic models, CI/CD), advise on resilient and scalable solutions, and ensure the teams beneath you are building on a sound, modern foundation. \n Collaboration within the Tech org \u2014 Partner with Tech leadership across engineering, data science, and product to integrate analytics into product development and One Tech planning, and to secure the infrastructure and prioritization your teams need. \n Cross-functional (non-Tech) collaboration \u2014 Balance interests and requirements across Data, Engineering, Finance, Actuary, Clinical, and Market Operations; align stakeholders and your teams on tight scopes; and protect the speed and integrity of decision-making across competing demands. \n AI-native ways of working \u2014 Champion AI-first ways of working across the sub-department, including conversational analytics, and create the conditions \u2014 investment, expectations, air cover \u2014"
  },
  {
   "id": "wd-merative-JR01772",
@@ -6001,72 +6099,6 @@
   "pay": [],
   "eligibility": [],
   "excerpt": "Join the Team Modernizing Medicine \n At ModMed , we\u2019re not just building software\u2014we\u2019re reimagining the healthcare experience. Founded in 2010 by a practicing physician and a successful tech entrepreneur, we took a radically different approach: we hired doctors and taught them how to code. This \"for doctors, by doctors\" philosophy has allowed us to create an AI-enabled, specialty-specific cloud platform that places patients at the center of care.\n A Culture of Excellence \n When you join ModMed, you\u2019re joining an award-winning team recognized for innovation and employee satisfaction. From our global headquarters in Boca Raton Florida, and extensive employee base in Hyderabad India, we are a team of 4,500+ passionate problem-solvers on a mission to increase medical practice success and improve patient outcomes:\n Consistently ranked as a Top Place to Work \n 2025 Globee Business Awards: Gold Globee for \u201cTechnology Team of the Year\u201d\n 2025 Black Book Awards: Ranked #1 EHR in 11 Specialties\n Florida Venture Forum: Venture-Backed Company of the Year\n We are growing fast, thinking big, and we are just getting started.\n Ready to modernize medicine with us? \n Job Description Summary: \n ModMed is hiring a Senior Director, Demand Generation , responsible for developing and executing the company's integrated demand generation strategy to drive awareness, engagement, qualified leads, and reve"
- },
- {
-  "id": "wd-nextgen-R-101835",
-  "source": "workday-nextgen",
-  "board": "nextgen",
-  "company": "NextGen Healthcare",
-  "title": "Director, Product Management Data & Analytics",
-  "locations": [
-   "Remote GA"
-  ],
-  "workplace": "",
-  "url": "https://nextgen.wd5.myworkdayjobs.com/NextGen_Careers/job/Remote-GA/Director--Product-Management-Data---Analytics_R-101835",
-  "posted": "2026-12-03",
-  "pay": [],
-  "eligibility": [],
-  "excerpt": "Job Description: \nThe Director, Product Management Data & Analytics will manage our Data & Analytics. The Director, Product Management Data & Analytics will play a crucial role in helping define and execute our product strategy, focusing on innovation, customer and user-centric solutions in the industry. You will lead a team of product managers and collaborate closely with cross-functional teams to enhance & launch products that improve healthcare delivery, patient outcomes, and operational efficiencies. \n Key Responsibilities: \n Help define and drive the product vision, strategy, and roadmap aligned with business goals and market opportunities.\n Champion a customer-first approach by deeply understanding user needs, market trends, and competitive landscape.\n Manage and mentor a team of product managers, providing guidance on business case development, prioritization, roadmap planning, and execution.\n Create a collaborative and innovative environment, ensuring quality and on-time deliverable.\n Guide the entire product lifecycle from ideation to product sunset, ensuring alignment with strategic objectives and regulatory requirements in healthcare IT.\n Cross functional collaboration with engineering, design, marketing, and operations teams to deliver scalable and impactful solutions.\n Identify new opportunities, emerging technologies, and competitive threats with market research.\n"
- },
- {
-  "id": "wd-nextgen-R-101820",
-  "source": "workday-nextgen",
-  "board": "nextgen",
-  "company": "NextGen Healthcare",
-  "title": "VP, Clinical Affairs & Patient Safety",
-  "locations": [
-   "Remote GA"
-  ],
-  "workplace": "",
-  "url": "https://nextgen.wd5.myworkdayjobs.com/NextGen_Careers/job/Remote-GA/VP--Clinical-Affairs---Patient-Safety_R-101820",
-  "posted": "2026-10-06",
-  "pay": [],
-  "eligibility": [],
-  "excerpt": "Job Description: \nReporting directly to the Chief Medical Officer, the Vice President of Clinical Affairs & Patient Safety is an executive leadership role serving as the authoritative clinical voice across NextGen Healthcare. \nThis leader drives clinical efficacy, product safety, and human-centered design across our health IT portfolio through two core strategic pillars:\nClinical Center of Excellence (CCoE) Leadership: Direct, mentor, and scale a team of clinicians and healthcare specialists who serve as embedded clinical leads, infusing real-world workflow insights and evidence-based medicine throughout the entire product development lifecycle\u2014from early concept through implementation and commercialization.\nEnterprise Patient Safety & Governance: Serve or provide direct executive oversight to the designated enterprise Patient Safety Officer and Chair of the Patient Safety Committee. Direct the Critical Issue Dispositioning (CID) program to ensure rigorous clinical risk triage, close cross-functional collaboration with R&D on root cause analyses, and transparent clinical governance. \n Strategic Clinical Leadership & Product Partnership\n Lead & Scale the Clinical Center of Excellence (CCoE): Direct, mentor, and expand a high-performing, multidisciplinary team of licensed clinicians (advanced practice providers, nurses, and clinical specialists) who serve as primary clinical subj"
- },
- {
-  "id": "wd-nextgen-R-101825",
-  "source": "workday-nextgen",
-  "board": "nextgen",
-  "company": "NextGen Healthcare",
-  "title": "Vice President, Client Management",
-  "locations": [
-   "Remote GA"
-  ],
-  "workplace": "",
-  "url": "https://nextgen.wd5.myworkdayjobs.com/NextGen_Careers/job/Remote-GA/Vice-President--Client-Management_R-101825",
-  "posted": "2026-11-10",
-  "pay": [],
-  "eligibility": [],
-  "excerpt": "Job Description: \nThe Vice President Client Management will lead strategic planning and develop and maintain RCM client relationships; develop a continuous knowledge of RCM client revenue cycle trends, and identify proactive measures for each client in line with Best Practices. \n Develop and maintain Client executive engagement and relationship management.\n Develop a new operating model for client success with different leverage models for different client segments.\n Establish analytics driven client success playbook and client dashboards.\n Proactively shape client support/service needs as we pivot to more AI/tech enabled models.\n Champion enterprise-wide process, system, and product enhancements to optimize operational performance and scalability across the discipline.\n Cultivate and manage executive-level relationships with key, high-value, and complex clients in collaboration with the Client Success team, ensuring alignment with client goals and strategic priorities.\n Provide high-level consultation and thought leadership to clients, leveraging deep revenue cycle management expertise to deliver measurable business impact.\n Oversee the analysis of operational performance metrics, identifies critical trends and risk areas, and partners with internal operational leaders to ensure Service Level Agreements (SLAs), performance targets, and client satisfaction goals are consistentl"
- },
- {
-  "id": "wd-pcg-JR102300",
-  "source": "workday-pcg",
-  "board": "pcg",
-  "company": "Public Consulting Group",
-  "title": "Director of Apprenticeship Operations",
-  "locations": [
-   "United States (Remote)"
-  ],
-  "workplace": "",
-  "url": "https://pcg.wd1.myworkdayjobs.com/PCG_External_Careers/job/United-States-Remote/Manager--Business-Implementation_JR102300",
-  "posted": "2026-11-18",
-  "pay": [
-   "Range: $112,800 - $118,000\n PCG does not sponsor newly hired foreign national workers for work authorization, including H-1B sponsorship"
-  ],
-  "eligibility": [],
-  "excerpt": "Public Consulting Group LLC (PCG) is a leading public sector solutions implementation and operations improvement firm that partners with health, education, and human services agencies to improve lives. Founded in 1986, PCG employs approximately 2,000 professionals throughout the U.S.\u2014all committed to delivering solutions that change lives for the better. The firm is a member of a family of companies with experience in all 50 states, and clients in three Canadian provinces and Europe. PCG offers clients a multidisciplinary approach to meet challenges, pursue opportunities, and serve constituents across the public sector. To learn more, visit www.publicconsultinggroup.com . \n Our Human Services team helps state and municipal human services and economic development agencies keep their promises\u2014responsibly and sustainably\u2014to the children, adults, and families they serve. Join us and use your professional skills to build stronger communities and better serve populations in need by making meaningful and lasting changes in government organizations. \n Services: \n Program Consulting \n Finance Consulting and Billing Services \n Applied Technology \n Outsourcing and Operations \n Strategy \n Project and Grants Management \n Assessments and Feasibility Studies \nThe Director of Apprenticeship Operations is responsible for the strategic leadership, growth, operational excellence, and financial pe"
  },
  {
   "id": "wd-surescripts-REQ3290",

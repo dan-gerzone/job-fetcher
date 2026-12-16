@@ -154,6 +154,15 @@
 },
 {
 "company": "AdventHealth",
+"title": "Director: CPE Educator",
+"why": "function",
+"locations": [
+"01 ADVENTHEALTH SOUTH ORLANDO"
+],
+"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/01-ADVENTHEALTH-SOUTH-ORLANDO/Director--CPE-Educator_R-0420854-1"
+},
+{
+"company": "AdventHealth",
 "title": "Emergency Department Director",
 "why": "function",
 "locations": [
@@ -307,12 +316,12 @@
 },
 {
 "company": "Banner Health",
-"title": "Director Guest Services",
+"title": "Director Perioperative Services",
 "why": "function",
 "locations": [
 "BUMC Phoenix (1111 E McDowell Rd)"
 ],
-"url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Director-Guest-Services_R4462527"
+"url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Director-Perioperative-Services_R4463317"
 },
 {
 "company": "Banner Health",
@@ -387,22 +396,13 @@
 "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Intermountain-Health-Intermountain-Medical-Center/Director-of-Cardiovascular-Research-and-Faculty_R165081-1"
 },
 {
-"company": "Marathon Health",
-"title": "Director Operations - Alaska",
+"company": "Intermountain Health",
+"title": "Sterile Processing Director",
 "why": "function",
 "locations": [
-"AK-Remote"
+"Valley Center Tower"
 ],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/AK-Remote/Director-Operations---Alaska_JR107166"
-},
-{
-"company": "Marathon Health",
-"title": "Lab Director - Claysburg & Altoona, PA",
-"why": "function",
-"locations": [
-"2 Locations"
-],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Claysburg/Lab-Director---Claysburg---Altoona--PA_JR105621"
+"url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Valley-Center-Tower/Sterile-Processing-Director_R192075"
 },
 {
 "company": "Merit Medical",
@@ -448,15 +448,6 @@
 "ADVENTHEALTH MEDICAL GROUP GA"
 ],
 "url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-MEDICAL-GROUP-GA/Director-Practice-Performance_R-0418707"
-},
-{
-"company": "AdventHealth",
-"title": "Director, Strategy & Growth",
-"why": "location",
-"locations": [
-"ADVENTHEALTH ZEPHYRHILLS"
-],
-"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-ZEPHYRHILLS/Director--Strategy---Growth_R-0418516"
 },
 {
 "company": "AdventHealth",
@@ -609,31 +600,13 @@
 "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332"
 },
 {
-"company": "Prime Therapeutics",
-"title": "Director Client Financial Strategy - Remote",
+"company": "Progyny",
+"title": "Senior Director, Product & Member Journey Analytics",
 "why": "location",
 "locations": [
-"Home"
+"New York, New York"
 ],
-"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Director-Client-Financial-Strategy---Remote_R-17526"
-},
-{
-"company": "Prime Therapeutics",
-"title": "Director, Clinical Strategy and Integrated Specialty Solutions - Remote",
-"why": "location",
-"locations": [
-"Home"
-],
-"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Specialty-Clinical-Program-Director_R-17502"
-},
-{
-"company": "Prime Therapeutics",
-"title": "Sr Director Analytics - REMOTE",
-"why": "location",
-"locations": [
-"Home"
-],
-"url": "https://primetherapeutics.wd1.myworkdayjobs.com/PrimeTherapeuticsCareers/job/Home/Sr-Director-Analytics---REMOTE_R-17606"
+"url": "https://progyny.wd5.myworkdayjobs.com/progyny/job/New-York-New-York/Senior-Director--Product---Member-Journey-Analytics_JR101171"
 },
 {
 "company": "SCAN Health Plan",
@@ -688,15 +661,6 @@
 "California"
 ],
 "url": "https://tegria.wd12.myworkdayjobs.com/EXT/job/California/Director--Payer_JR861"
-},
-{
-"company": "The Joint Commission",
-"title": "Director, Product Delivery",
-"why": "location",
-"locations": [
-"Oakbrook Terrace"
-],
-"url": "https://jointcommission.wd1.myworkdayjobs.com/JC/job/Oakbrook-Terrace/Director--Product-Delivery_JR100043"
 },
 {
 "company": "Veradigm",
