@@ -378,24 +378,6 @@
 "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Valley-Center-Tower/Sterile-Processing-Director_R192075"
 },
 {
-"company": "Marathon Health",
-"title": "Director Operations - Alaska",
-"why": "function",
-"locations": [
-"AK-Remote"
-],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/AK-Remote/Director-Operations---Alaska_JR107166"
-},
-{
-"company": "Marathon Health",
-"title": "Lab Director - Claysburg & Altoona, PA",
-"why": "function",
-"locations": [
-"2 Locations"
-],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Claysburg/Lab-Director---Claysburg---Altoona--PA_JR105621"
-},
-{
 "company": "Merit Medical",
 "title": "Director, Shared Services",
 "why": "function",
@@ -513,6 +495,15 @@
 "url": "https://aha.wd501.myworkdayjobs.com/AHA/job/Chicago/Director--Workday-Platforms_"
 },
 {
+"company": "Blue Cross Blue Shield Association",
+"title": "Federal Affairs Director",
+"why": "location",
+"locations": [
+"US DC 9th St NW"
+],
+"url": "https://bcbsa.wd1.myworkdayjobs.com/Careers/job/US-DC-9th-St-NW/Federal-Affairs-Director_JR5959"
+},
+{
 "company": "Cambia Health Solutions",
 "title": "Program Director - New APM Development",
 "why": "location",
@@ -572,15 +563,6 @@
 "Palm Beach, FL"
 ],
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712"
-},
-{
-"company": "Lumeris",
-"title": "Director, Partner Operations",
-"why": "location",
-"locations": [
-"New Hampshire"
-],
-"url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/New-Hampshire/Director--Partner-Operations_R0007120-1"
 },
 {
 "company": "ModMed",
@@ -680,16 +662,5 @@
 "Raleigh, NC"
 ],
 "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director--Enterpise-Data-Management_JR11066-1"
-},
-{
-"company": "Waystar",
-"title": "VP, Business Analytics",
-"why": "location",
-"locations": [
-"Atlanta, GA",
-"Louisville, KY",
-"Lehi, UT"
-],
-"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Business-Analytics_R3441"
 }
 ]
