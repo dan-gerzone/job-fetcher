@@ -405,15 +405,6 @@
 "url": "https://merit.wd503.myworkdayjobs.com/Merit/job/Remote---USA/Director--Shared-Services_JR118040"
 },
 {
-"company": "RAND",
-"title": "Director, China Research Center, and Distinguished Tang Chair in China Research",
-"why": "function",
-"locations": [
-"3 Locations"
-],
-"url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Director--China-Research-Center--and-Distinguished-Chair-in-China-Research_R3568"
-},
-{
 "company": "Tandem Diabetes Care",
 "title": "Director, Enterprise Continuous Improvement",
 "why": "function",
@@ -448,15 +439,6 @@
 "ADVENTHEALTH MEDICAL GROUP GA"
 ],
 "url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-MEDICAL-GROUP-GA/Director-Practice-Performance_R-0418707"
-},
-{
-"company": "AdventHealth",
-"title": "Ex.Director Strategy and Growth",
-"why": "location",
-"locations": [
-"ADVENTHEALTH 6061 S WILLOW"
-],
-"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-6061-S-WILLOW/ExDirector-Strategy-and-Growth_R-0419164"
 },
 {
 "company": "AdventHealth",
@@ -531,13 +513,14 @@
 "url": "https://aha.wd501.myworkdayjobs.com/AHA/job/Chicago/Director--Workday-Platforms_"
 },
 {
-"company": "Blue Cross Blue Shield Association",
-"title": "Federal Affairs Director",
+"company": "Cambia Health Solutions",
+"title": "Program Director - New APM Development",
 "why": "location",
 "locations": [
-"US DC 9th St NW"
+"Renton, WA",
+"Portland, OR"
 ],
-"url": "https://bcbsa.wd1.myworkdayjobs.com/Careers/job/US-DC-9th-St-NW/Federal-Affairs-Director_JR5959"
+"url": "https://cambiahealth.wd504.myworkdayjobs.com/External/job/Renton-WA/Program-Director---New-APM-Development_R-7170"
 },
 {
 "company": "Cambia Health Solutions",
@@ -591,6 +574,15 @@
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712"
 },
 {
+"company": "Lumeris",
+"title": "Director, Partner Operations",
+"why": "location",
+"locations": [
+"New Hampshire"
+],
+"url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/New-Hampshire/Director--Partner-Operations_R0007120-1"
+},
+{
 "company": "ModMed",
 "title": "Director, RCM Digital Innovation",
 "why": "location",
@@ -609,13 +601,13 @@
 "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332"
 },
 {
-"company": "Point32Health",
-"title": "Director, Affordability",
+"company": "Progyny",
+"title": "Senior Director, Product & Member Journey Analytics",
 "why": "location",
 "locations": [
-"Canton, MA"
+"New York, New York"
 ],
-"url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Canton-MA/Director--Affordability_R9597"
+"url": "https://progyny.wd5.myworkdayjobs.com/progyny/job/New-York-New-York/Senior-Director--Product---Member-Journey-Analytics_JR101171"
 },
 {
 "company": "SCAN Health Plan",
@@ -688,5 +680,16 @@
 "Raleigh, NC"
 ],
 "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director--Enterpise-Data-Management_JR11066-1"
+},
+{
+"company": "Waystar",
+"title": "VP, Business Analytics",
+"why": "location",
+"locations": [
+"Atlanta, GA",
+"Louisville, KY",
+"Lehi, UT"
+],
+"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Business-Analytics_R3441"
 }
 ]
