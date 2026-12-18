@@ -378,24 +378,6 @@
 "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Valley-Center-Tower/Sterile-Processing-Director_R192075"
 },
 {
-"company": "Marathon Health",
-"title": "Director Operations - Alaska",
-"why": "function",
-"locations": [
-"AK-Remote"
-],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/AK-Remote/Director-Operations---Alaska_JR107166"
-},
-{
-"company": "Marathon Health",
-"title": "Lab Director - Claysburg & Altoona, PA",
-"why": "function",
-"locations": [
-"2 Locations"
-],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Claysburg/Lab-Director---Claysburg---Altoona--PA_JR105621"
-},
-{
 "company": "Merit Medical",
 "title": "Director, Shared Services",
 "why": "function",
@@ -448,15 +430,6 @@
 "ADVENTHEALTH MEDICAL GROUP GA"
 ],
 "url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-MEDICAL-GROUP-GA/Director-Practice-Performance_R-0418707"
-},
-{
-"company": "AdventHealth",
-"title": "Executive Director of Clinical Outcomes (Emergency Medicine and Critical Care)",
-"why": "location",
-"locations": [
-"AH SUPPORT CENTER"
-],
-"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/AH-SUPPORT-CENTER/Executive-Director-of-Clinical-Outcomes--Emergency-Medicine-and-Critical-Care-_R-0409239"
 },
 {
 "company": "AdventHealth",
@@ -544,6 +517,17 @@
 "url": "https://cambiahealth.wd504.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Vice-President-Stars-Performance_R-7139"
 },
 {
+"company": "Cochlear",
+"title": "Director, Portfolio and Product Management, EMEA",
+"why": "location",
+"locations": [
+"Hanover, Germany",
+"Mechelen, Belgium",
+"Addlestone, United Kingdom"
+],
+"url": "https://cochlear.wd3.myworkdayjobs.com/Cochlear_Careers/job/Hanover-Germany/Director--Portfolio-and-Product-Management--EMEA_R-623633"
+},
+{
 "company": "Cystic Fibrosis Foundation",
 "title": "Associate Executive Director",
 "why": "location",
@@ -583,22 +567,13 @@
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712"
 },
 {
-"company": "ModMed",
-"title": "Director, RCM Digital Innovation",
+"company": "Point32Health",
+"title": "Director, Research Computing, Data & Technology",
 "why": "location",
 "locations": [
-"Hyderabad, India"
+"Boston, MA"
 ],
-"url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Digital-Innovation_R5348"
-},
-{
-"company": "ModMed",
-"title": "Director, RCM Performance & Enablement",
-"why": "location",
-"locations": [
-"Hyderabad, India"
-],
-"url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332"
+"url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Boston-MA/Director--Research--Computing--Data---Technology_R9552"
 },
 {
 "company": "SCAN Health Plan",
@@ -671,5 +646,16 @@
 "Raleigh, NC"
 ],
 "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director--Enterpise-Data-Management_JR11066-1"
+},
+{
+"company": "Waystar",
+"title": "VP, Business Analytics",
+"why": "location",
+"locations": [
+"Atlanta, GA",
+"Louisville, KY",
+"Lehi, UT"
+],
+"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Business-Analytics_R3441"
 }
 ]
