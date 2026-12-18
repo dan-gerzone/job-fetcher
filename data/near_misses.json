@@ -91,15 +91,6 @@
 },
 {
 "company": "AdventHealth",
-"title": "Director of Foundation Operations",
-"why": "function",
-"locations": [
-"ADVENTHEALTH ORLANDO"
-],
-"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-ORLANDO/Director-of-Foundation-Operations_R-0420783"
-},
-{
-"company": "AdventHealth",
 "title": "Director of Home Health",
 "why": "function",
 "locations": [
@@ -352,6 +343,15 @@
 },
 {
 "company": "Banner Health",
+"title": "Practice Operations Director",
+"why": "function",
+"locations": [
+"Banner MD Anderson Cancer Center (2946 E Gateway Dr)"
+],
+"url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-MD-Anderson-Cancer-Center-2946-E-Gateway-Dr/Practice-Operations-Director_R4461803"
+},
+{
+"company": "Banner Health",
 "title": "Senior Director, Division Operations",
 "why": "function",
 "locations": [
@@ -378,24 +378,6 @@
 "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Valley-Center-Tower/Sterile-Processing-Director_R192075"
 },
 {
-"company": "Marathon Health",
-"title": "Director Operations - Alaska",
-"why": "function",
-"locations": [
-"AK-Remote"
-],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/AK-Remote/Director-Operations---Alaska_JR107166"
-},
-{
-"company": "Marathon Health",
-"title": "Lab Director - Claysburg & Altoona, PA",
-"why": "function",
-"locations": [
-"2 Locations"
-],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Claysburg/Lab-Director---Claysburg---Altoona--PA_JR105621"
-},
-{
 "company": "Merit Medical",
 "title": "Director, Shared Services",
 "why": "function",
@@ -405,15 +387,6 @@
 "url": "https://merit.wd503.myworkdayjobs.com/Merit/job/Remote---USA/Director--Shared-Services_JR118040"
 },
 {
-"company": "RAND",
-"title": "Director, China Research Center, and Distinguished Tang Chair in China Research",
-"why": "function",
-"locations": [
-"3 Locations"
-],
-"url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Director--China-Research-Center--and-Distinguished-Chair-in-China-Research_R3568"
-},
-{
 "company": "Tandem Diabetes Care",
 "title": "Director, Enterprise Continuous Improvement",
 "why": "function",
@@ -421,15 +394,6 @@
 "California - High Bluff"
 ],
 "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---High-Bluff/Director--Enterprise-Continuous-Improvement_JR101773"
-},
-{
-"company": "Terumo",
-"title": "Commercial Operations Director",
-"why": "function",
-"locations": [
-"Bangkok"
-],
-"url": "https://terumo.wd3.myworkdayjobs.com/External/job/Bangkok/Commercial-Operations-Director_R00000689"
 },
 {
 "company": "AdventHealth",
@@ -553,17 +517,6 @@
 "url": "https://cambiahealth.wd504.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Vice-President-Stars-Performance_R-7139"
 },
 {
-"company": "Cochlear",
-"title": "Director, Portfolio and Product Management, EMEA",
-"why": "location",
-"locations": [
-"Hanover, Germany",
-"Mechelen, Belgium",
-"Addlestone, United Kingdom"
-],
-"url": "https://cochlear.wd3.myworkdayjobs.com/Cochlear_Careers/job/Hanover-Germany/Director--Portfolio-and-Product-Management--EMEA_R-623633"
-},
-{
 "company": "Cystic Fibrosis Foundation",
 "title": "Associate Executive Director",
 "why": "location",
@@ -603,6 +556,15 @@
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712"
 },
 {
+"company": "Lumeris",
+"title": "Vice President, Product and Solutions Management \u2013 Agentic Services (Hybrid-Boston)",
+"why": "location",
+"locations": [
+"Massachusetts"
+],
+"url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/Massachusetts/Director--Product-and-Solutions-Management---Agentic-Services_R0007031"
+},
+{
 "company": "ModMed",
 "title": "Director, RCM Digital Innovation",
 "why": "location",
@@ -619,24 +581,6 @@
 "Hyderabad, India"
 ],
 "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332"
-},
-{
-"company": "Point32Health",
-"title": "Director, Affordability",
-"why": "location",
-"locations": [
-"Canton, MA"
-],
-"url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Canton-MA/Director--Affordability_R9597"
-},
-{
-"company": "Point32Health",
-"title": "Director, Research Computing, Data & Technology",
-"why": "location",
-"locations": [
-"Boston, MA"
-],
-"url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Boston-MA/Director--Research--Computing--Data---Technology_R9552"
 },
 {
 "company": "Progyny",
