@@ -163,15 +163,6 @@
 },
 {
 "company": "AdventHealth",
-"title": "Executive Director Organizational Effectiveness",
-"why": "function",
-"locations": [
-"ADVENTHEALTH HEADQUARTERS"
-],
-"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-HEADQUARTERS/Executive-Director-Organizational-Effectiveness_R-0421458"
-},
-{
-"company": "AdventHealth",
 "title": "Executive Director Surgical Services",
 "why": "function",
 "locations": [
@@ -205,6 +196,15 @@
 "ADVENTHEALTH REDMOND"
 ],
 "url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-REDMOND/Foundation-Executive-Director_R-0397479-2"
+},
+{
+"company": "AdventHealth",
+"title": "VP Administrator, Connerton",
+"why": "function",
+"locations": [
+"ADVENTHEALTH CONNERTON"
+],
+"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-CONNERTON/VP-Administrator--Connerton_R-0422111-1"
 },
 {
 "company": "AdventHealth",
@@ -360,6 +360,42 @@
 "url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Med-Grp-525-W-Brown-Rd-Suite-9/Senior-Director--Division-Operations_R4460381"
 },
 {
+"company": "Gates Foundation",
+"title": "Deputy Director, Assurance and Controls",
+"why": "function",
+"locations": [
+"Seattle, WA"
+],
+"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Seattle-WA/Deputy-Director--Audit---Risk-Management_B021907"
+},
+{
+"company": "Gates Foundation",
+"title": "Deputy Director, Family Health",
+"why": "function",
+"locations": [
+"New Delhi, India"
+],
+"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/New-Delhi-India/Deputy-Director--Family-Health_B021858"
+},
+{
+"company": "Gates Foundation",
+"title": "Director, Integrated Development",
+"why": "function",
+"locations": [
+"Seattle, WA"
+],
+"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Seattle-WA/Director--Integrated-Development_B021820-1"
+},
+{
+"company": "Gates Foundation",
+"title": "Director, Next Horizon Fund, U.S. Program",
+"why": "function",
+"locations": [
+"Seattle, WA"
+],
+"url": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Seattle-WA/Director--Next-Horizon-Fund--US-Program_B021932-2"
+},
+{
 "company": "Intermountain Health",
 "title": "Director of Cardiovascular Research and Faculty Team Member",
 "why": "function",
@@ -378,6 +414,24 @@
 "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Valley-Center-Tower/Sterile-Processing-Director_R192075"
 },
 {
+"company": "Marathon Health",
+"title": "Director Operations - Alaska",
+"why": "function",
+"locations": [
+"AK-Remote"
+],
+"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/AK-Remote/Director-Operations---Alaska_JR107166"
+},
+{
+"company": "Marathon Health",
+"title": "Lab Director - Claysburg & Altoona, PA",
+"why": "function",
+"locations": [
+"2 Locations"
+],
+"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Claysburg/Lab-Director---Claysburg---Altoona--PA_JR105621"
+},
+{
 "company": "Merit Medical",
 "title": "Director, Shared Services",
 "why": "function",
@@ -385,15 +439,6 @@
 "Remote - USA"
 ],
 "url": "https://merit.wd503.myworkdayjobs.com/Merit/job/Remote---USA/Director--Shared-Services_JR118040"
-},
-{
-"company": "RAND",
-"title": "Director, China Research Center, and Distinguished Tang Chair in China Research",
-"why": "function",
-"locations": [
-"3 Locations"
-],
-"url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Director--China-Research-Center--and-Distinguished-Chair-in-China-Research_R3568"
 },
 {
 "company": "Tandem Diabetes Care",
@@ -495,6 +540,24 @@
 "url": "https://aha.wd501.myworkdayjobs.com/AHA/job/Chicago/Director--Workday-Platforms_"
 },
 {
+"company": "Blue Cross Blue Shield of Massachusetts",
+"title": "Director, Government Legislative Affairs",
+"why": "location",
+"locations": [
+"Boston"
+],
+"url": "https://bcbsma.wd5.myworkdayjobs.com/BCBSMA/job/Boston/Director--Government-Legislative-Affairs_R08761"
+},
+{
+"company": "Blue Cross NC",
+"title": "VP, Care Delivery & Clinical Solutions",
+"why": "location",
+"locations": [
+"Hybrid Flex - Durham"
+],
+"url": "https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC/job/Hybrid-Flex---Durham/VP--Care-Delivery---Clinical-Solutions_RQ0019964"
+},
+{
 "company": "Cambia Health Solutions",
 "title": "Program Director - New APM Development",
 "why": "location",
@@ -515,17 +578,6 @@
 "Lewiston, ID"
 ],
 "url": "https://cambiahealth.wd504.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Vice-President-Stars-Performance_R-7139"
-},
-{
-"company": "Cochlear",
-"title": "Director, Portfolio and Product Management, EMEA",
-"why": "location",
-"locations": [
-"Hanover, Germany",
-"Mechelen, Belgium",
-"Addlestone, United Kingdom"
-],
-"url": "https://cochlear.wd3.myworkdayjobs.com/Cochlear_Careers/job/Hanover-Germany/Director--Portfolio-and-Product-Management--EMEA_R-623633"
 },
 {
 "company": "Cystic Fibrosis Foundation",
@@ -567,6 +619,24 @@
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712"
 },
 {
+"company": "Lumeris",
+"title": "Vice President, Product and Solutions Management \u2013 Agentic Services (Hybrid-Boston)",
+"why": "location",
+"locations": [
+"Massachusetts"
+],
+"url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/Massachusetts/Director--Product-and-Solutions-Management---Agentic-Services_R0007031"
+},
+{
+"company": "ModMed",
+"title": "Director, RCM Performance & Enablement",
+"why": "location",
+"locations": [
+"Hyderabad, India"
+],
+"url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332"
+},
+{
 "company": "Point32Health",
 "title": "Director, Research Computing, Data & Technology",
 "why": "location",
@@ -574,6 +644,15 @@
 "Boston, MA"
 ],
 "url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Boston-MA/Director--Research--Computing--Data---Technology_R9552"
+},
+{
+"company": "Progyny",
+"title": "Senior Director, Product & Member Journey Analytics",
+"why": "location",
+"locations": [
+"New York, New York"
+],
+"url": "https://progyny.wd5.myworkdayjobs.com/progyny/job/New-York-New-York/Senior-Director--Product---Member-Journey-Analytics_JR101171"
 },
 {
 "company": "SCAN Health Plan",
@@ -630,6 +709,15 @@
 "url": "https://tegria.wd12.myworkdayjobs.com/EXT/job/California/Director--Payer_JR861"
 },
 {
+"company": "The Joint Commission",
+"title": "Director, Product Delivery",
+"why": "location",
+"locations": [
+"Oakbrook Terrace"
+],
+"url": "https://jointcommission.wd1.myworkdayjobs.com/JC/job/Oakbrook-Terrace/Director--Product-Delivery_JR100043"
+},
+{
 "company": "Veradigm",
 "title": "Director Product Management - Care Coordination",
 "why": "location",
@@ -646,16 +734,5 @@
 "Raleigh, NC"
 ],
 "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director--Enterpise-Data-Management_JR11066-1"
-},
-{
-"company": "Waystar",
-"title": "VP, Business Analytics",
-"why": "location",
-"locations": [
-"Atlanta, GA",
-"Louisville, KY",
-"Lehi, UT"
-],
-"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Business-Analytics_R3441"
 }
 ]
