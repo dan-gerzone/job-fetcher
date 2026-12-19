@@ -1,5 +1,24 @@
 [
  {
+  "id": "az-6001348216",
+  "source": "adzuna",
+  "board": "Adzuna",
+  "company": "Kingman Healthcare",
+  "title": "Director - Data & Analytics",
+  "locations": [
+   "Kingman, Mohave County",
+   "(mentions remote)"
+  ],
+  "url": "https://www.adzuna.com/details/6001348216?utm_medium=api&utm_source=1c17cfe4",
+  "posted": "2026-12-12",
+  "pay": [
+   "a Director of Data and Analytics! Will consider candidates for Remote, Hybrid or Onsite - $6,000 Relocation Bonus available The Director of Data & Analytics provides strategic and operational leadership for"
+  ],
+  "eligibility": [],
+  "excerpt": "Description Kingman Regional Medical Center is hiring a Director of Data and Analytics! Will consider candidates for Remote, Hybrid or Onsite - $6,000 Relocation Bonus available The Director of Data & Analytics provides strategic and operational leadership for KHI\u2019s enterprise data and analytics program. They are responsible for establishing and advancing the Data and Analytics department, modernizing KHI\u2019s enterprise analytics infrastructure, strengthening data governance, and advancing busine\u2026",
+  "discovery": true
+ },
+ {
   "id": "az-6002490744",
   "source": "adzuna",
   "board": "Adzuna",
@@ -159,25 +178,6 @@
   ],
   "eligibility": [],
   "excerpt": "Hi, we\u2019re Gravie. Our mission is to create health benefits that actually benefit small and midsize businesses and their employees. Our innovative benefit solutions and services are developed and delivered by a diverse group of unique people. We encourage you to be your authentic self - we like you that way.\n\nA Little More About This Role:\nWe\u2019re looking for a Director, Claims Platform Strategy to lead execution of a major evolution in how our claims platform is configured and maintained. Reporting to the VP of Claims, you\u2019ll bring configuration recommendations forward for sign-off and drive them through to completion. You\u2019ll partner closely with the Configuration team to maximize automation, data integrity, and transparency across the claims lifecycle.\n\nYou\u2019ll drive our platform upgrade, including the strategy for moving customer accounts and configurations with minimal disruption to customer-facing operations. You\u2019ll ensure the platform accurately reflects plan design, first dollar and stop loss claims reconcile against specific and aggregate deductibles, and root causes behind claims issues are resolved rather than patched. This role blends project leadership, issue resolution, and close partnership with Configuration and Claims Operations. As the platform matures, the role will evolve into a long-term strategic position.\n\nYou Will:\n\n - Own platform upgrades from strategy and "
- },
- {
-  "id": "ab-8dc954a8-f2de-4f03-a1f7-2e53ae688407",
-  "source": "ashby",
-  "board": "headway",
-  "company": "headway",
-  "title": "Director, Clinical Product (Payer & Outcomes)",
-  "locations": [
-   "Remote"
-  ],
-  "workplace": "remote",
-  "url": "https://jobs.ashbyhq.com/headway/8dc954a8-f2de-4f03-a1f7-2e53ae688407",
-  "posted": "2026-10-15",
-  "pay": [
-   "$200K \u2013 $330K \u2022 Offers Equity",
-   "The expected base pay range for this position is $200,000 - $330,000, based on a variety of factors including licensure, qualifications, experience, and geographic location"
-  ],
-  "eligibility": [],
-  "excerpt": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway\u2019s mission is to fix this by building a new mental healthcare system everyone can access. We started by solving the biggest barrier to care: insurance. The admin work - credentialing, claims, payment reconciliation - is a nightmare. We've automated that.\n\n\n\nBut we're going further. Over 90,000 providers across all 50 states run their practice on our software, serving over 2.6 million patients. We are building the best tools for therapists to run their entire practice, reimagining the experience of finding a therapist, and investing in the platform foundations to enable this at scale, and building much of it with AI. We aren't just a billing layer; we are becoming the platform where care actually happens.\n\n\n\nWe're a Series D company with $325M+ in funding (a16z, Accel, Spark Capital, etc.), looking for exceptional people to help us achieve this mission. We want your time here to be the most meaningful experience of your career. Join us, and help change mental healthcare for the better.\n\n\n\n\nABOUT THE ROLE\n\nThe Clinical Product team embeds behavioral health expertise into how Headway's platform is designed, built, and governed. As Director, Clinical Product, you'll be the clinical voice inside our Payer & Outcomes work, p"
  },
  {
   "id": "ab-da88f56f-43b1-493c-b582-5903ec5a8510",
@@ -341,6 +341,24 @@
   "excerpt": "OUR  MISSION\n\nWe exist to create a more connected, compassionate, and confident experience for people with cancer and those who care for them. We make it easier to get answers, access high-quality care quickly, and feel supported throughout treatment and beyond.\n\nToday, Thyme Care is a market-leading value-based oncology care enabler, partnering with national and regional health plans, providers, and employers to deliver better outcomes and lower costs for thousands of people across the country. Our model combines high-touch human support with powerful technology and AI to bring together everyone involved in a person\u2019s cancer journey: caregivers, oncologists, health plans, and employers.\n\nAs a tech-native organization, we believe technology should strengthen the human connection at the center of care. Through data science, automation, and AI, we simplify complexity, improve collaboration, and help care teams focus on what matters most: supporting people through cancer.\n\nLooking ahead, our vision is bold: to become a household name in cancer care, where every person diagnosed asks for Thyme Care by name. If you\u2019re inspired to make cancer care more human and to help reimagine what\u2019s possible, we\u2019d love to meet you. Together, we can build a future where every person with cancer feels truly cared for, in every moment that matters.\n\nWHAT YOU\u2019LL DO\n\n - Lead a team of research scienti"
  },
  {
+  "id": "ab-6cce8037-3031-4f0b-a823-86d2dfd43092",
+  "source": "ashby",
+  "board": "thyme-care",
+  "company": "thyme-care",
+  "title": "Regional Vice President of Payer Growth",
+  "locations": [
+   "Remote"
+  ],
+  "workplace": "remote",
+  "url": "https://jobs.ashbyhq.com/thyme-care/6cce8037-3031-4f0b-a823-86d2dfd43092",
+  "posted": "2026-12-18",
+  "pay": [
+   "The base salary for this role is $199,750-235,000"
+  ],
+  "eligibility": [],
+  "excerpt": "OUR  MISSION\n\nWe exist to create a more connected, compassionate, and confident experience for people with cancer and those who care for them. We make it easier to get answers, access high-quality care quickly, and feel supported throughout treatment and beyond.\n\nToday, Thyme Care is a market-leading value-based oncology care enabler, partnering with national and regional health plans, providers, and employers to deliver better outcomes and lower costs for thousands of people across the country. Our model combines high-touch human support with powerful technology and AI to bring together everyone involved in a person\u2019s cancer journey: caregivers, oncologists, health plans, and employers.\n\nAs a tech-native organization, we believe technology should strengthen the human connection at the center of care. Through data science, automation, and AI, we simplify complexity, improve collaboration, and help care teams focus on what matters most: supporting people through cancer.\n\nLooking ahead, our vision is bold: to become a household name in cancer care, where every person diagnosed asks for Thyme Care by name. If you\u2019re inspired to make cancer care more human and to help reimagine what\u2019s possible, we\u2019d love to meet you. Together, we can build a future where every person with cancer feels truly cared for, in every moment that matters.\n\nWHAT YOU\u2019LL DO\n\nThe goal of the Senior Director / "
+ },
+ {
   "id": "ab-21b81f7f-85eb-4943-9448-834684572044",
   "source": "ashby",
   "board": "thyme-care",
@@ -377,6 +395,24 @@
   "excerpt": "OUR MISSION\n\nWe exist to create a more connected, compassionate, and confident experience for people with cancer and those who care for them. We make it easier to get answers, access high-quality care quickly, and feel supported throughout treatment and beyond.\n\nToday, Thyme Care is a market-leading value-based oncology care enabler, partnering with national and regional health plans, providers, and employers to deliver better outcomes and lower costs for thousands of people across the country. Our model combines high-touch human support with powerful technology and AI to bring together everyone involved in a person's cancer journey: caregivers, oncologists, health plans, and employers.\n\nData is the backbone of that model. It is how we identify the right members and bring them into care, how we measure whether we are improving outcomes and cost, how we reconcile and build trust with our partners, and increasingly how AI gives our care team time back to spend with people. When our data is accurate, timely, and trusted, everyone from a nurse mid-call to a health plan executive can act with confidence.\n\nLooking ahead, our vision is bold: to become a household name in cancer care, where every person diagnosed asks for Thyme Care by name. If you're inspired to make cancer care more human and to help reimagine what's possible, we'd love to meet you. Together, we can build a future wh"
  },
  {
+  "id": "ab-8827d3df-eb93-4abf-a709-62e5bfc3a2f2",
+  "source": "ashby",
+  "board": "turquoise-health",
+  "company": "turquoise-health",
+  "title": "Key Accounts Director, Life Sciences",
+  "locations": [
+   "Remote"
+  ],
+  "workplace": "remote",
+  "url": "https://jobs.ashbyhq.com/turquoise-health/8827d3df-eb93-4abf-a709-62e5bfc3a2f2",
+  "posted": "2026-12-18",
+  "pay": [
+   "$191K \u2013 $250K \u2022 Offers Equity \u2022 Multiple Ranges"
+  ],
+  "eligibility": [],
+  "excerpt": "This is a fully remote role in the United States.\n\nDescription\n\nTurquoise is hiring a Key Accounts Director, Customer Success for our Life Sciences team to own strategic account management for pharma, biopharma, and medical device customers. We are building the future of healthcare pricing clarity, and we need an experienced Key Accounts Director to get us there. You will own and grow relationships with our most strategic, high-value life sciences customers while helping scale the impact of the entire customer organization. This role is for someone who excels as a trusted advisor to C-suite and executive stakeholders, consistently exceeds revenue and retention goals, mentors peers, drives cross-functional collaboration, and leads product enablement initiatives for the team.\n\nYou will manage a curated book of business representing $5M+ ARR, focused on enterprise strategic accounts and life sciences manufacturers critical to Turquoise's long-term growth. You will set the standard for what success as a Key Accounts Director looks like at Turquoise, while shaping the enablement, training, and process improvements that level up the full customer-facing team.\n\nWhat Success Looks Like as a Key Accounts Director\n\n - Top-decile performance across all core customer metrics: growth, retention, product adoption, and value delivery\n\n - Trusted by executive stakeholders, internally and exter"
+ },
+ {
   "id": "gt-103342969",
   "source": "getro",
   "board": "Insight Partners",
@@ -389,7 +425,7 @@
   "posted": "2026-12-17",
   "pay": [],
   "eligibility": [],
-  "excerpt": "Senior Director, Product \u2014 Organic Growth + AI Discovery at A Place for Mom \u2014 United States | LinkedIn Jobs \n Skip to main content\n LinkedIn \n Senior Director, Product \u2014 Organic Growth + AI Discovery in Moses Lake, WA\n Expand search \n This button displays the currently selected search type. When expanded it provides a list of search options that will switch the search inputs to match the current selection. \n Jobs\n People\n Learning\n Clear text \n Clear text \n Clear text \n Clear text \n Clear text \n Sign in\n Join now\n Senior Director, Product \u2014 Organic Growth + AI Discovery\n A Place for Mom \n United States \n Apply\n Join or sign in to find your next job\n Join to apply for the Senior Director, Product \u2014 Organic Growth + AI Discovery role at A Place for Mom \n Email or phone\n Password\n Show \n Forgot password? \n Sign in\n Sign in with Email \n or\n New to LinkedIn? Join now \n By clicking Continue to join or sign in, you agree to LinkedIn\u2019s User Agreement , Privacy Policy , and Cookie Policy .\n Senior Director, Product \u2014 Organic Growth + AI Discovery\n A Place for Mom\n United States\n 2 days ago\n 122 applicants\n See who A Place for Mom has hired for this role\n Apply\n Join or sign in to find your next job\n Join to apply for the Senior Director, Product \u2014 Organic Growth + AI Discovery role at A Place for Mom \n Email or phone\n Password\n Show \n Forgot password? \n Sign in\n Sign in with Email \n or\n",
+  "excerpt": "Senior Director, Product \u2014 Organic Growth + AI Discovery at A Place for Mom \u2014 United States | LinkedIn Jobs \n Skip to main content\n LinkedIn \n Senior Director, Product \u2014 Organic Growth + AI Discovery in Moses Lake, WA\n Expand search \n This button displays the currently selected search type. When expanded it provides a list of search options that will switch the search inputs to match the current selection. \n Jobs\n People\n Learning\n Clear text \n Clear text \n Clear text \n Clear text \n Clear text \n Sign in\n Join now\n Senior Director, Product \u2014 Organic Growth + AI Discovery\n A Place for Mom \n United States \n Apply\n Join or sign in to find your next job\n Join to apply for the Senior Director, Product \u2014 Organic Growth + AI Discovery role at A Place for Mom \n Email or phone\n Password\n Show \n Forgot password? \n Sign in\n Sign in with Email \n or\n New to LinkedIn? Join now \n By clicking Continue to join or sign in, you agree to LinkedIn\u2019s User Agreement , Privacy Policy , and Cookie Policy .\n Senior Director, Product \u2014 Organic Growth + AI Discovery\n A Place for Mom\n United States\n 3 days ago\n 129 applicants\n See who A Place for Mom has hired for this role\n Apply\n Join or sign in to find your next job\n Join to apply for the Senior Director, Product \u2014 Organic Growth + AI Discovery role at A Place for Mom \n Email or phone\n Password\n Show \n Forgot password? \n Sign in\n Sign in with Email \n or\n",
   "discovery": true
  },
  {
@@ -426,7 +462,7 @@
    "$145,000 - $167,000 per year (from job board)"
   ],
   "eligibility": [],
-  "excerpt": "",
+  "excerpt": "Director, Retrieval Operations (Inventory Strategy) at Datavant \u2014 United States | LinkedIn Jobs \n Skip to main content\n LinkedIn \n Director, Retrieval Operations (Inventory Strategy) in Moses Lake, WA\n Expand search \n This button displays the currently selected search type. When expanded it provides a list of search options that will switch the search inputs to match the current selection. \n Jobs\n People\n Learning\n Clear text \n Clear text \n Clear text \n Clear text \n Clear text \n Sign in\n Join now\n Director, Retrieval Operations (Inventory Strategy)\n Datavant \n United States \n Apply\n Join or sign in to find your next job\n Join to apply for the Director, Retrieval Operations (Inventory Strategy) role at Datavant \n Email or phone\n Password\n Show \n Forgot password? \n Sign in\n Sign in with Email \n or\n New to LinkedIn? Join now \n By clicking Continue to join or sign in, you agree to LinkedIn\u2019s User Agreement , Privacy Policy , and Cookie Policy .\n Director, Retrieval Operations (Inventory Strategy)\n Datavant\n United States\n 2 weeks ago\n Over 200 applicants\n See who Datavant has hired for this role\n Apply\n Join or sign in to find your next job\n Join to apply for the Director, Retrieval Operations (Inventory Strategy) role at Datavant \n Email or phone\n Password\n Show \n Forgot password? \n Sign in\n Sign in with Email \n or\n New to LinkedIn? Join now \n By clicking Continue to join or sign ",
   "discovery": true
  },
  {
@@ -917,7 +953,7 @@
   "source": "getro",
   "board": "Insight Partners",
   "company": "Litera",
-  "title": "Director, Product Operations (Product Operating Model + Leadership)",
+  "title": "Director, Product Operations",
   "locations": [
    "Toronto, ON, Canada",
    "Denver, CO, USA"
@@ -948,6 +984,25 @@
   ],
   "eligibility": [],
   "excerpt": "About Loyal \n Loyal is a clinical-stage veterinary medicine company developing longevity drugs for dogs. Our mission is to help dogs live longer, healthier lives.\n We're pioneering a new category of veterinary prescription drugs that proactively and preventatively target the underlying drivers of aging, delaying the onset of disease and preserving quality of life as dogs age. We've already made significant progress in our mission to develop the first FDA-approved drugs to extend canine lifespan: as of early 2026 we've completed two of three major FDA review sections for our lead program, LOY-002, and are targeting submission of the third and final section later this year.\n Loyal is a well-funded startup with teams of scientists, veterinarians, engineers, operators, and creatives. You'll help us continue on our path of earning FDA approval for the first lifespan extension medicine for any species, and change what's possible for the dogs we love.\n About the role\n The Senior Director, Analytical Development provides strategic leadership for all analytical development across Loyal\u2019s pipeline and future commercial products. This is a hands-on role in a lean, virtual company. You\u2019ll set the strategy and do the work, including authoring the analytical content of CVM submissions. You\u2019ll build and scale the AD organization, leveraging internal and external partners, with deep expertise ",
+  "discovery": true
+ },
+ {
+  "id": "gt-94705282",
+  "source": "getro",
+  "board": "Blue Venture Fund",
+  "company": "Lumeris",
+  "title": "CX Strategy Director",
+  "locations": [
+   "United States",
+   "Remote"
+  ],
+  "url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/Remote-USA/CX-Strategy-Director_R0007078",
+  "posted": "2026-09-25",
+  "pay": [
+   "$133,200 - $180,900 per year (from job board)"
+  ],
+  "eligibility": [],
+  "excerpt": "",
   "discovery": true
  },
  {
@@ -1002,27 +1057,6 @@
   "pay": [],
   "eligibility": [],
   "excerpt": "ABOUT OPENLOOP\n\nOpenLoop was co-founded by CEO, Dr. Jon Lensing, and COO, Christian Williams, with the vision to bring care anywhere. Our telehealth support solutions are thoughtfully designed to streamline and simplify go-to-market care delivery for companies offering meaningful virtual support to patients across an expansive array of specialties, in all 50 states.\n\n\n\nWe are the digital health infrastructure powering modern medicine. Healthcare and non-healthcare brands use our white-label platform to launch, scale and run virtual and hybrid care without the operational complexity. We bring together one of the largest telehealth clinician networks in the country, nationwide payer coverage, integrated pharmacy and lab partners, EHR connectivity, 24/7 patient support and full revenue cycle management. Our partners put their brand on the front end, and everything behind it runs on us. We serve more than 3 million patients a year and power over 1 million visits a month.\n\n\n\n\nABOUT THE ROLE\n\nAs Director of AI Experience Design at OpenLoop Health, you'll lead design across everything we build: patient and client-facing experiences, our White-Label platform and Launchpad, AI agents and copilots, and the operational platforms our teams use every day.\n\nYou'll set a multi-year design vision, grow and lead the team, and own the system our products are built on. That system won't only guid",
-  "discovery": true
- },
- {
-  "id": "gt-98615286",
-  "source": "getro",
-  "board": "AlleyCorp",
-  "company": "Pearl Health",
-  "title": "Director, Clinical Performance",
-  "locations": [
-   "Remote",
-   "New York, NY, USA",
-   "Boston, MA, USA",
-   "Seattle, WA, USA"
-  ],
-  "url": "https://jobs.ashbyhq.com/pearlhealth/2ead26c9-a7ed-43e8-9e69-24913b7bf664",
-  "posted": "2026-10-31",
-  "pay": [
-   "$225,000 - $325,000 per year (from job board)"
-  ],
-  "eligibility": [],
-  "excerpt": "",
   "discovery": true
  },
  {
@@ -1115,7 +1149,7 @@
    "$165,000 - $219,000 per year (from job board)"
   ],
   "eligibility": [],
-  "excerpt": "ABOUT THE ROLE: \n Healthcare in the US costs too much. Every day, consumers spend more dollars at the counter for drugs they can't go without. Legacy PBMs profit from spread pricing and retained rebates, so they make more money when drugs cost more. Rightway runs a neutral, pass-through PBM, and we're building the products to prove that a PBM can lower what employers and members pay for medications year after year.\n We\u2019re working to bend the pharmacy cost curve\u2014and pricing is only part of the solution. The other part is changing how members choose and buy their medications. A member deciding between a brand drug and its biosimilar, choosing a pharmacy, or starting a GLP-1 makes a decision worth hundreds or thousands of dollars, usually with almost no information. When we design those moments well, the lowest-cost, clinically right option becomes the easiest one to choose.\n We're looking for a Director of Product Design who believes healthcare is too expensive and that the right insights and experiences can change that. You'll lead a team of designers, and own the member experience across Rightway's pharmacy and care navigation products for more than 1 million members. We'll measure your work by what members and clients save as well as by how members rate the experience. You'll also help transform how the team works with AI so that Rightway learns and ships faster than any PBM b",
+  "excerpt": "ABOUT THE ROLE: \n Healthcare in the US costs too much. Legacy PBMs profit from spread pricing and retained rebates while consumers pay more every day for the medications they need. Rightway is a neutral, pass-through PBM building products that lower medication costs for employers and members year after year.\n Lowering costs also means changing how members choose and buy medications. Decisions about brand drugs versus biosimilars, pharmacies, or GLP-1s can be worth hundreds or thousands of dollars, yet members often have little information. Thoughtful design can make the lowest-cost, clinically appropriate option the easiest one to choose.\n We\u2019re looking for someone who shares that belief. As Director of Product Design, you'll lead a design team and own the member experience across our pharmacy and care navigation products, serving more than 1 million members. Success is measured by member and client savings as well as member experience. You'll also help the team use AI to learn and ship faster than any PBM before us.\n You\u2019ll report to the Head of Product. This role can be based in our NYC office or remote.\n WHAT YOU\u2019LL DO: \n Define and deliver a multi-year vision for the pharmacy experience. Align executives around it and bring member insights into strategy, roadmaps, and how we communicate value to employers.\n Help members choose lower-cost, clinically appropriate options with",
   "discovery": true
  },
  {
@@ -1209,7 +1243,7 @@
   "posted": "",
   "pay": [],
   "eligibility": [],
-  "excerpt": "Head of CX AI and Knowledge, gTech Ads \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,686 jobs matched\n Software Engineer III, AI/ML GenAI\n Mountain View, CA, USA \n Gemini Customer Experience Sales Specialist, Google Cloud\n Hamburg, Germany ; Berlin, Germany ; +2 more ; +1 more \n Influencer Marketing Agency Manager (Mandarin, English)\n Shanghai, China ; Shenzhen, Guangdong Province, China \n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Staff Technical Lead Health Features, Backend, Data Infrastructure\n Bucharest, Romania \n Technical Program Manager II, Data Centers, Google Cloud\n Kirkland, WA, USA ; Addison, TX, USA ; +3 more ; +2 more \n Senior Staff Technical Leader, Google SecOps\n Sunnyvale, CA, USA \n Senior Engineering Analyst, Creator Spam and Abuse, YouTube Trust and Safety\n San Bruno"
+  "excerpt": "Head of CX AI and Knowledge, gTech Ads \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,658 jobs matched\n Software Engineer III, AI/ML GenAI\n Mountain View, CA, USA \n Gemini Customer Experience Sales Specialist, Google Cloud\n Hamburg, Germany ; Berlin, Germany ; +2 more ; +1 more \n Influencer Marketing Agency Manager (Mandarin, English)\n Shanghai, China ; Shenzhen, Guangdong Province, China \n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Staff Technical Lead Health Features, Backend, Data Infrastructure\n Bucharest, Romania \n Technical Program Manager II, Data Centers, Google Cloud\n Kirkland, WA, USA ; Addison, TX, USA ; +3 more ; +2 more \n Senior Staff Technical Leader, Google SecOps\n Sunnyvale, CA, USA \n Senior Engineering Analyst, Creator Spam and Abuse, YouTube Trust and Safety\n San Bruno"
  },
  {
   "id": "goog-117790295533200070",
@@ -1228,7 +1262,7 @@
   "posted": "",
   "pay": [],
   "eligibility": [],
-  "excerpt": "Partner Delivery Success Lead, CoE \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,686 jobs matched\n Software Engineer III, AI/ML GenAI\n Mountain View, CA, USA \n Gemini Customer Experience Sales Specialist, Google Cloud\n Hamburg, Germany ; Berlin, Germany ; +2 more ; +1 more \n Influencer Marketing Agency Manager (Mandarin, English)\n Shanghai, China ; Shenzhen, Guangdong Province, China \n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Staff Technical Lead Health Features, Backend, Data Infrastructure\n Bucharest, Romania \n Technical Program Manager II, Data Centers, Google Cloud\n Kirkland, WA, USA ; Addison, TX, USA ; +3 more ; +2 more \n Senior Staff Technical Leader, Google SecOps\n Sunnyvale, CA, USA \n Senior Engineering Analyst, Creator Spam and Abuse, YouTube Trust and Safety\n San Bruno, CA"
+  "excerpt": "Partner Delivery Success Lead, CoE \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,658 jobs matched\n Software Engineer III, AI/ML GenAI\n Mountain View, CA, USA \n Gemini Customer Experience Sales Specialist, Google Cloud\n Hamburg, Germany ; Berlin, Germany ; +2 more ; +1 more \n Influencer Marketing Agency Manager (Mandarin, English)\n Shanghai, China ; Shenzhen, Guangdong Province, China \n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Staff Technical Lead Health Features, Backend, Data Infrastructure\n Bucharest, Romania \n Technical Program Manager II, Data Centers, Google Cloud\n Kirkland, WA, USA ; Addison, TX, USA ; +3 more ; +2 more \n Senior Staff Technical Leader, Google SecOps\n Sunnyvale, CA, USA \n Senior Engineering Analyst, Creator Spam and Abuse, YouTube Trust and Safety\n San Bruno, CA"
  },
  {
   "id": "goog-125857790303314630",
@@ -1246,7 +1280,7 @@
   "posted": "",
   "pay": [],
   "eligibility": [],
-  "excerpt": "Senior Program and Operations Lead IV, Content PMO \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,686 jobs matched\n Software Engineer III, AI/ML GenAI\n Mountain View, CA, USA \n Gemini Customer Experience Sales Specialist, Google Cloud\n Hamburg, Germany ; Berlin, Germany ; +2 more ; +1 more \n Influencer Marketing Agency Manager (Mandarin, English)\n Shanghai, China ; Shenzhen, Guangdong Province, China \n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Staff Technical Lead Health Features, Backend, Data Infrastructure\n Bucharest, Romania \n Technical Program Manager II, Data Centers, Google Cloud\n Kirkland, WA, USA ; Addison, TX, USA ; +3 more ; +2 more \n Senior Staff Technical Leader, Google SecOps\n Sunnyvale, CA, USA \n Senior Engineering Analyst, Creator Spam and Abuse, YouTube Trust and Safet"
+  "excerpt": "Senior Program and Operations Lead IV, Content PMO \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,658 jobs matched\n Software Engineer III, AI/ML GenAI\n Mountain View, CA, USA \n Gemini Customer Experience Sales Specialist, Google Cloud\n Hamburg, Germany ; Berlin, Germany ; +2 more ; +1 more \n Influencer Marketing Agency Manager (Mandarin, English)\n Shanghai, China ; Shenzhen, Guangdong Province, China \n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Staff Technical Lead Health Features, Backend, Data Infrastructure\n Bucharest, Romania \n Technical Program Manager II, Data Centers, Google Cloud\n Kirkland, WA, USA ; Addison, TX, USA ; +3 more ; +2 more \n Senior Staff Technical Leader, Google SecOps\n Sunnyvale, CA, USA \n Senior Engineering Analyst, Creator Spam and Abuse, YouTube Trust and Safet"
  },
  {
   "id": "goog-110350978384831174",
@@ -1265,7 +1299,7 @@
   "posted": "",
   "pay": [],
   "eligibility": [],
-  "excerpt": "Technical Program Manager, Electrical Commissioning Lead \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,686 jobs matched\n Software Engineer III, AI/ML GenAI\n Mountain View, CA, USA \n Gemini Customer Experience Sales Specialist, Google Cloud\n Hamburg, Germany ; Berlin, Germany ; +2 more ; +1 more \n Influencer Marketing Agency Manager (Mandarin, English)\n Shanghai, China ; Shenzhen, Guangdong Province, China \n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Staff Technical Lead Health Features, Backend, Data Infrastructure\n Bucharest, Romania \n Technical Program Manager II, Data Centers, Google Cloud\n Kirkland, WA, USA ; Addison, TX, USA ; +3 more ; +2 more \n Senior Staff Technical Leader, Google SecOps\n Sunnyvale, CA, USA \n Senior Engineering Analyst, Creator Spam and Abuse, YouTube Trust and"
+  "excerpt": "Technical Program Manager, Electrical Commissioning Lead \u2014 Google Careers \n Careers Careers\n Skip navigation links \n home home \n Home \n Home \n work_outline work_outline \n Jobs \n Jobs \n noogler_hat noogler_hat \n Students \n Students \n google google \n How we work \n How we work \n handyman handyman \n How we hire \n How we hire \n person_outline person_outline \n Your career \n Your career \n help_outline \n Help link\n feedback Send feedback\n more_vert \n Help \n Send Feedback \n Sign in \n Careers Careers\n home Home \n work_outline Jobs \n expand_more \n noogler_hat Students \n expand_more \n google How we work \n expand_more \n handyman How we hire \n expand_more \n person_outline Your career \n expand_more \n job details\n arrow_back \n Back to jobs search \n Jobs search results\n 2,658 jobs matched\n Software Engineer III, AI/ML GenAI\n Mountain View, CA, USA \n Gemini Customer Experience Sales Specialist, Google Cloud\n Hamburg, Germany ; Berlin, Germany ; +2 more ; +1 more \n Influencer Marketing Agency Manager (Mandarin, English)\n Shanghai, China ; Shenzhen, Guangdong Province, China \n Data and AI Regional Execution Lead, Global Partner Practices\n London, UK ; Berlin, Germany ; +2 more ; +1 more \n Data Center Facilities Technician II, Electrical\n Monrovia, IN, USA \n Staff Technical Lead Health Features, Backend, Data Infrastructure\n Bucharest, Romania \n Technical Program Manager II, Data Centers, Google Cloud\n Kirkland, WA, USA ; Addison, TX, USA ; +3 more ; +2 more \n Senior Staff Technical Leader, Google SecOps\n Sunnyvale, CA, USA \n Senior Engineering Analyst, Creator Spam and Abuse, YouTube Trust and"
  },
  {
   "id": "gj-colorado-5562722",
@@ -3330,7 +3364,7 @@
   "url": "https://jobs.lever.co/ro/f9e7408a-b5c7-4afd-8fbd-30d8056df6c3",
   "posted": "2026-12-08",
   "pay": [
-   "The target base salary for this position ranges from $231,200 - $280,500, in addition to a competitive equity and benefits package (as applicable)"
+   "The target base salary for this position ranges from $245,700 - $300,000, in addition to a competitive equity and benefits package (as applicable)"
   ],
   "eligibility": [],
   "excerpt": "Ro is a direct-to-patient healthcare company with a mission of helping patients achieve their health goals by delivering the easiest, most effective care possible. Ro is the only company to offer nationwide telehealth, labs, and pharmacy services. This is enabled by Ro's vertically integrated platform that helps patients achieve their goals through a convenient, end-to-end healthcare experience spanning from diagnosis, to delivery of medication, to ongoing care. Since 2017, Ro has helped millions of patients in nearly every single county in the United States, including 99% of primary care deserts.\n Ro is consistently recognized as a top workplace in Health Care, in New York, and for Women and Parents\u2014earning more than 20 honors from Fortune, Great Place to Work, and PEOPLE since 2021. In 2026 alone, we ranked in the top 10 among medium workplaces in Health Care and for Women.\n As a Director of Clinical Product Strategy, you will help build the next generation of technology-enabled healthcare at Ro. You will bring together deep clinical expertise, product thinking, and a builder\u2019s mindset to identify problems worth solving and turn them into products and experiences that meaningfully improve how patients receive care and how providers deliver it.\n This is a role for a physician who has practiced medicine and understands firsthand where healthcare works (and where it does not) bu"
@@ -4274,6 +4308,28 @@
   "excerpt": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. \n At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company \u2013 we made history in 2021 by becoming a public benefit corporation (PBC), legally bound to balancing the interests of customers, employees, society, and investors. \n As a Work Anywhere company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment. \n Join us in transforming the life sciences industry , committed to making a positive impact on its customers, employees, and communities. \n The Role\n Veeva Systems helps organizations in the Consumer Packaged Goods (CPG), Food & Beverage, and Chemicals industries modernize quality management with Veeva QualityOne, our suite of cloud-based quality solutions. We are hiring a Director of Strategy, QualityOne, to accelerate our growth across global accounts in these industries.\n In this role, you will define and execute our commercial strategy, working closely with sales to develop opportunities, build executive relationships, and win strategic accounts. Yo"
  },
  {
+  "id": "ny-22827296",
+  "source": "naylor",
+  "board": "AMCP",
+  "company": "Denver Health",
+  "title": "Senior Director, Health Plan Utilization Management - Denver Health Medical Plan &#x28;Must Live in Colorado.  Weekly On Site Requirement&#x29;",
+  "locations": [
+   "Denver,  Colorado"
+  ],
+  "url": "https://careers.amcp.org/jobs/22827296/senior-director-health-plan-utilization-management-denver-health-medical-plan-x28-must-live-in-colorado-weekly-on-site-requirement-x29",
+  "posted": "2026-12-19",
+  "pay": [
+   "Shift Days (United States of America) Work Type Regular Salary $143,800.00 - $237,300"
+  ],
+  "eligibility": [
+   "Denver, Colorado, We are recruiting for a mission-driven Senior Director, Health Plan Utilization Management - Denver Health Medical Plan (Must Live in Colorado",
+   "Our Values Respect | Belonging | Accountability | Transparency Department Managed Care Administration * Must Live in Colorado * This is a hybrid role located in Denver, Colorado with a requirement of being in the office 3 days per week",
+   "* Must Live in Colorado * This is a hybrid role located in Denver, Colorado with a requirement of being in the office 3 days per week"
+  ],
+  "excerpt": "Denver, Colorado, We are recruiting for a mission-driven Senior Director, Health Plan Utilization Management - Denver Health Medical Plan (Must Live in Colorado. Weekly On Site Requirement) to join our team! We're with you for life\u2019s journey. At Denver Health, purpose isn\u2019t just something we believe in-it\u2019s something we live every day, for life\u2019s journey. Our Values Respect | Belonging | Accountability | Transparency Department Managed Care Administration * Must Live in Colorado * This is a hybrid role located in Denver, Colorado with a requirement of being in the office 3 days per week. Job Summary The Senior Director of Health Plan Utilization Management is a senior leader for the Denver Health Medical Plan (DHMP) with responsibility for providing strategic and operational leadership for all utilization management functions across the organization. This area has unique regulatory and contractual compliance requirements for each line of business. This role is responsible for ensuring clinically appropriate, cost-effective, and regulatory-compliant medical necessity determinations while supporting high-quality member outcomes and provider collaboration. The Senior Director partners closely with Operations, Network Management, Quality, Compliance, and Finance to align utilization management strategy with organizational goals. In this capacity, the Senior Director oversees multip",
+  "discovery": true
+ },
+ {
   "id": "ny-22808846",
   "source": "naylor",
   "board": "AHA Health Career Center",
@@ -4289,25 +4345,6 @@
   "eligibility": [],
   "excerpt": "Albuquerque, New Mexico, Location Address: 9521 San Mateo NE\nAlbuquerque, NM 87113-2237\n Summary: The Director of Provider Network Servicing and Value-Based Payments is a senior leadership role responsible for the strategic oversight, performance, and integration of provider servicing operations and value-based payment (VBP) programs across all lines of business. This role ensures a high-performance provider network by driving operational excellence in provider engagement, issue resolution, and education, while advancing the transition to value-based care through effective program design, implementation, and performance management. The position partners closely with Provider Contracting, Medical Economics, Clinical Operations, and Finance to optimize total cost of care, improve quality outcomes, and strengthen provider relationships. Work Arrangement * Remote: Open to applicants in the United States, excluding IL, ND, NY, WA, and WY. * Hybrid (Strongly Preferred): For individuals within 60 miles of Albuquerque, in-office presence is required Tuesday through Thursday. Job Description: Responsibilities * Lead all aspects of provider servicing operations, including issue resolution, provider education, and ongoing relationship management. * Serve as the escalation point for complex provider issues, ensuring timely resolution and root-cause remediation. * Establish standardized ser",
   "discovery": true
- },
- {
-  "id": "or-bsca-20262364",
-  "source": "oracle",
-  "company": "Blue Shield of California",
-  "title": "Director, Clinical Quality - HEDIS",
-  "locations": [
-   "Oakland, CA, United States",
-   "Long Beach, CA, United States",
-   "Rancho Cordova, CA, United States",
-   "Woodland Hills, CA, United States",
-   "(remote: per posting)"
-  ],
-  "workplace": "",
-  "url": "https://ecge.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/20262364",
-  "posted": "2026-11-13",
-  "pay": [],
-  "eligibility": [],
-  "excerpt": "Your Role \n The Clinical Quality [Commercial Populations] team is accountable for the organization\u2019s quality ratings, preventive and primary care outcomes for Blue Shield of California\u2019s Commercial members, and financial risks associated with quality performance. The Director, Clinical Quality will report to the Senior Director, Clinical Quality. In this role you will be accountable for provider network quality performance within the capitated (HMO), fee-for-service (PPO), self-funded and specialty care networks. This includes accountability for designing and executing strategic roadmaps to achieve quality and financial targets, as well as managing a cross-functional, statewide team.\u202f\n Our leadership model is about developing great leaders at all levels and creating opportunities for our people to grow \u2013 personally, professionally, and financially. We are looking for leaders that are energized by creative and critical thinking, building and sustaining high-performing teams, getting results the right way, and fostering continuous learning.\n This person is required to live within 50 miles of the Oakland, Rancho Cordova, Woodland Hills or Long Beach office locations. \n Your Work \n In this role, you will: \n Design, implement, and sustain enterprise quality programs aligned with the Quality Roadmap and Work Plan with specific accountability to drive quality outcomes performance with"
  },
  {
   "id": "pl-mgma-4729338",
@@ -4394,23 +4431,6 @@
   "excerpt": "Quality Management Director - Remote CA Job Details | Gainwell Technologies LLC \n By continuing to use and navigate this website, you are agreeing to the use of cookies.\n Accept \n Close \n Skip to main content \n About \n Featured Jobs \n Business Operations \n Corporate Functions \n India Jobs \n Interns/Early Career \n Medical Professionals \n Product Development \n Sales & Sales Support \n Technical Applications \n Veteran Opportunities \n View All Jobs \n Join Talent Network \n Careers Home \n Search by Keyword \n Search by Location \n Search by Postal Code \n Search by Location \n Search by Postal Code\n Distance\n 2 mi \n 5 mi \n 10 mi \n 30 mi \n 50 mi \n Search by Postal Code \n Search by Location \n Clear \n About \n Featured Jobs \n Business Operations \n Corporate Functions \n India Jobs \n Interns/Early Career \n Medical Professionals \n Product Development \n Sales & Sales Support \n Technical Applications \n Veteran Opportunities \n View All Jobs \n Join Talent Network \n Careers Home \n View Profile \n Search by Keyword \n Search by Location \n Search by Postal Code \n Search by Location \n Search by Postal Code\n Distance\n 2 mi \n 5 mi \n 10 mi \n 30 mi \n 50 mi \n Search by Postal Code \n Search by Location \n Show More Options \n Loading... \n City\n All \n State\n All \n Category\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n \u00d7 \n Select how often (in days) to receive an alert: \n Apply Now"
  },
  {
-  "id": "sf-gainwell-1447311500",
-  "source": "successfactors",
-  "company": "Gainwell Technologies",
-  "title": "Senior Director, Product Development",
-  "locations": [
-   "Any city, VA, US, 99999",
-   "Remote/virtual (Virtual (Exception only))"
-  ],
-  "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Director%2C-Product-Development-VA-99999/1447311500/",
-  "posted": "2026-12-05",
-  "pay": [
-   "The pay range for this position is $137,100.00 - $195,800"
-  ],
-  "eligibility": [],
-  "excerpt": "Senior Director, Product Development Job Details | Gainwell Technologies LLC \n By continuing to use and navigate this website, you are agreeing to the use of cookies.\n Accept \n Close \n Skip to main content \n About \n Featured Jobs \n Business Operations \n Corporate Functions \n India Jobs \n Interns/Early Career \n Medical Professionals \n Product Development \n Sales & Sales Support \n Technical Applications \n Veteran Opportunities \n View All Jobs \n Join Talent Network \n Careers Home \n Search by Keyword \n Search by Location \n Search by Postal Code \n Search by Location \n Search by Postal Code\n Distance\n 2 mi \n 5 mi \n 10 mi \n 30 mi \n 50 mi \n Search by Postal Code \n Search by Location \n Clear \n About \n Featured Jobs \n Business Operations \n Corporate Functions \n India Jobs \n Interns/Early Career \n Medical Professionals \n Product Development \n Sales & Sales Support \n Technical Applications \n Veteran Opportunities \n View All Jobs \n Join Talent Network \n Careers Home \n View Profile \n Search by Keyword \n Search by Location \n Search by Postal Code \n Search by Location \n Search by Postal Code\n Distance\n 2 mi \n 5 mi \n 10 mi \n 30 mi \n 50 mi \n Search by Postal Code \n Search by Location \n Show More Options \n Loading... \n City\n All \n State\n All \n Category\n All \n Clear \n Select how often (in days) to receive an alert: \n Create Alert \n \u00d7 \n Select how often (in days) to receive an alert: \n Apply Now \u00bb "
- },
- {
   "id": "sf-gainwell-1458047600",
   "source": "successfactors",
   "company": "Gainwell Technologies",
@@ -4442,7 +4462,7 @@
   "posted": "2026-12-10",
   "pay": [],
   "eligibility": [],
-  "excerpt": "Sys VP Clinical Informatics Care Transformation at CommonSpirit Health \n Skip to main content \n Alert: Our Applicant Tracking System is temporarily down. Please save jobs or sign up for job alerts and we hope to be back up soon for you to apply! \n Talent Network \n Team Members \n Saved Jobs \n Log In \n Go to homepage \n View CHI Jobs \n View Dignity Health Jobs \n View Virginia Mason Franciscan Health Jobs \n Menu \n Mission, Vision & Values \n Working Here \n About Us \n Pathways Into Healthcare \n Diversity & Inclusion \n Events \n Executives \n FAQs \n Military \n News & Stories \n Nursing \n Nurse Residency \n Providers \n Total Rewards \n Our Locations \n Our Opportunities \n Administrative Fellowship \n Corporate \n Home Health & Hospice \n Imaging \n Information Technology \n Lab Sciences \n Nursing \n Advanced Practice \n Cath Lab Nursing \n Emergency Nursing \n Home Health & Hospice \n ICU Nurse \n Labor and Delivery Nursing \n New Grad Nursing \n Nursing Leadership \n Staff Nurse \n Surgical Services Nursing \n Travel Nursing \n All Nursing Opportunities \n Pharmacy \n Providers \n Therapy \n Talent Network \n Team Members \n Saved Jobs \n Log In \n Welcome to CommonSpirit Careers \n The power of humankindness works here\n Search Jobs \n Keyword Search \n Location \n Search radius \n Radius \n 5 miles \n 15 miles \n 25 miles \n 35 miles \n 50 miles \n Search \n Sys VP Clinical Informatics Care Transformation\n Dignity Health\n Chi"
+  "excerpt": "Sys VP Clinical Informatics Care Transformation at CommonSpirit Health \n Skip to main content \n Alert: Our Applicant Tracking System is temporarily down. Please save jobs or sign up for job alerts and we hope to be back up soon for you to apply! \n--> \n Talent Network \n Team Members \n Saved Jobs \n Log In \n Go to homepage \n View CHI Jobs \n View Dignity Health Jobs \n View Virginia Mason Franciscan Health Jobs \n Menu \n Mission, Vision & Values \n Working Here \n About Us \n Pathways Into Healthcare \n Diversity & Inclusion \n Events \n Executives \n FAQs \n Military \n News & Stories \n Nursing \n Nurse Residency \n Providers \n Total Rewards \n Our Locations \n Our Opportunities \n Administrative Fellowship \n Corporate \n Home Health & Hospice \n Imaging \n Information Technology \n Lab Sciences \n Nursing \n Advanced Practice \n Cath Lab Nursing \n Emergency Nursing \n Home Health & Hospice \n ICU Nurse \n Labor and Delivery Nursing \n New Grad Nursing \n Nursing Leadership \n Staff Nurse \n Surgical Services Nursing \n Travel Nursing \n All Nursing Opportunities \n Pharmacy \n Providers \n Therapy \n Talent Network \n Team Members \n Saved Jobs \n Log In \n Welcome to CommonSpirit Careers \n The power of humankindness works here\n Search Jobs \n Keyword Search \n Location \n Search radius \n Radius \n 5 miles \n 15 miles \n 25 miles \n 35 miles \n 50 miles \n Search \n Sys VP Clinical Informatics Care Transformation\n Dignity Health"
  },
  {
   "id": "tb-kp-104210092720",
@@ -4489,31 +4509,9 @@
   "pay": [],
   "eligibility": [
    "This is a flexible role and open to candidates residing in the following KP authorized states to include CA, WA, OR, CO, GA, MD, DC, and VA",
-   "Oakland, California, Portland, Oregon, Honolulu, Hawaii, Atlanta, Georgia, Pasadena, California, Denver, Colorado, Hyattsville, Maryland, Renton, Washington, Flexible, Full-time, Day",
-   "Renton, Washington, Oakland, California, Portland, Oregon, Honolulu, Hawaii, Atlanta, Georgia, Pasadena, California, Denver, Colorado, Hyattsville, Maryland, Flexible, Full-time, Day"
+   "Oakland, California, Portland, Oregon, Honolulu, Hawaii, Atlanta, Georgia, Pasadena, California, Denver, Colorado, Hyattsville, Maryland, Renton, Washington, Flexible, Full-time, Day"
   ],
   "excerpt": "Senior Director, National Health Plan Enablement and Integration at Kaiser Permanente \n Skip to main content \n --> \n --> \n Our careers website is undergoing maintenance. During this time, you may be unable to apply for open positions and complete pending submissions. We apologize for any inconvenience and appreciate your patience.\n--> \nMenu \n Close \n Who We Are \n Mission & History \n Our Difference \n Locations \n Innovation \n Stories & Resources \n Life & Culture \n Accessibility Support \n Benefits \n Career Growth \n Inclusion and Belonging \n Military \n Our Community \n Career Areas \n Clinical Careers \n All Clinical Careers \n Care at Home \n Mental Health \n Nursing Careers \n Nurse Management Careers \n Pharmacy Careers \n Rehab Services \n Early Careers \n Early Careers \n Nurse Residency \n Internships \n Business Careers \n All Business Careers \n Sales & Marketing \n IT Careers \n All IT Careers \n Digital Careers \n Exec & Leaders \n Physicians & Dentists \n Contingent Careers \n Our Hiring Process \n Accommodations \n FAQs \n Hiring Process Overview \n Pre-Hire Assessments \n Searching Jobs & Submitting Interest \n Talent Network \n Job Search Job Search \n Search by Keyword \n Search by Location \n Radius \n Radius \n 5 miles \n 15 miles \n 25 miles \n 35 miles \n 50 miles \n Search Jobs \n My Profile \n Saved Jobs \n (0) \n Employee Job Search \n campaign-Day company_name-Strategy-Consulting hours_per_week-40 indus"
- },
- {
-  "id": "tb-kp-98768964080",
-  "source": "talentbrew-kp",
-  "company": "Kaiser Permanente",
-  "title": "VP, Advanced Analytics, Risk Adjustment",
-  "locations": [
-   "Oakland, CA, Flexible, Regular, Full-time, Day shift, 40 hours",
-   "Oakland, CA",
-   "Atlanta, Georgia",
-   "Denver, Colorado",
-   "Pasadena, California",
-   "Portland, Oregon",
-   "Seattle, Washington",
-   "Washington, D.C"
-  ],
-  "url": "https://www.kaiserpermanentejobs.org/job/oakland/vp-advanced-analytics-risk-adjustment/641/98768964080",
-  "posted": "2026-08-05",
-  "pay": [],
-  "eligibility": [],
-  "excerpt": "VP, Advanced Analytics, Risk Adjustment at Kaiser Permanente \n Skip to main content \n --> \n --> \n Our careers website is undergoing maintenance. During this time, you may be unable to apply for open positions and complete pending submissions. We apologize for any inconvenience and appreciate your patience.\n--> \nMenu \n Close \n Who We Are \n Mission & History \n Our Difference \n Locations \n Innovation \n Stories & Resources \n Life & Culture \n Accessibility Support \n Benefits \n Career Growth \n Inclusion and Belonging \n Military \n Our Community \n Career Areas \n Clinical Careers \n All Clinical Careers \n Care at Home \n Mental Health \n Nursing Careers \n Nurse Management Careers \n Pharmacy Careers \n Rehab Services \n Early Careers \n Early Careers \n Nurse Residency \n Internships \n Business Careers \n All Business Careers \n Sales & Marketing \n IT Careers \n All IT Careers \n Digital Careers \n Exec & Leaders \n Physicians & Dentists \n Contingent Careers \n Our Hiring Process \n Accommodations \n FAQs \n Hiring Process Overview \n Pre-Hire Assessments \n Searching Jobs & Submitting Interest \n Talent Network \n Job Search Job Search \n Search by Keyword \n Search by Location \n Radius \n Radius \n 5 miles \n 15 miles \n 25 miles \n 35 miles \n 50 miles \n Search Jobs \n My Profile \n Saved Jobs \n (0) \n Employee Job Search \n campaign-Day hours_per_week-40 industry-NUE-Executives|NUE|Non-Union-Employee job_level-Execut"
  },
  {
   "id": "tb-mol-104648297504",
@@ -4533,7 +4531,7 @@
   "eligibility": [
    "Director, Behavioral Health \u2013 MO Special Programs Coordinator (Remote in MO) at Molina Healthcare",
    "Director, Behavioral Health \u2013 MO Special Programs Coordinator (Remote in MO)",
-   "Senior Specialist, Health Plan Provider Engagement (Remote in NM)"
+   "This position will offer remote work flexibility but the selected candidate must reside in Missouri"
   ],
   "excerpt": "Director, Behavioral Health \u2013 MO Special Programs Coordinator (Remote in MO) at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Business Development & Strategy \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Marketing & Communications \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Connecticut \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Missouri \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Utah \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Altamonte Springs \n Ann Arbor \n Arlington \n Arlington Heights \n Ashland \n Ashtabula \n Ashville \n Athens \n Atlantic \n Aurora \n Baraboo \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Belleville \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Bridgeport \n Brookfield \n Brown Deer \n Buckeye \n "
  },
@@ -4680,7 +4678,7 @@
   "eligibility": [
    "Director, Healthcare Services (Remote in MO) at Molina Healthcare",
    "Director, Healthcare Services (Remote in MO)",
-   "Senior Specialist, Health Plan Provider Engagement (Remote in NM)"
+   "This position will offer remote work flexibility but the selected candidate must reside in Missouri"
   ],
   "excerpt": "Director, Healthcare Services (Remote in MO) at Molina Healthcare \n Skip to main content \n Corporate Site \n Applicant Login \n Employee Job Search \n CAREERS \n Work With Us \n Grow With Us \n Benefits & Rewards \n Hiring Events \n Corporate Site \n Applicant Login \n Employee Job Search \n Search Jobs \n Search \n Keyword \n Category \n Select \n Business Development & Strategy \n Clinical \n Contact Center \n Contingent \n Cross-Enterprise Roles \n Finance & Accounting \n Government Affairs, Policy & Contracts \n Growth & Community Engagement \n Human Resources \n Information Technology \n Legal, Risk, & Compliance \n Marketing & Communications \n Medical \n Network \n Operations \n Pharmacy \n Quality & Risk Adjustment \n Sales \n State \n Select \n Arizona \n California \n Connecticut \n Florida \n Idaho \n Illinois \n Iowa \n Kentucky \n Massachusetts \n Michigan \n Missouri \n Nebraska \n Nevada \n New Mexico \n New York \n Ohio \n South Carolina \n Texas \n Utah \n Washington \n Wisconsin \n City \n Select \n Adams \n Akron \n Albuquerque \n Altamonte Springs \n Ann Arbor \n Arlington \n Arlington Heights \n Ashland \n Ashtabula \n Ashville \n Athens \n Atlantic \n Aurora \n Baraboo \n Barron \n Bartonville \n Bartow \n Batavia \n Battle Mountain \n Belleville \n Bellevue \n Beloit \n Belvidere \n Bloomington \n Boise \n Bonita Springs \n Boston \n Bothell \n Bowling Green \n Bridgeport \n Brookfield \n Brown Deer \n Buckeye \n Bucyrus \n Buffalo \n Bunnell \n By"
  },
@@ -4916,6 +4914,23 @@
   "excerpt": "e will possess strong analytic skills, strategic thinking, project management experience, ability to communicate with technical and non-technical audiences (both oral and written); deep and broad knowledge of health care data, policy, and markets; passion for health care transformation; and excellent judgment. The successful candidate will manage high-profile partnerships with prominent researchers at leading universities; analyze large administrative, claims, and clinical datasets; and collaborate with data scientists, economists, and other research analysts across the Enterprise to advance and facilitate academic partner-led research. \n You'll enjoy the flexibility to work remotely * from anywhere within the U.S. as you take on some tough challenges. For all hires in the Minneapolis or Washington, D.C. area, you will be required to work in the office a minimum of four days per week. \n Primary Responsibilities: \n Managing UHG's partnerships with prominent researchers at leading universities, with responsibility for collaborating on all aspects of research studies, from conceptualization to reviewing analytic results to publishing, and for managing the operational and strategic direction of UHG's partnerships including enabling data access and facilitating proposal reviews and research agreements, while serving as a key UHG representative in shaping the long-term research agenda with key external partners \n Serving as a trusted partner for academic partners through a deep und"
  },
  {
+  "id": "uhg-104777456384",
+  "source": "uhg",
+  "company": "UnitedHealth Group / Optum",
+  "title": "Director, CORE Product - Remote",
+  "locations": [
+   "Eden Prairie, Minnesota",
+   "Remote"
+  ],
+  "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/director-core-product-remote/34088/104777456384",
+  "posted": "2026-12-18",
+  "pay": [
+   " The salary for this role will range from $134,600 - $230,800 annually based on full-time employment"
+  ],
+  "eligibility": [],
+  "excerpt": " translating business requirements into actionable technical solutions. \n The Director will partner with engineering, analytics, product owners, and business stakeholders to deliver scalable reporting and analytics capabilities that align with organizational objectives. \n The ideal candidate brings technical product management experience, analytical capabilities, and the ability to manage competing priorities across complex enterprise environments. This individual will be responsible for coordinating product delivery, influencing technical and business decisions, and supporting continuous improvement through Agile development practices. \n You'll enjoy the flexibility to work remotely * from anywhere within the U.S. as you take on some tough challenges. For all hires in the Minneapolis or Washington, D.C. area, you will be required to work in the office a minimum of four days per week. \n Primary Responsibilities:\u00c2 \n Product Strategy & Roadmap Management \n Lead technical product management activities for CORE, ensuring product capabilities align with business priorities and customer reporting needs \n Develop, maintain, and communicate the product roadmap, including strategic initiatives, enhancements, technical dependencies, and delivery milestones \n Translate business requirements into detailed product specifications, user stories, and acceptance criteria \n Own and prioritize the product backlog based on business value, technical feasibility, available capacity, and delivery c"
+ },
+ {
   "id": "uhg-104698071920",
   "source": "uhg",
   "company": "UnitedHealth Group / Optum",
@@ -5084,23 +5099,6 @@
   ],
   "eligibility": [],
   "excerpt": "rowth. Ready to help us deliver results that improve lives? Join us in making healthcare work better for everyone through people-led, responsible AI while Caring. Connecting. Growing together. \n The Product Director will lead a portfolio of ancillary products supporting our Risk Adjustment business. This role will have end-to-end accountability for product strategy, roadmap development, capital planning, execution, go-to-market strategy, and client engagement. The leader will partner closely with technology, operations, and market-facing teams and leverage AI and emerging technologies to improve product capabilities and ways of working. \n You'll enjoy the flexibility to work remotely * from anywhere within the U.S. as you take on some tough challenges. For all hires in the Minneapolis or Washington, D.C. area, you will be required to work in the office a minimum of four days per week. \n Primary Responsibilities: \n Own the end-to-end product strategy, vision, roadmap, and execution for a portfolio of ancillary products supporting the Risk Adjustment business \n Develop and manage the product roadmap and capital execution plan, prioritizing investments and translating strategic opportunities into executable initiatives \n Partner with technology and operations leaders to drive product development, delivery, and operational execution \n Collaborate with market-facing teams and clients to understand needs, inform priorities, support client conversations, and shape go-to-market strat"
- },
- {
-  "id": "uhg-104642243936",
-  "source": "uhg",
-  "company": "UnitedHealth Group / Optum",
-  "title": "Product Director, Contact Center & Service Solutions - Remote",
-  "locations": [
-   "Eden Prairie, Minnesota",
-   "Remote"
-  ],
-  "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/product-director-contact-center-and-service-solutions-remote/34088/104642243936",
-  "posted": "2026-12-15",
-  "pay": [
-   " The salary for this role will range from $134,600 - $230,800 annually based on full-time employment"
-  ],
-  "eligibility": [],
-  "excerpt": "move between voice, chat, self-service, and live support without losing context, while giving advocates the tools and information to resolve more needs on the first contact. \n The Director will lead and develop a team of product managers and product owners and partner with Business, Operations, and Technology to improve the service experience. The portfolio includes omnichannel engagement, intelligent routing and callbacks, advocate desktop and CRM, member advocacy and provider service, case and escalation management, knowledge management, conversational AI and self-service, interaction intelligence, and service quality and compliance.\\ \n You'll enjoy the flexibility to work remotely * from anywhere within the U.S. as you take on some tough challenges. For all hires in the Minneapolis or Washington, D.C. area, you will be required to work in the office a minimum of four days per week. \n Primary Responsibilities: \n Own UMR's one- to three-year roadmap. Align with enterprise contact center transformation strategy, platform direction, architecture standards, and migration plans. Prioritize UMR's member, provider, and client needs, deciding where to reuse enterprise capabilities, influence shared priorities, or pursue UMR-specific solutions \n Lead and develop the product team. Clarify product ownership, coach product managers and product owners, and use the UMR Product Model and Aha! to connect discovery, priorities, releases, and outcomes \n Lead product discovery, delivery, and "
  },
  {
   "id": "uhg-104701304192",
@@ -5552,6 +5550,22 @@
   "excerpt": "About the Role \n As Head of Product \u2013 Public Sector, you will set the strategy for Gravity\u2019s public sector portfolio and build and lead the product team that delivers it. Your initial focus will be U.S. state health agencies, Medicaid programs, and public health departments. You will also evaluate where Gravity\u2019s healthcare data and AI capabilities can serve federal agencies.\n You will decide which agency problems to solve, where to invest, and how to turn an initial deployment into a product that other agencies can adopt. You will be accountable for the quality of those decisions, the development of your team, and the outcomes agencies achieve in production.\n A Day in the Life \n Product and market strategy. Set a multi-year product vision and translate it into an annual investment plan. Prioritize agency segments and use cases based on mission impact, market opportunity, procurement feasibility, and Gravity\u2019s ability to deliver. Make explicit decisions about what to build, where to partner, and when to stop investing.\n Team leadership and development. Build, lead, and coach a team of product managers with clear ownership of products and customer outcomes. Hire for gaps in public sector expertise and product craft. Give product managers the authority to make decisions, coach them through difficult trade-offs, and develop future product leaders.\n Portfolio execution. Allocate pe"
  },
  {
+  "id": "wd-aah-R290032",
+  "source": "workday-aah",
+  "board": "aah",
+  "company": "Advocate Health",
+  "title": "Real World Data & Evidence Program Delivery & Operations Director, National Center for Clinical Trials (NCCT)",
+  "locations": [
+   "Remote"
+  ],
+  "workplace": "",
+  "url": "https://aah.wd115.myworkdayjobs.com/External/job/Remote/Real-World-Data---Evidence-Program-Delivery---Operations-Director--National-Center-for-Clinical-Trials--NCCT-_R290032",
+  "posted": "2026-11-24",
+  "pay": [],
+  "eligibility": [],
+  "excerpt": "Department: \n10010 NCCT (National Center for Clinical Trials) - Administration \n Status: \nFull time \n Benefits Eligible: \nYes \n Hou rs Per Week: \n40 \n Schedule Details/Additional Information: \n Remote\n Pay Range: \n$68.20 - $102.30 \n Job Description: \n Leads proposal-to-closeout delivery and operational management of industry-sponsored real-world data and evidence programs. Translates sponsor opportunities into executable scopes, timelines, resource plans, budgets, governance, and delivery assumptions; orchestrates scientific, methodological, Informatics, clinical, PMO/Study Delivery, Finance, Legal, Regulatory, and other enterprise partners; and maintains alignment among sponsor expectations, contracted scope, scientific quality, timeline, and financial performance. Applies delivery insights and lessons learned to strengthen reusable practices as the RWD&E portfolio grows.\n Major Responsibilities:\n Designs and directs the work of assigned areas of responsibility through matrix leadership. Sets delivery objectives aligned with organizational strategy, coaches project and program management resources, and promotes accountability and continuous improvement.\n Develops and validates program budgets and financial assumptions and controls delivery within approved scope and budget objectives.\n Responsible for understanding and adhering to the organization\u2019s Code of Ethical Conduct and "
+ },
+ {
   "id": "wd-alignmenthealthcare-R2436",
   "source": "workday-alignmenthealthcare",
   "board": "alignmenthealthcare",
@@ -5699,43 +5713,6 @@
   "excerpt": "Alignment Health is breaking the mold in conventional health care, committed to serving seniors and those who need it most: the chronically ill and frail. It takes an entire team of passionate and caring people, united in our mission to put the senior first. We have built a team of talented and experienced people who are passionate about transforming the lives of the seniors we serve. In this fast-growing company, you will find ample room for growth and innovation alongside the Alignment Health community. Working at Alignment Health provides an opportunity to do work that really matters, not only changing lives but saving them. Together. \nThe Vice President, Payment Integrity serves as the senior executive accountable for Alignment Health's enterprise Payment Integrity function and its contribution to payment accuracy, affordability, and medical cost performance. This leader will develop and lead execution of the Payment Integrity strategy, build and scale a high-performing organization, and establish the optimal mix of internal capabilities, technology, and strategic vendor partnerships across prepay and postpay programs. \nAlignment's Payment Integrity program currently combines a small internal team with a large vendor footprint. The VP will provide executive leadership over the evolution of the Payment Integrity ecosystem, recommending build, buy, consolidate, insource, and "
  },
  {
-  "id": "wd-irhythmtech-JR1774",
-  "source": "workday-irhythmtech",
-  "board": "irhythmtech",
-  "company": "iRhythm",
-  "title": "Director, AI Platform & Transformation",
-  "locations": [
-   "Remote - US",
-   "(description says remote anywhere in the US)"
-  ],
-  "workplace": "Fully Remote",
-  "url": "https://irhythmtech.wd5.myworkdayjobs.com/iRhythm/job/Remote---US/Director--AI-Platform---Transformation_JR1774",
-  "posted": "2026-09-17",
-  "pay": [
-   "$218,000.00 - $284,000"
-  ],
-  "eligibility": [],
-  "excerpt": "Career-defining. Life-changing. \n At iRhythm, you\u2019ll have the opportunity to grow your skills and your career while impacting the lives of people around the world. iRhythm is shaping a future where everyone, everywhere can access the best possible cardiac health solutions. Every day, we collaborate, create, and constantly reimagine what\u2019s possible. We think big and move fast, driven by our commitment to put patients first and improve lives. We need builders like you. Curious and innovative problem solvers looking for the chance to meaningfully shape the future of cardiac health, our company, and your career\n About This Role: \n iRhythm is creating a healthier future through innovative cardiac care. Our Data, Analytics & AI organization is building governed platforms, data products, and intelligent workflows that help our teams make better decisions and deliver more value.\n The Director, AI Platform & Transformation will lead iRhythm\u2019s enterprise AI strategy across platform, technology, business transformation, and adoption. This role will move AI from experimentation into secure, scalable, measurable production use.\n You will combine executive leadership with hands-on technical depth, partnering with business leaders, Data and Engineering, IT, Security, Privacy, Legal, Compliance, Quality, and Finance.\n What You Will Be Doing \n Define the AI platform and transformation roadmap, "
- },
- {
-  "id": "wd-lumeris-R0007078",
-  "source": "workday-lumeris",
-  "board": "lumeris",
-  "company": "Lumeris",
-  "title": "CX Strategy Director",
-  "locations": [
-   "Remote, USA"
-  ],
-  "workplace": "",
-  "url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/Remote-USA/CX-Strategy-Director_R0007078",
-  "posted": "2026-12-03",
-  "pay": [
-   "$133,200.00-$180,900"
-  ],
-  "eligibility": [],
-  "excerpt": "Your Future is our Future \n At Lumeris, we believe that our greatest achievements are made possible by the talent and commitment of our team members. That's why we are actively seeking talented and collaborative individuals who are passionate about making a difference in the healthcare industry. Join us today as we strive to create a system of care that every doctor wants for their own family and become part of a community that values its people and empowers you to make an impact.\n We're excited to consider every qualified candidate authorized to work in the United States, although we are unable to sponsor visas for this role at this time.\n Position: \nCX Strategy Director \n Position Summary: \nThe CX Strategy Director is the principal architect of our member journey, responsible for how member interactions are mapped, orchestrated, and optimized across all products and touchpoints. Reporting directly to the Vice President, Marketing and Experience, this role owns our end-to-end journey management practice, establishing the standard enterprise-wide framework for how we build, manage, and track member pathways. Operating at the intersection of high-level strategic systems thinking and hands-on operational execution, this leader acts as a central operational partner to cross-functional teams (including Quality, Care Management, Network, Provider Engagement, Clinical, and Technology"
- },
- {
   "id": "wd-modmed-R5333",
   "source": "workday-modmed",
   "board": "modmed",
@@ -5787,6 +5764,57 @@
   ],
   "eligibility": [],
   "excerpt": "Surescripts serves the nation through simpler, trusted health intelligence sharing, in order to increase patient safety, lower costs and ensure quality care . We deliver insights at critical points of care for better decisions \u2014 from streamlining prior authorizations to delivering comprehensive medication histories to facilitating messages between providers.\n Job Summary \n The VP Business Technology & Customer Operations leads Business Technology: the internal technology platforms that run the company and the customer-facing teams that take Surescripts solutions from sale to sustained use. The role owns strategy, planning, and budgets for Corporate Systems, Business Applications, Solution Engineering, Implementation Engineering, and Customer Support, and leads them as one organization so that a customer problem in support can be traced back through implementation to what was promised in pre-sales.\n This role partners with every corporate function and the CIO on technology strategy, sourcing, and investment governance, and with Sales, Product, and Account Management on a seamless customer experience from pre-sale through go-live and ongoing support. A central mandate is operational efficiency through automation and artificial intelligence (AI): enabling the whole organization to use AI in everyday work, embedding AI capabilities in business applications and customer operations, "
+ },
+ {
+  "id": "wd-tegria-JR1580",
+  "source": "workday-tegria",
+  "board": "tegria",
+  "company": "Tegria",
+  "title": "Managing Director, Application Managed Services",
+  "locations": [],
+  "workplace": "Hybrid",
+  "url": "https://tegria.wd12.myworkdayjobs.com/EXT/job/Managed-Services-Managing-Director_JR1580",
+  "posted": "2026-12-18",
+  "pay": [
+   "$200,000 - $260,000"
+  ],
+  "eligibility": [],
+  "excerpt": "As a Managing Director, Application Managed Services, your work at Tegria will focus on leading our packaged application support business, including Epic and MEDITECH offerings that help health systems run and support their core applications.\n You'll lead the strategy, delivery, and growth of the service line, overseeing the teams who keep client environments running day to day and defining how we scope, package, and price our services. You'll partner with Sales, Finance, and Operations on new engagements and renewals, and you'll be accountable for service quality, margin, and utilization. You will lead capable directors with EHR-specific expertise and manage existing managed services accounts and delivery.\n We're looking for someone who has built or led managed services or application support businesses in healthcare IT. You don't need an Epic or MEDITECH employee badge in your past. You do need strong leadership instincts and the credibility to talk with health system executives about service levels, staffing models, and outcomes. Experience in both managed capacity and SLA-based models is ideal.\nTHE ROLE YOU PLAY\n An effective Managing Director, Application Managed Services will help the organization on a whole achieve success through:\n Living our Tegria values: Respect Every Person, Act with Integrity, Strive for Better, Embrace Change, Deliver as a Team.\n Develop and execu"
+ },
+ {
+  "id": "wd-tegria-JR1579",
+  "source": "workday-tegria",
+  "board": "tegria",
+  "company": "Tegria",
+  "title": "Managing Director, Implementation Strategy & Leadership",
+  "locations": [],
+  "workplace": "Hybrid",
+  "url": "https://tegria.wd12.myworkdayjobs.com/EXT/job/Implementation-Managing-Director_JR1579-1",
+  "posted": "2026-12-18",
+  "pay": [
+   "$200,000 - $260,000"
+  ],
+  "eligibility": [],
+  "excerpt": "As a Managing Director, Implementation Strategy & Leadership, your work at Tegria will focus on leading our Epic and MEDITECH implementation practice, setting the strategy for the service line and guiding our largest, most complex engagements from solution design through delivery.\n Within EHR Consulting, you'll lead through Directors and Managers to deliver consistent, high-quality outcomes for health systems. You'll shape how we design and scale our implementation offerings, build delivery leads who can operate as strategic advisors, and step in as the senior escalation point when engagements get complicated. You'll partner with Sales, Finance, and Marketing on proposals, pricing, and positioning, and you'll own the service line's financial performance, including revenue, margin, and utilization, so growth stays profitable and sustainable.\n We're looking for someone who has led large-scale EHR implementations and the teams behind them, and who has been accountable for the business results of a service line, not just the delivery. You don't need to have worked for Epic or MEDITECH, but you do need strategic instincts, the confidence to sit down with health system executives and talk plainly about what's working and what isn't, and the credibility to earn trust from clinical, operational, and IT leaders alike. You'll also be someone who develops people, building the next generat"
+ },
+ {
+  "id": "wd-urban-R-801661",
+  "source": "workday-urban",
+  "board": "urban",
+  "company": "Urban Institute",
+  "title": "Senior Director, AI Studio",
+  "locations": [
+   "The Urban Institute (DC)",
+   "(description says remote anywhere in the US)"
+  ],
+  "workplace": "",
+  "url": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/job/The-Urban-Institute-DC/Senior-Director--AI-Studio_R-801661",
+  "posted": "2026-10-15",
+  "pay": [
+   "The salary for this position is generally expected to fall within $200,000 - $250,000 range"
+  ],
+  "eligibility": [],
+  "excerpt": "About Urban Institute: \n The Urban Institute is a research-to-impact institution founded on one simple idea: To improve lives and strengthen communities, we need practices and policies that work. From advancing well-being to fostering shared prosperity, leaders across sectors are working every day to create brighter futures for all people and communities. For more than 50 years, Urban has delivered evidence and solutions that drive meaningful change, and this remains our charge today.\n Our Mission \n To drive impact by equipping changemakers with evidence and solutions.\n Our Values \n Collaboration, Fairness Inclusivity, Independence, and Integrity\n For more information on the Urban Institute, please visit https://www.urban.org .\nWhat You'll Do:\n The Senior Director will establish the Studio as a trusted partner for governments, nonprofits, philanthropies, and technology organizations seeking practical, evidence-based AI solutions grounded in public policy expertise.\n The primary goal of the Senior Director will be to build and lead a portfolio of applied AI engagements that produces measurable benefits for partners, strengthens Urban\u2019s capabilities, generates reusable methods and evidence, and establishes a sustainable operating model for the Studio. This is a rare opportunity to help build one of the nation\u2019s leading applied AI teams focused on public purpose, drawing on Urban\u2019"
  },
  {
   "id": "wd-veradigm-JR11157",
