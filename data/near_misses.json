@@ -378,24 +378,6 @@
 "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Valley-Center-Tower/Sterile-Processing-Director_R192075"
 },
 {
-"company": "Marathon Health",
-"title": "Director Operations - Alaska",
-"why": "function",
-"locations": [
-"AK-Remote"
-],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/AK-Remote/Director-Operations---Alaska_JR107166"
-},
-{
-"company": "Marathon Health",
-"title": "Lab Director - Claysburg & Altoona, PA",
-"why": "function",
-"locations": [
-"2 Locations"
-],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Claysburg/Lab-Director---Claysburg---Altoona--PA_JR105621"
-},
-{
 "company": "Merit Medical",
 "title": "Director, Shared Services",
 "why": "function",
@@ -496,21 +478,21 @@
 },
 {
 "company": "American Hospital Association",
+"title": "Director, AONL Member Engagement",
+"why": "location",
+"locations": [
+"Chicago"
+],
+"url": "https://aha.wd501.myworkdayjobs.com/AHA/job/Chicago/Director--AONL-Member-Engagement_-1"
+},
+{
+"company": "American Hospital Association",
 "title": "Director, Workday Platforms",
 "why": "location",
 "locations": [
 "Chicago"
 ],
 "url": "https://aha.wd501.myworkdayjobs.com/AHA/job/Chicago/Director--Workday-Platforms_"
-},
-{
-"company": "Blue Cross Blue Shield Association",
-"title": "Federal Affairs Director",
-"why": "location",
-"locations": [
-"US DC 9th St NW"
-],
-"url": "https://bcbsa.wd1.myworkdayjobs.com/Careers/job/US-DC-9th-St-NW/Federal-Affairs-Director_JR5959"
 },
 {
 "company": "Blue Cross NC",
@@ -592,15 +574,6 @@
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712"
 },
 {
-"company": "Healthfirst",
-"title": "Vice President, Operations Innovation and Implementation",
-"why": "location",
-"locations": [
-"New York, NY"
-],
-"url": "https://healthfirst.wd1.myworkdayjobs.com/healthfirst/job/New-York-NY/VP-Operations-Innovation-and-Implementation_R022875"
-},
-{
 "company": "Lumeris",
 "title": "Vice President, Product and Solutions Management \u2013 Agentic Services (Hybrid-Boston)",
 "why": "location",
@@ -610,22 +583,31 @@
 "url": "https://lumeris.wd1.myworkdayjobs.com/LC/job/Massachusetts/Director--Product-and-Solutions-Management---Agentic-Services_R0007031"
 },
 {
-"company": "Point32Health",
-"title": "Director, Affordability",
+"company": "ModMed",
+"title": "Director, RCM Digital Innovation",
 "why": "location",
 "locations": [
-"Canton, MA"
+"Hyderabad, India"
 ],
-"url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Canton-MA/Director--Affordability_R9597"
+"url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Digital-Innovation_R5348"
 },
 {
-"company": "Point32Health",
-"title": "Director, Research Computing, Data & Technology",
+"company": "ModMed",
+"title": "Director, RCM Performance & Enablement",
 "why": "location",
 "locations": [
-"Boston, MA"
+"Hyderabad, India"
 ],
-"url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Boston-MA/Director--Research--Computing--Data---Technology_R9552"
+"url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332"
+},
+{
+"company": "Progyny",
+"title": "Senior Director, Product & Member Journey Analytics",
+"why": "location",
+"locations": [
+"New York, New York"
+],
+"url": "https://progyny.wd5.myworkdayjobs.com/progyny/job/New-York-New-York/Senior-Director--Product---Member-Journey-Analytics_JR101171"
 },
 {
 "company": "SCAN Health Plan",
@@ -701,12 +683,13 @@
 },
 {
 "company": "Waystar",
-"title": "Vice President, Corporate Enterprise Systems",
+"title": "VP, Business Analytics",
 "why": "location",
 "locations": [
 "Atlanta, GA",
+"Louisville, KY",
 "Lehi, UT"
 ],
-"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/Vice-President--Corporate-Enterprise-Systems_R3467"
+"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Business-Analytics_R3441"
 }
 ]
