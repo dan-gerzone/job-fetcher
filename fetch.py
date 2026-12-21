@@ -979,6 +979,9 @@ def jibe(c):
         pg += 1
         if len(got) < 100:
             break
+    if not rows:
+        # these employers always have openings: an empty list is a fault, not every job closing at once
+        raise RuntimeError("no jobs returned")
     fam = f"jb-{c['prefix']}"
     note_ids("jb", [f"{fam}-{k}" for k in rows])
     COUNTS[f"jibe:{c['prefix']}:all"] = len(rows)
