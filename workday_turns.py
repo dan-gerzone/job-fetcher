@@ -21,9 +21,10 @@ import urllib.error
 HOUR, DAY = 3600, 86400
 CORE = ("director", "vice president")
 SMALL = 40            # an employer with this many postings or fewer is simply read in full (2 pages)
-CORE_DUE = 18 * HOUR  # read again after this long, so that each employer gets a turn every day
+CORE_DUE = 18 * HOUR  # read again after this long, if the refusals leave room for it
 REFRESH = 2 * HOUR    # where requests are not refused, read again on every run
 DEEP_DUE = 20 * HOUR
+LATE = 3 * DAY        # report an employer whose last full turn is older than this
 RECHECK = 3 * DAY     # look at a listed posting again to see whether it is still open
 KEEP = 7 * DAY        # stop listing a posting nobody could confirm for this long
 FORGET = 30 * DAY

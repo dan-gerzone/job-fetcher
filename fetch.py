@@ -401,7 +401,7 @@ def iso(t):
     return dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if t else None
 
 
-def workday_all(clock=time, send=None, minutes=None):
+def workday_all(clock=time, send=None):
     """Read as many Workday employers as the time allows (see workday_turns.py); return all current candidates."""
     path = os.path.join(OUT, "workday.json")
     saved = json.load(open(path)) if os.path.exists(path) else {}
@@ -415,7 +415,7 @@ def workday_all(clock=time, send=None, minutes=None):
     for e in employers.values():
         parts = e.w["host"].split(".")
         lanes.setdefault(parts[1] if len(parts) > 3 else e.w["host"], []).append(e)
-    deadline = clock.time() + (minutes or float(CFG.get("workdayBudgetMinutes", 25))) * 60
+    deadline = clock.time() + float(CFG.get("workdayBudgetMinutes", 25)) * 60
     send = send or (lambda url, data: jget(url, data=data, tries=1))
 
     def work(dc):
@@ -446,11 +446,11 @@ def workday_all(clock=time, send=None, minutes=None):
         COUNTS[f"workday:{pfx}"] = {"candidates": len(found), "lastRead": iso(turn)}
         if e.s.get("total") is not None:
             COUNTS[f"workday:{pfx}:total"] = e.s["total"]
-        if now - turn > wt.DAY:
+        if now - turn > wt.LATE:
             late[pfx] = iso(turn)
-            ERRORS[f"workday:{pfx}"] = e.error or ("not read in the last 24 hours (Workday refused requests); last read "
+            ERRORS[f"workday:{pfx}"] = e.error or ("not read in the last 3 days (Workday refused requests); last read "
                                                    + (iso(turn) or "never"))
-    COUNTS["workday"] = {"employers": len(employers), "readInLast24h": len(employers) - len(late),
+    COUNTS["workday"] = {"employers": len(employers), "readInLast3Days": len(employers) - len(late),
                          "notRead": sorted(late)}
     json.dump({k: e.s for k, e in sorted(employers.items())}, open(path, "w"), indent=0, sort_keys=True)
     return out
@@ -1699,14 +1699,6 @@ def verify_all(cands, today):
 # ---------------------------------------------------------------- main
 def main():
     os.makedirs(OUT, exist_ok=True)
-    if "--workday-only" in sys.argv[1:]:
-        # Extra runs between the full ones: only move the Workday turns along (data/workday.json).
-        # The next full run turns what was found into candidates.
-        workday_all(minutes=float(CFG.get("workdayExtraBudgetMinutes", 45)))
-        for k, v in sorted(COUNTS.items()):
-            if k == "workday" or k.startswith("workdayLane:"):
-                print(k, json.dumps(v))
-        return 0
     jobs = []
     tasks = []
     tasks += [(f"greenhouse:{s}", lambda s=s: greenhouse(s)) for s in CFG["greenhouse"]]

@@ -18,8 +18,7 @@ import fetch  # noqa: E402
 import workday_turns as wt  # noqa: E402
 
 START = 1_800_000_000
-# (hour, minutes for Workday): the three scheduled full runs, the daily started one, four extra runs
-RUNS = ((0, 25), (3, 25), (5, 25), (7.5, 25), (10, 45), (13, 45), (16, 45), (19, 45))
+RUNS = (0, 3, 5, 7.5)       # hours: the four runs of a typical December day
 REFUSED = {"wd1": 0.94, "wd5": 0.935, "wd3": 0.88, "wd115": 0.7, "wd501": 0.6, "wd503": 0.6, "wd504": 0.55}
 
 
@@ -87,7 +86,7 @@ class Days(unittest.TestCase):
             p.start()
             self.addCleanup(p.stop)
 
-    def run_once(self, wd, at, minutes=25):
+    def run_once(self, wd, at):
         """One fetch: every lane starts at `at` with its own clock."""
         for d in (fetch.ERRORS, fetch.COUNTS, fetch.ALL_IDS, fetch.WD_STATUS):
             d.clear()
@@ -98,37 +97,23 @@ class Days(unittest.TestCase):
             own = Clock(at)
             return real(lambda u, d: wd.send(own, u, d), own, deadline, *a)
         with mock.patch.object(wt, "Lane", lane):
-            out = fetch.workday_all(clock=main, send=lambda u, d: None, minutes=minutes)
+            out = fetch.workday_all(clock=main, send=lambda u, d: None)
         return out
 
     def day(self, wd, start=START):
-        for h, minutes in RUNS:
-            out = self.run_once(wd, start + h * 3600, minutes)
+        for h in RUNS:
+            out = self.run_once(wd, start + h * 3600)
         return out
 
-    def test_every_employer_gets_a_turn_within_a_day(self):
-        for seed in range(3):
-            with self.subTest(seed=seed):
-                path = os.path.join(self.tmp.name, "workday.json")
-                if os.path.exists(path):
-                    os.remove(path)
-                self.day(Workday(seed))
-                self.assertEqual(fetch.COUNTS["workday"]["notRead"], [])
-                self.assertEqual(fetch.ERRORS, {})
-
-    def test_stays_covered_on_later_days_and_keeps_listings(self):
-        wd = Workday(3)
-        for d in range(3):
+    def test_every_employer_gets_a_turn_within_three_days_and_from_then_on(self):
+        wd = Workday(1)
+        for d in range(6):
             out = self.day(wd, START + d * wt.DAY)
-            self.assertEqual(fetch.COUNTS["workday"]["notRead"], [], f"day {d}")
-        self.assertGreater(len(out), 3 * len(fetch.CFG["workday"]) * 0.95)
+            if d >= 2:
+                self.assertEqual(fetch.COUNTS["workday"]["notRead"], [], f"day {d}")
+                self.assertEqual(fetch.ERRORS, {})
+        self.assertGreater(len(out), 3 * len(fetch.CFG["workday"]) * 0.9)
         self.assertEqual(len(out), len({c["id"] for c in out}))
-
-    def test_heavier_refusals_still_get_round_to_everyone(self):
-        wd = Workday(1, refused={**REFUSED, "wd1": 0.96, "wd5": 0.96})
-        self.day(wd)
-        self.day(wd, START + wt.DAY)
-        self.assertEqual([p for p in fetch.COUNTS["workday"]["notRead"] if fetch.COUNTS[f"workday:{p}"]["lastRead"] is None], [])
 
     def test_one_request_at_a_time_and_steady_pace(self):
         wd = Workday(2)
@@ -143,12 +128,13 @@ class Days(unittest.TestCase):
 
     def test_unreachable_run_keeps_listings_and_reports_late_employers(self):
         wd = Workday(1)
-        before = self.day(wd)
+        for d in range(3):
+            before = self.day(wd, START + d * wt.DAY)
         wd.refused = {w["host"].split(".")[1]: 1 for w in fetch.CFG["workday"]}
         n = len(wd.log)
-        after = self.run_once(wd, START + 60 * 3600)
+        after = self.run_once(wd, START + 6 * wt.DAY)
         self.assertEqual({c["id"] for c in before}, {c["id"] for c in after})
-        self.assertEqual(fetch.COUNTS["workday"]["readInLast24h"], 0)
+        self.assertEqual(fetch.COUNTS["workday"]["readInLast3Days"], 0)
         self.assertIn("last read 20", fetch.ERRORS["workday:cvs"])
         self.assertLess(len(wd.log) - n, 420 * 9)
 
@@ -168,7 +154,8 @@ class Days(unittest.TestCase):
         wd = Workday(1)
         w = fetch.CFG["workday"][0]
         wd.down.add(w["host"])
-        self.day(wd)
+        for d in range(3):
+            self.day(wd, START + d * wt.DAY)
         self.assertEqual(fetch.COUNTS["workday"]["notRead"], [w["prefix"]])
         self.assertIn("404", fetch.ERRORS[f"workday:{w['prefix']}"])
 

@@ -1651,6 +1651,5 @@
  },
  "workdayGapSeconds": 0.5,
  "workdayGapMaxSeconds": 3,
- "workdayBudgetMinutes": 25,
- "workdayExtraBudgetMinutes": 45
+ "workdayBudgetMinutes": 25
 }
