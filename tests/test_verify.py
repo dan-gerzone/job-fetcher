@@ -81,6 +81,16 @@ class VerifyTest(unittest.TestCase):
         self.assertEqual(hist["gh-1"]["closed"], "2026-01-02")
         self.assertNotIn("closed", hist["gh-2"])
 
+    def test_empty_jibe_board_counts_as_failed(self):
+        site = {"prefix": "goodco", "host": "careers.example.com", "company": "Good Co"}
+        with mock.patch.dict(fetch.CFG, {"jibe": [site]}):
+            for reply, status in (({"jobs": [], "totalCount": 0}, "unknown"), ({}, "unknown"),
+                                  ({"jobs": [{"data": {"req_id": "9", "title": "Cook"}}]}, "closed")):
+                fetch.ERRORS.clear()
+                with self.subTest(reply), mock.patch.object(fetch, "jget", return_value=reply):
+                    fetch.run_source("jibe:goodco", lambda: fetch.jibe(site))
+                    self.assertEqual(self.check("jb-goodco-1"), status)
+
 
 if __name__ == "__main__":
     unittest.main()
