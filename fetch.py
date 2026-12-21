@@ -62,6 +62,7 @@ def scrub(t):
     return t
 COUNTS = {}
 ALL_IDS = {}   # family -> set(doc ids)
+SOURCE_OF = {}  # candidate id -> the source that listed it this run, e.g. "greenhouse:oscar"
 
 
 # ---------------------------------------------------------------- helpers
@@ -271,6 +272,7 @@ def run_source(key, fn):
     try:
         res = fn()
         COUNTS[key] = {"candidates": len(res), "secs": round(time.time() - t0, 1)}
+        SOURCE_OF.update((c["id"], key) for c in res)
         return res
     except Exception as e:  # noqa
         ERRORS[key] = scrub(f"{type(e).__name__}: {e}")[:300]
@@ -1629,19 +1631,40 @@ def check_url(url):
         return None, url, ""
 
 
+# id prefix -> source family, for sources that read a company's whole board (absent means closed)
+FULL = {"gh": "greenhouse", "lv": "lever", "ab": "ashby", "wk": "workable", "sr": "smartrecruiters",
+        "bb": "bamboohr", "rp": "rippling", "ic": "icims", "pl": "paylocity", "adp": "adp", "ukg": "ukg",
+        "bz": "breezy", "jb": "jibe"}
+
+
+def board_of(item, fam):
+    """The source key (e.g. "greenhouse:oscar") of the board a listing came from, or None.
+
+    History entries record it; for older ones, look for a configured board name in the
+    listing's id (ic-cotiviti-123) or URL path (jobs.lever.co/veeva/...)."""
+    if item.get("source"):
+        return item["source"]
+    path = urllib.parse.urlsplit(item.get("url") or "").path.lower().split("/")
+    for b in CFG.get(FULL[fam], []):
+        name = b if isinstance(b, str) else b.get("slug") or b.get("prefix") or b.get("account")
+        if item["id"].startswith(f"{fam}-{name}-") or name.lower() in path:
+            return f"{FULL[fam]}:{name}"
+    return None
+
+
 def verify_one(item):
     """Is a tracked listing still open? -> 'open' | 'closed' | 'unknown'."""
     did, url = item["id"], item.get("url") or ""
     fam = did.split("-")[0] if not did.startswith("wd-") else "-".join(did.split("-")[:2])
     if did in ALL_IDS.get(fam, set()):
         return "open"
-    FULL = {"gh": "greenhouse", "lv": "lever", "ab": "ashby", "wk": "workable", "sr": "smartrecruiters",
-            "bb": "bamboohr", "rp": "rippling", "ic": "icims", "pl": "paylocity", "adp": "adp", "ukg": "ukg",
-            "bz": "breezy", "jb": "jibe"}
     if fam in FULL:
-        # full board lists: absent means closed, unless that family had a failed board
-        bad = [k for k in ERRORS if k.split(":")[0] == FULL[fam]]
-        return "unknown" if bad else "closed"
+        # absent from the full board list means closed, but only if that board was read this run
+        board = board_of(item, fam)
+        if board:
+            return "closed" if board in COUNTS and board not in ERRORS else "unknown"
+        # board not known: any failed board in the family could be the one
+        return "unknown" if any(k.split(":")[0] == FULL[fam] for k in ERRORS) else "closed"
     if fam.startswith("wd-"):
         if fam[3:] in WD_FULL and f"workday:{fam[3:]}" not in ERRORS:
             return "closed"   # complete posting list read and the id is not in it
@@ -1702,11 +1725,15 @@ def verify_all(cands, today):
         h = hist.setdefault(c["id"], {"url": c.get("url") or "", "firstSeen": today})
         h["url"] = c.get("url") or h.get("url", "")
         h["lastListed"] = today
+        if c["id"] in SOURCE_OF:
+            h["source"] = SOURCE_OF[c["id"]]
         h.pop("closed", None)
     tpath = os.path.join(ROOT, "tracked.json")
     if os.path.exists(tpath):
         for it in json.load(open(tpath)):
-            hist.setdefault(it["id"], {"url": it.get("url", ""), "firstSeen": today})
+            h = hist.setdefault(it["id"], {"url": it.get("url", ""), "firstSeen": today})
+            if it.get("source"):
+                h.setdefault("source", it["source"])
     cand_ids = {c["id"] for c in cands}
     res, todo = {}, []
     for i, h in hist.items():
@@ -1715,7 +1742,7 @@ def verify_all(cands, today):
         elif i in cand_ids:
             res[i] = "open"
         else:
-            todo.append({"id": i, "url": h.get("url", "")})
+            todo.append({"id": i, "url": h.get("url", ""), "source": h.get("source")})
     with cf.ThreadPoolExecutor(6) as ex:
         for it, st in zip(todo, ex.map(verify_one, todo)):
             res[it["id"]] = st
