@@ -261,6 +261,15 @@
 "url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-6061-S-WILLOW/VP--Foundation-Operations--RMR_R-0418256"
 },
 {
+"company": "AdventHealth",
+"title": "VP, Workforce Experience",
+"why": "function",
+"locations": [
+"ADVENTHEALTH HEADQUARTERS"
+],
+"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-HEADQUARTERS/VP--Workforce-Experience_R-0421352"
+},
+{
 "company": "Banner Health",
 "title": "Associate VP, Internal Assurance",
 "why": "function",
@@ -387,24 +396,6 @@
 "url": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Valley-Center-Tower/Sterile-Processing-Director_R192075"
 },
 {
-"company": "Marathon Health",
-"title": "Director Operations - Alaska",
-"why": "function",
-"locations": [
-"AK-Remote"
-],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/AK-Remote/Director-Operations---Alaska_JR107166"
-},
-{
-"company": "Marathon Health",
-"title": "Lab Director - Claysburg & Altoona, PA",
-"why": "function",
-"locations": [
-"2 Locations"
-],
-"url": "https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/PA-Claysburg/Lab-Director---Claysburg---Altoona--PA_JR105621"
-},
-{
 "company": "Merit Medical",
 "title": "Director, Shared Services",
 "why": "function",
@@ -504,13 +495,31 @@
 "url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-TAMPA/VP--Strategy---Growth--Region-1--WFD_R-0396320"
 },
 {
-"company": "Blue Cross NC",
-"title": "VP, Care Delivery & Clinical Solutions",
+"company": "American Hospital Association",
+"title": "Director, AONL Member Engagement",
 "why": "location",
 "locations": [
-"Hybrid Flex - Durham"
+"Chicago"
 ],
-"url": "https://bcbsnc.wd5.myworkdayjobs.com/BCBSNC/job/Hybrid-Flex---Durham/VP--Care-Delivery---Clinical-Solutions_RQ0019964"
+"url": "https://aha.wd501.myworkdayjobs.com/AHA/job/Chicago/Director--AONL-Member-Engagement_-1"
+},
+{
+"company": "American Hospital Association",
+"title": "Director, Workday Platforms",
+"why": "location",
+"locations": [
+"Chicago"
+],
+"url": "https://aha.wd501.myworkdayjobs.com/AHA/job/Chicago/Director--Workday-Platforms_"
+},
+{
+"company": "Blue Cross Blue Shield Association",
+"title": "Federal Affairs Director",
+"why": "location",
+"locations": [
+"US DC 9th St NW"
+],
+"url": "https://bcbsa.wd1.myworkdayjobs.com/Careers/job/US-DC-9th-St-NW/Federal-Affairs-Director_JR5959"
 },
 {
 "company": "Blue Cross NC",
@@ -569,34 +578,6 @@
 "Palm Beach, FL"
 ],
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712"
-},
-{
-"company": "Healthfirst",
-"title": "Director, Appeals and Grievances Operations",
-"why": "location",
-"locations": [
-"New York, NY",
-"Lake Mary, FL"
-],
-"url": "https://healthfirst.wd1.myworkdayjobs.com/healthfirst/job/New-York-NY/Director--Appeals-and-Grievances-Operations_R022865"
-},
-{
-"company": "Healthfirst",
-"title": "Vice President, Operations Innovation and Implementation",
-"why": "location",
-"locations": [
-"New York, NY"
-],
-"url": "https://healthfirst.wd1.myworkdayjobs.com/healthfirst/job/New-York-NY/VP-Operations-Innovation-and-Implementation_R022875"
-},
-{
-"company": "Point32Health",
-"title": "Director, Affordability",
-"why": "location",
-"locations": [
-"Canton, MA"
-],
-"url": "https://point32health.wd5.myworkdayjobs.com/THP/job/Canton-MA/Director--Affordability_R9597"
 },
 {
 "company": "Point32Health",
@@ -687,5 +668,26 @@
 "Raleigh, NC"
 ],
 "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director--Enterpise-Data-Management_JR11066-1"
+},
+{
+"company": "Waystar",
+"title": "VP, Business Analytics",
+"why": "location",
+"locations": [
+"Atlanta, GA",
+"Louisville, KY",
+"Lehi, UT"
+],
+"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Business-Analytics_R3441"
+},
+{
+"company": "Waystar",
+"title": "Vice President, Corporate Enterprise Systems",
+"why": "location",
+"locations": [
+"Atlanta, GA",
+"Lehi, UT"
+],
+"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/Vice-President--Corporate-Enterprise-Systems_R3467"
 }
 ]
