@@ -6,19 +6,29 @@ on:
     - cron: "17 7 * * *"
     - cron: "17 11 * * *"
     - cron: "17 15 * * *"
+    # Extra runs that only continue the Workday turns (see workday_turns.py)
+    - cron: "47 18 * * *"
+    - cron: "47 21 * * *"
+    - cron: "47 0 * * *"
+    - cron: "47 3 * * *"
   workflow_dispatch:
+    inputs:
+      workday_only:
+        description: "Only continue the Workday turns"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 concurrency:
-  group: fetch
+  group: fetch-${{ github.ref_name }}
   cancel-in-progress: false
 
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
         with:
@@ -32,7 +42,9 @@ jobs:
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           USAJOBS_KEY: ${{ secrets.USAJOBS_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
-        run: python fetch.py
+          EXTRA: ${{ inputs.workday_only || startsWith(github.event.schedule, '47 ') }}
+        run: |
+          if [ "$EXTRA" = "true" ]; then python fetch.py --workday-only; else python fetch.py; fi
       - name: Commit data
         run: |
           git config user.name "job-fetcher-bot"

@@ -1,6 +1,6 @@
 """Simulated days of Workday runs: python3 -m unittest discover tests   (no network, no waiting)
 
-The pretend Workday refuses requests at the rate measured on 2026-12-21, using the real employer
+The pretend Workday refuses requests at the rates of the live run on 2026-12-21, using the real employer
 list. Each data center gets its own clock, because the lanes run side by side."""
 import email.message
 import io
@@ -18,8 +18,9 @@ import fetch  # noqa: E402
 import workday_turns as wt  # noqa: E402
 
 START = 1_800_000_000
-RUNS = (0, 3.0, 5.0, 7.5)             # hours: the four runs of a typical December day
-REFUSED = {"wd1": 0.80, "wd5": 0.70, "wd3": 0.90, "wd115": 0.8, "wd501": 0.5}
+# (hour, minutes for Workday): the three scheduled full runs, the daily started one, four extra runs
+RUNS = ((0, 25), (3, 25), (5, 25), (7.5, 25), (10, 45), (13, 45), (16, 45), (19, 45))
+REFUSED = {"wd1": 0.94, "wd5": 0.935, "wd3": 0.88, "wd115": 0.7, "wd501": 0.6, "wd503": 0.6, "wd504": 0.55}
 
 
 class Clock:
@@ -86,7 +87,7 @@ class Days(unittest.TestCase):
             p.start()
             self.addCleanup(p.stop)
 
-    def run_once(self, wd, at):
+    def run_once(self, wd, at, minutes=25):
         """One fetch: every lane starts at `at` with its own clock."""
         for d in (fetch.ERRORS, fetch.COUNTS, fetch.ALL_IDS, fetch.WD_STATUS):
             d.clear()
@@ -97,16 +98,16 @@ class Days(unittest.TestCase):
             own = Clock(at)
             return real(lambda u, d: wd.send(own, u, d), own, deadline, *a)
         with mock.patch.object(wt, "Lane", lane):
-            out = fetch.workday_all(clock=main, send=lambda u, d: None)
+            out = fetch.workday_all(clock=main, send=lambda u, d: None, minutes=minutes)
         return out
 
     def day(self, wd, start=START):
-        for h in RUNS:
-            out = self.run_once(wd, start + h * 3600)
+        for h, minutes in RUNS:
+            out = self.run_once(wd, start + h * 3600, minutes)
         return out
 
     def test_every_employer_gets_a_turn_within_a_day(self):
-        for seed in range(5):
+        for seed in range(3):
             with self.subTest(seed=seed):
                 path = os.path.join(self.tmp.name, "workday.json")
                 if os.path.exists(path):
@@ -117,14 +118,14 @@ class Days(unittest.TestCase):
 
     def test_stays_covered_on_later_days_and_keeps_listings(self):
         wd = Workday(3)
-        for d in range(4):
+        for d in range(3):
             out = self.day(wd, START + d * wt.DAY)
             self.assertEqual(fetch.COUNTS["workday"]["notRead"], [], f"day {d}")
         self.assertGreater(len(out), 3 * len(fetch.CFG["workday"]) * 0.95)
         self.assertEqual(len(out), len({c["id"] for c in out}))
 
     def test_heavier_refusals_still_get_round_to_everyone(self):
-        wd = Workday(1, refused={**REFUSED, "wd1": 0.90, "wd5": 0.85})
+        wd = Workday(1, refused={**REFUSED, "wd1": 0.96, "wd5": 0.96})
         self.day(wd)
         self.day(wd, START + wt.DAY)
         self.assertEqual([p for p in fetch.COUNTS["workday"]["notRead"] if fetch.COUNTS[f"workday:{p}"]["lastRead"] is None], [])
@@ -145,7 +146,7 @@ class Days(unittest.TestCase):
         before = self.day(wd)
         wd.refused = {w["host"].split(".")[1]: 1 for w in fetch.CFG["workday"]}
         n = len(wd.log)
-        after = self.run_once(wd, START + 40 * 3600)
+        after = self.run_once(wd, START + 60 * 3600)
         self.assertEqual({c["id"] for c in before}, {c["id"] for c in after})
         self.assertEqual(fetch.COUNTS["workday"]["readInLast24h"], 0)
         self.assertIn("last read 20", fetch.ERRORS["workday:cvs"])

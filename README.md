@@ -12,14 +12,17 @@ A Claude routine reads `data/`, judges fit and updates the job tracker.
   (Greenhouse / Lever / Ashby), or a new entry under `workday`. No code changes needed.
 - **Tune the title filter:** edit the regexes under `filters` in `config.json`.
 - Closures: `data/history.json` remembers every listing ever passed to Claude; each run re-checks the ones that
-  disappeared and records them in `data/verify.json`. `tracked.json` is optional (extra ids to check).
+  disappeared and records them in `data/verify.json`. `tracked.json` is optional (extra ids to check;
+  `source`, e.g. `greenhouse:oscar`, names the board when the URL doesn't). A listing missing from its company's board counts as
+  closed only if that board was read in the same run; if the board failed, the listing stays unknown.
+- Tests: `python -m unittest discover tests` (no network needed).
 - The Claude routine only reads this repo (it is public so no credentials are needed); it never pushes.
 - `data/run.json` shows per-source counts and any failures.
 - **Workday takes turns** (`workday_turns.py`): since December 2026 Workday refuses most requests from GitHub's servers, at
   any speed. Each run reads the employers that have waited longest, starting with the two searches that find senior roles, and
-  saves its place in `data/workday.json`. Employers not reached keep the listings found earlier (`asOf` is when each was last
+  saves its place in `data/workday.json`. Four extra runs a day do only this (`python3 fetch.py --workday-only`). Employers not reached keep the listings found earlier (`asOf` is when each was last
   seen or checked). `counts.workday` in `data/run.json` shows how many employers were read in the last 24 hours; one that was not is listed under
-  `errors`. Tests: `python3 -m unittest discover tests`.
+  `errors`.
 - **Discovery sources** search across employers that are not on the list: 16 investor portfolio job boards (Getro),
   association career centers (AHA, AMGA, APHA, SHSMD, AMCP, CHA, MGMA), Health Tech Nerds, Andrew Hudson's Jobs
   List (Colorado), and remote-job feeds (Himalayas, Remotive, Jobicy). They keep senior, health-related, Colorado/remote

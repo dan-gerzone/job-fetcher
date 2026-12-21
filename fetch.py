@@ -63,6 +63,7 @@ def scrub(t):
     return t
 COUNTS = {}
 ALL_IDS = {}   # family -> set(doc ids)
+SOURCE_OF = {}  # candidate id -> the source that listed it this run, e.g. "greenhouse:oscar"
 
 
 # ---------------------------------------------------------------- helpers
@@ -208,6 +209,7 @@ def run_source(key, fn):
     try:
         res = fn()
         COUNTS[key] = {"candidates": len(res), "secs": round(time.time() - t0, 1)}
+        SOURCE_OF.update((c["id"], key) for c in res)
         return res
     except Exception as e:  # noqa
         ERRORS[key] = scrub(f"{type(e).__name__}: {e}")[:300]
@@ -399,7 +401,7 @@ def iso(t):
     return dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if t else None
 
 
-def workday_all(clock=time, send=None):
+def workday_all(clock=time, send=None, minutes=None):
     """Read as many Workday employers as the time allows (see workday_turns.py); return all current candidates."""
     path = os.path.join(OUT, "workday.json")
     saved = json.load(open(path)) if os.path.exists(path) else {}
@@ -413,7 +415,7 @@ def workday_all(clock=time, send=None):
     for e in employers.values():
         parts = e.w["host"].split(".")
         lanes.setdefault(parts[1] if len(parts) > 3 else e.w["host"], []).append(e)
-    deadline = clock.time() + float(CFG.get("workdayBudgetMinutes", 25)) * 60
+    deadline = clock.time() + (minutes or float(CFG.get("workdayBudgetMinutes", 25))) * 60
     send = send or (lambda url, data: jget(url, data=data, tries=1))
 
     def work(dc):
@@ -931,6 +933,9 @@ def jibe(c):
         pg += 1
         if len(got) < 100:
             break
+    if not rows:
+        # these employers always have openings: an empty list is a fault, not every job closing at once
+        raise RuntimeError("no jobs returned")
     fam = f"jb-{c['prefix']}"
     note_ids("jb", [f"{fam}-{k}" for k in rows])
     COUNTS[f"jibe:{c['prefix']}:all"] = len(rows)
@@ -1583,6 +1588,27 @@ def check_url(url):
         return None, url, ""
 
 
+# id prefix -> source family, for sources that read a company's whole board (absent means closed)
+FULL = {"gh": "greenhouse", "lv": "lever", "ab": "ashby", "wk": "workable", "sr": "smartrecruiters",
+        "bb": "bamboohr", "rp": "rippling", "ic": "icims", "pl": "paylocity", "adp": "adp", "ukg": "ukg",
+        "bz": "breezy", "jb": "jibe"}
+
+
+def board_of(item, fam):
+    """The source key (e.g. "greenhouse:oscar") of the board a listing came from, or None.
+
+    History entries record it; for older ones, look for a configured board name in the
+    listing's id (ic-cotiviti-123) or URL path (jobs.lever.co/veeva/...)."""
+    if item.get("source"):
+        return item["source"]
+    path = urllib.parse.urlsplit(item.get("url") or "").path.lower().split("/")
+    for b in CFG.get(FULL[fam], []):
+        name = b if isinstance(b, str) else b.get("slug") or b.get("prefix") or b.get("account")
+        if item["id"].startswith(f"{fam}-{name}-") or name.lower() in path:
+            return f"{FULL[fam]}:{name}"
+    return None
+
+
 def verify_one(item):
     """Is a tracked listing still open? -> 'open' | 'closed' | 'unknown'."""
     did, url = item["id"], item.get("url") or ""
@@ -1591,13 +1617,13 @@ def verify_one(item):
         return WD_STATUS[did]
     if did in ALL_IDS.get(fam, set()):
         return "open"
-    FULL = {"gh": "greenhouse", "lv": "lever", "ab": "ashby", "wk": "workable", "sr": "smartrecruiters",
-            "bb": "bamboohr", "rp": "rippling", "ic": "icims", "pl": "paylocity", "adp": "adp", "ukg": "ukg",
-            "bz": "breezy", "jb": "jibe"}
     if fam in FULL:
-        # full board lists: absent means closed, unless that family had a failed board
-        bad = [k for k in ERRORS if k.split(":")[0] == FULL[fam]]
-        return "unknown" if bad else "closed"
+        # absent from the full board list means closed, but only if that board was read this run
+        board = board_of(item, fam)
+        if board:
+            return "closed" if board in COUNTS and board not in ERRORS else "unknown"
+        # board not known: any failed board in the family could be the one
+        return "unknown" if any(k.split(":")[0] == FULL[fam] for k in ERRORS) else "closed"
     if fam.startswith("wd-"):
         return "unknown"
     if fam == "or":
@@ -1643,11 +1669,15 @@ def verify_all(cands, today):
         h = hist.setdefault(c["id"], {"url": c.get("url") or "", "firstSeen": today})
         h["url"] = c.get("url") or h.get("url", "")
         h["lastListed"] = c.get("asOf") or today
+        if c["id"] in SOURCE_OF:
+            h["source"] = SOURCE_OF[c["id"]]
         h.pop("closed", None)
     tpath = os.path.join(ROOT, "tracked.json")
     if os.path.exists(tpath):
         for it in json.load(open(tpath)):
-            hist.setdefault(it["id"], {"url": it.get("url", ""), "firstSeen": today})
+            h = hist.setdefault(it["id"], {"url": it.get("url", ""), "firstSeen": today})
+            if it.get("source"):
+                h.setdefault("source", it["source"])
     cand_ids = {c["id"] for c in cands}
     res, todo = {}, []
     for i, h in hist.items():
@@ -1656,7 +1686,7 @@ def verify_all(cands, today):
         elif i in cand_ids:
             res[i] = "open"
         else:
-            todo.append({"id": i, "url": h.get("url", "")})
+            todo.append({"id": i, "url": h.get("url", ""), "source": h.get("source")})
     with cf.ThreadPoolExecutor(6) as ex:
         for it, st in zip(todo, ex.map(verify_one, todo)):
             res[it["id"]] = st
@@ -1669,6 +1699,14 @@ def verify_all(cands, today):
 # ---------------------------------------------------------------- main
 def main():
     os.makedirs(OUT, exist_ok=True)
+    if "--workday-only" in sys.argv[1:]:
+        # Extra runs between the full ones: only move the Workday turns along (data/workday.json).
+        # The next full run turns what was found into candidates.
+        workday_all(minutes=float(CFG.get("workdayExtraBudgetMinutes", 45)))
+        for k, v in sorted(COUNTS.items()):
+            if k == "workday" or k.startswith("workdayLane:"):
+                print(k, json.dumps(v))
+        return 0
     jobs = []
     tasks = []
     tasks += [(f"greenhouse:{s}", lambda s=s: greenhouse(s)) for s in CFG["greenhouse"]]

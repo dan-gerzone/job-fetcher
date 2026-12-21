@@ -43,7 +43,6 @@
   "qventus",
   "natera",
   "rvohealth",
-  "hs",
   "chanzuckerberginitiative",
   "judihealth",
   "smithrx",
@@ -55,7 +54,7 @@
   "moxehealth",
   "tebra",
   "lumahealth",
-  "qgenda",
+  "hearst",
   "suki",
   "concertai",
   "veranahealth",
@@ -71,7 +70,8 @@
   "codeforamerica",
   "resolvetosavelives",
   "acog",
-  "pinnacolassurance"
+  "pinnacolassurance",
+  "careportalinc"
  ],
  "lever": [
   "arcadia",
@@ -80,7 +80,6 @@
   "clarifyhealth",
   "ribbon",
   "includedhealth",
-  "zushealth",
   "nomihealth",
   "everlywell",
   "ro",
@@ -112,7 +111,7 @@
   "headway",
   "grow-therapy",
   "pomelo-care",
-  "cedar",
+  "zus-health",
   "openevidence",
   "nirvana",
   "stedi",
@@ -1328,6 +1327,7 @@
   "charliehealth",
   "chartis",
   "codeforamerica",
+  "hearst",
   "hinge-health",
   "intersystems",
   "natera",
@@ -1651,5 +1651,6 @@
  },
  "workdayGapSeconds": 0.5,
  "workdayGapMaxSeconds": 3,
- "workdayBudgetMinutes": 25
+ "workdayBudgetMinutes": 25,
+ "workdayExtraBudgetMinutes": 45
 }

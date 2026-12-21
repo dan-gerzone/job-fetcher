@@ -1,9 +1,9 @@
 """Take turns reading Workday employers, a little per run, and remember what was read.
 
 Workday's data centers (wd1, wd3, wd5...) answer 429 to most requests from GitHub's servers since
-December 2026. Measured 2026-12-21: 60-90% are refused whether requests are 3, 6 or 10 seconds
-apart and even after a rest, with no Retry-After, while other data centers refuse none. Reading
-every employer in full on every run is therefore impossible, so the work is cut into small steps:
+December 2026. Measured 2026-12-21: in a full run about 94% are refused on wd1 and wd5 and 88% on
+wd3, with no Retry-After; waiting 6 or 10 seconds between requests instead of 3 did not help, while
+wd12 and wd108 refused none. Reading every employer in full on every run is therefore impossible, so the work is cut into small steps:
 
   core    the two searches that find senior roles (or the whole list, for a small employer)
   detail  one posting's page: location, pay, description; repeated now and then to see it is still open
