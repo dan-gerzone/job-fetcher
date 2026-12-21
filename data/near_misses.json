@@ -82,6 +82,15 @@
 },
 {
 "company": "AdventHealth",
+"title": "Director of Foundation Operations",
+"why": "function",
+"locations": [
+"ADVENTHEALTH ORLANDO"
+],
+"url": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-ORLANDO/Director-of-Foundation-Operations_R-0420783"
+},
+{
+"company": "AdventHealth",
 "title": "Director of Home Health",
 "why": "function",
 "locations": [
@@ -351,6 +360,60 @@
 "url": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Banner-Med-Grp-525-W-Brown-Rd-Suite-9/Senior-Director--Division-Operations_R4460381"
 },
 {
+"company": "Huron",
+"title": "Healthcare Technical Director \u2013 Epic EHR",
+"why": "function",
+"locations": [
+"Chicago - 550 Van Buren"
+],
+"url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Healthcare-Technical-Director---Epic-EHR_JR-0016204"
+},
+{
+"company": "Huron",
+"title": "Project Consultant - Interim Hospital Billing Director",
+"why": "function",
+"locations": [
+"Chicago - 550 Van Buren"
+],
+"url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Project-Consultant---Interim-Hospital-Billing-Director_JR-0017534"
+},
+{
+"company": "Huron",
+"title": "Senior Director  - HIM, Coding & CDI",
+"why": "function",
+"locations": [
+"Chicago - 550 Van Buren"
+],
+"url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Senior-Director----HIM--Coding---CDI_JR-0017446-2"
+},
+{
+"company": "Huron",
+"title": "Workday Engagement Leader - Senior Director - Higher Ed",
+"why": "function",
+"locations": [
+"2 Locations"
+],
+"url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Workday-Engagement-Leader---Senior-Director---Higher-Ed_JR-0015808"
+},
+{
+"company": "Huron",
+"title": "Workday Financials Director",
+"why": "function",
+"locations": [
+"3 Locations"
+],
+"url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Workday-Financials-Director---Healthcare_JR-0014735"
+},
+{
+"company": "Huron",
+"title": "Workday HCM Director - Healthcare",
+"why": "function",
+"locations": [
+"4 Locations"
+],
+"url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Workday-HCM-Director---Healthcare_JR-0016293"
+},
+{
 "company": "Intermountain Health",
 "title": "Director of Cardiovascular Research and Faculty Team Member",
 "why": "function",
@@ -513,15 +576,6 @@
 "url": "https://aha.wd501.myworkdayjobs.com/AHA/job/Chicago/Director--Workday-Platforms_"
 },
 {
-"company": "Blue Cross Blue Shield Association",
-"title": "Federal Affairs Director",
-"why": "location",
-"locations": [
-"US DC 9th St NW"
-],
-"url": "https://bcbsa.wd1.myworkdayjobs.com/Careers/job/US-DC-9th-St-NW/Federal-Affairs-Director_JR5959"
-},
-{
 "company": "Blue Cross NC",
 "title": "VP, Care Delivery & Clinical Solutions",
 "why": "location",
@@ -599,24 +653,6 @@
 "Palm Beach, FL"
 ],
 "url": "https://cff.wd504.myworkdayjobs.com/explore-career-opportunities/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712"
-},
-{
-"company": "ModMed",
-"title": "Director, RCM Digital Innovation",
-"why": "location",
-"locations": [
-"Hyderabad, India"
-],
-"url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Digital-Innovation_R5348"
-},
-{
-"company": "ModMed",
-"title": "Director, RCM Performance & Enablement",
-"why": "location",
-"locations": [
-"Hyderabad, India"
-],
-"url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332"
 },
 {
 "company": "Point32Health",
@@ -716,26 +752,5 @@
 "Raleigh, NC"
 ],
 "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Director--Enterpise-Data-Management_JR11066-1"
-},
-{
-"company": "Waystar",
-"title": "VP, Business Analytics",
-"why": "location",
-"locations": [
-"Atlanta, GA",
-"Louisville, KY",
-"Lehi, UT"
-],
-"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/VP--Business-Analytics_R3441"
-},
-{
-"company": "Waystar",
-"title": "Vice President, Corporate Enterprise Systems",
-"why": "location",
-"locations": [
-"Atlanta, GA",
-"Lehi, UT"
-],
-"url": "https://waystar.wd1.myworkdayjobs.com/Waystar/job/Atlanta-GA/Vice-President--Corporate-Enterprise-Systems_R3467"
 }
 ]
