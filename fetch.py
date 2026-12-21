@@ -16,11 +16,12 @@ import json
 import os
 import re
 import sys
-import threading
 import time
 import urllib.parse
 import urllib.error
 import urllib.request
+
+import workday_turns as wt
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, "config.json")))
@@ -95,70 +96,6 @@ def http(url, data=None, headers=None, tries=4, timeout=40):
 
 def jget(url, **kw):
     return json.loads(http(url, **kw))
-
-
-# Workday tenants share a few data centers (wd1, wd3, wd5...), and since December 2026 those
-# answer 429 when too many requests arrive at once, whichever employers they are for. So every
-# Workday request goes through one gate per data center: requests start at least `gap` seconds
-# apart, and a 429 pauses the whole data center and widens the gap.
-WD_GAP = float(CFG.get("workdayGapSeconds", 0.5))
-WD_GAP_MAX = float(CFG.get("workdayGapMaxSeconds", 3))
-WD_BUDGET = float(CFG.get("workdayBudgetMinutes", 25)) * 60
-WD_TRIES = 5
-WD_START = time.time()
-
-
-class Gate:
-    def __init__(self, gap):
-        self.lock, self.gap, self.next, self.hits = threading.Lock(), gap, 0.0, 0
-
-    def wait(self, deadline=None):
-        with self.lock:
-            at = max(time.time(), self.next)
-            if deadline and at > deadline:
-                raise RuntimeError("Workday time budget used up before this request")
-            self.next = at + self.gap
-        time.sleep(max(0, at - time.time()))
-
-    def limited(self, sent, retry_after, attempt):
-        """A 429 came back for a request sent at `sent`: pause everyone, once per burst."""
-        with self.lock:
-            self.hits += 1
-            pause = retry_after if retry_after else 15 * 2 ** attempt
-            until = time.time() + min(pause, 120)
-            if sent >= getattr(self, "last_slow", 0):
-                self.gap = min(self.gap * 1.5, max(WD_GAP_MAX, WD_GAP))
-                self.last_slow = time.time()
-            self.next = max(self.next, until)
-
-
-GATES, GATES_LOCK = {}, threading.Lock()
-
-
-def wd_gate(host):
-    parts = host.split(".")
-    dc = parts[1] if len(parts) > 3 else host
-    with GATES_LOCK:
-        return GATES.setdefault(dc, Gate(WD_GAP))
-
-
-def wd_jget(url, data=None):
-    gate = wd_gate(urllib.parse.urlsplit(url).netloc)
-    for i in range(WD_TRIES):
-        gate.wait(WD_START + WD_BUDGET)
-        sent = time.time()
-        try:
-            return jget(url, data=data, tries=1)
-        except urllib.error.HTTPError as e:
-            if e.code != 429 or i == WD_TRIES - 1:
-                if e.code in (400, 401, 403, 404, 410, 422, 429) or i == WD_TRIES - 1:
-                    raise
-                continue
-            ra = (e.headers or {}).get("Retry-After") or ""
-            gate.limited(sent, int(ra) if ra.isdigit() else 0, i)
-        except Exception:
-            if i == WD_TRIES - 1:
-                raise
 
 
 def text_of(s):
@@ -420,83 +357,100 @@ RE_DESC_REMOTE = re.compile(r"work virtually|virtual:|fully remote|100% remote|r
                             r"remote within the (us|u\.s\.|united states)|remote,? (us|u\.s\.|united states)", re.I)
 RE_NATIONWIDE = re.compile(r"anywhere in the (continental )?(us|u\.s\.|united states)|remote role within the (us|united states)|"
                            r"remote (from home )?(anywhere )?(within|across) the (continental )?(us|united states)|nationwide", re.I)
-WD_FULL = set()   # Workday prefixes whose complete posting list was read (absence => closed)
+WD_STATUS = {}   # Workday listing id -> open / closed / unknown, from data/workday.json
 
 
-def workday(w):
-    base = f"https://{w['host']}/wday/cxs/{w['tenant']}/{w['site']}"
-    seen, listing = set(), []
+def wd_describe(w, path, post, p):
+    """A posting's page -> the fields to remember: a candidate, or where it was if the location screen drops it."""
+    locs = [p.get("location", "")] + list(p.get("additionalLocations") or [])
+    t = text_of(p.get("jobDescription"))
+    title = p.get("title") or post.get("title")
+    rid = p.get("jobReqId") or post.get("id")
+    keep = {"id": rid, "title": title}
+    rt = (p.get("remoteType") or "") + " " + " ".join(l for l in locs if l)
+    remote = True if (re.search(r"remote|work at home|work from home|virtual", rt, re.I)
+                      or RE_DESC_REMOTE.search(t[:4000])) else None
+    nationwide = bool(RE_NATIONWIDE.search(t))
+    if nationwide:
+        locs = locs + ["(description says remote anywhere in the US)"]
+    if not loc_ok(locs, remote, w.get("stateRestrictedRemote", False) and not nationwide):
+        return {**keep, "near": [l for l in locs if l][:4]}
+    if remote and not RE_REMOTE.search(" ".join(l for l in locs if l)) and not nationwide:
+        locs = locs + ["(description says remote/virtual)"]
+    return {**keep, "cand": cand(id=f"wd-{w['prefix']}-{rid}", source=f"workday-{w['prefix']}", board=w["tenant"],
+                                 company=w["company"], title=title, locations=locs, workplace=p.get("remoteType", ""),
+                                 url=p.get("externalUrl") or f"https://{w['host']}/{w['site']}{path}",
+                                 posted=norm_date(p.get("startDate")), pay=pay_snips(t), eligibility=elig_snips(t),
+                                 excerpt=excerpt(t))}
 
-    def page(q, off):
-        return wd_jget(f"{base}/jobs", data={"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q})
 
-    def take(jp):
-        for x in jp:
-            p = x.get("externalPath")
-            if p and p not in seen:
-                seen.add(p)
-                listing.append(x)
+def wd_seed(employers, hist):
+    """Listings passed on before data/workday.json existed: look at each one's page to see if it is still open."""
+    for did, h in hist.items():
+        m = re.match(r"https://[^/]+/[^/]+(/job/.+)$", h.get("url") or "")
+        if not did.startswith("wd-") or h.get("closed") or not m:
+            continue
+        pfx, rid = did[3:].split("-", 1)
+        if pfx in employers and not any(p.get("id") == rid for p in employers[pfx].posts.values()):
+            employers[pfx].posts.setdefault(m.group(1), {"id": rid, "seed": True})
 
-    first = page("", 0)
-    total = first.get("total") or 0
-    if total <= 1500:
-        # small enough to read every posting: complete id list, no keyword gaps
-        take(first.get("jobPostings") or [])
-        for off in range(20, total, 20):
-            take(page("", off).get("jobPostings") or [])
-        if len(seen) >= total * 0.95:
-            WD_FULL.add(w["prefix"])
-    else:
-        for q in CFG["workdayQueries"]:
-            j = page(q, 0)
-            take(j.get("jobPostings") or [])
-            for off in range(20, min(j.get("total") or 0, 300), 20):
-                take(page(q, off).get("jobPostings") or [])
-    pre = [x for x in listing if title_ok(x.get("title"), broad=w.get("broad", False))]
-    if w.get("broad"):
-        for x in listing:
-            if title_ok(x.get("title")) and not title_ok(x.get("title"), broad=True):
-                near(w["company"], x.get("title"), "function", [x.get("locationsText", "")], f"https://{w['host']}/{w['site']}{x['externalPath']}")
 
-    def detail(x):
-        j = wd_jget(base + x["externalPath"])
-        p = j.get("jobPostingInfo") or {}
-        locs = [p.get("location", "")] + list(p.get("additionalLocations") or [])
-        t = text_of(p.get("jobDescription"))
-        return x, p, locs, t
+def iso(t):
+    return dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if t else None
 
-    out = []
-    ids = [f"wd-{w['prefix']}-{x['bulletFields'][0]}" for x in listing if x.get("bulletFields")]
-    failed = 0
-    with cf.ThreadPoolExecutor(6) as ex:
-        for fut in [ex.submit(detail, x) for x in pre]:
-            try:
-                x, p, locs, t = fut.result()
-            except Exception:
-                failed += 1
+
+def workday_all(clock=time, send=None):
+    """Read as many Workday employers as the time allows (see workday_turns.py); return all current candidates."""
+    path = os.path.join(OUT, "workday.json")
+    saved = json.load(open(path)) if os.path.exists(path) else {}
+    employers = {w["prefix"]: wt.Employer(w, saved.get(w["prefix"], {}), CFG["workdayQueries"],
+                                          lambda w, t: title_ok(t, broad=w.get("broad", False)), title_ok, wd_describe)
+                 for w in CFG["workday"]}
+    hpath = os.path.join(OUT, "history.json")
+    if os.path.exists(hpath):
+        wd_seed(employers, json.load(open(hpath)))
+    lanes = {}
+    for e in employers.values():
+        parts = e.w["host"].split(".")
+        lanes.setdefault(parts[1] if len(parts) > 3 else e.w["host"], []).append(e)
+    deadline = clock.time() + float(CFG.get("workdayBudgetMinutes", 25)) * 60
+    send = send or (lambda url, data: jget(url, data=data, tries=1))
+
+    def work(dc):
+        lane = wt.Lane(send, clock, deadline, float(CFG.get("workdayGapSeconds", 0.5)), float(CFG.get("workdayGapMaxSeconds", 3)))
+        wt.run_lane(lane, lanes[dc])
+        COUNTS[f"workdayLane:{dc}"] = {"employers": len(lanes[dc]), "accepted": lane.ok, "refused": lane.refused}
+
+    with cf.ThreadPoolExecutor(max(1, len(lanes))) as ex:
+        list(ex.map(work, lanes))
+    now, out, late = clock.time(), [], {}
+    for pfx, e in employers.items():
+        w = e.w
+        e.tidy(now)
+        found = [{**c, "asOf": iso(at)[:10]} for c, at in e.candidates(now)]
+        out += found
+        for path_, p in e.posts.items():
+            if p.get("gone") or p.get("seed"):
                 continue
-            did = f"wd-{w['prefix']}-{p.get('jobReqId')}"
-            ids.append(did)
-            rt = (p.get("remoteType") or "") + " " + " ".join(locs)
-            remote = True if (re.search(r"remote|work at home|work from home|virtual", rt, re.I)
-                              or RE_DESC_REMOTE.search(t[:4000])) else None
-            nationwide = bool(RE_NATIONWIDE.search(t))
-            if nationwide:
-                locs = locs + ["(description says remote anywhere in the US)"]
-            if not loc_ok(locs, remote, w.get("stateRestrictedRemote", False) and not nationwide):
-                near(w["company"], p.get("title") or x.get("title"), "location", locs, p.get("externalUrl") or "")
-                continue
-            if remote and not RE_REMOTE.search(" ".join(locs)) and not nationwide:
-                locs = locs + ["(description says remote/virtual)"]
-            out.append(cand(id=did, source=f"workday-{w['prefix']}", board=w["tenant"], company=w["company"],
-                            title=p.get("title") or x.get("title"), locations=locs, workplace=p.get("remoteType", ""),
-                            url=p.get("externalUrl") or f"https://{w['host']}/{w['site']}{x['externalPath']}",
-                            posted=norm_date(p.get("startDate")), pay=pay_snips(t), eligibility=elig_snips(t), excerpt=excerpt(t)))
-    if failed and failed > len(pre) / 3:
-        raise RuntimeError(f"{failed}/{len(pre)} detail requests failed")
-    note_ids(f"wd-{w['prefix']}", ids)
-    COUNTS[f"workday:{w['prefix']}:all"] = len(listing)
-    COUNTS[f"workday:{w['prefix']}:total"] = total
+            url = f"https://{w['host']}/{w['site']}{path_}"
+            if not e.wanted(p):
+                near(w["company"], p.get("title"), "function", [p.get("loc", "")], url)
+            elif p.get("near"):
+                near(w["company"], p.get("title"), "location", p["near"], url)
+        st = e.statuses(now)
+        WD_STATUS.update({f"wd-{pfx}-{i}": s for i, s in st.items()})
+        note_ids(f"wd-{pfx}", [f"wd-{pfx}-{i}" for i in e.ids | {i for i, s in st.items() if s == "open"}])
+        turn = e.last_turn()
+        COUNTS[f"workday:{pfx}"] = {"candidates": len(found), "lastRead": iso(turn)}
+        if e.s.get("total") is not None:
+            COUNTS[f"workday:{pfx}:total"] = e.s["total"]
+        if now - turn > wt.DAY:
+            late[pfx] = iso(turn)
+            ERRORS[f"workday:{pfx}"] = e.error or ("not read in the last 24 hours (Workday refused requests); last read "
+                                                   + (iso(turn) or "never"))
+    COUNTS["workday"] = {"employers": len(employers), "readInLast24h": len(employers) - len(late),
+                         "notRead": sorted(late)}
+    json.dump({k: e.s for k, e in sorted(employers.items())}, open(path, "w"), indent=0, sort_keys=True)
     return out
 
 
@@ -1633,6 +1587,8 @@ def verify_one(item):
     """Is a tracked listing still open? -> 'open' | 'closed' | 'unknown'."""
     did, url = item["id"], item.get("url") or ""
     fam = did.split("-")[0] if not did.startswith("wd-") else "-".join(did.split("-")[:2])
+    if did in WD_STATUS:
+        return WD_STATUS[did]
     if did in ALL_IDS.get(fam, set()):
         return "open"
     FULL = {"gh": "greenhouse", "lv": "lever", "ab": "ashby", "wk": "workable", "sr": "smartrecruiters",
@@ -1643,22 +1599,7 @@ def verify_one(item):
         bad = [k for k in ERRORS if k.split(":")[0] == FULL[fam]]
         return "unknown" if bad else "closed"
     if fam.startswith("wd-"):
-        if fam[3:] in WD_FULL and f"workday:{fam[3:]}" not in ERRORS:
-            return "closed"   # complete posting list read and the id is not in it
-        m = re.match(r"https://([^/]+)/([^/]+)(/job/.+)$", url)
-        if not m:
-            return "unknown"
-        w = next((w for w in CFG["workday"] if w["host"] == m.group(1)), None)
-        if not w:
-            return "unknown"
-        try:
-            wd_gate(w["host"]).wait(WD_START + WD_BUDGET)
-        except RuntimeError:
-            return "unknown"
-        st, _, body = check_url(f"https://{w['host']}/wday/cxs/{w['tenant']}/{w['site']}{m.group(3)}")
-        if st == 200 and "jobPostingInfo" in body:
-            return "open"
-        return "closed" if st in (403, 404, 410) else "unknown"
+        return "unknown"
     if fam == "or":
         _, pfx, rid = did.split("-", 2)
         c = next((c for c in CFG.get("oracle", []) if c["prefix"] == pfx), None)
@@ -1701,7 +1642,7 @@ def verify_all(cands, today):
     for c in cands:
         h = hist.setdefault(c["id"], {"url": c.get("url") or "", "firstSeen": today})
         h["url"] = c.get("url") or h.get("url", "")
-        h["lastListed"] = today
+        h["lastListed"] = c.get("asOf") or today
         h.pop("closed", None)
     tpath = os.path.join(ROOT, "tracked.json")
     if os.path.exists(tpath):
@@ -1734,7 +1675,6 @@ def main():
     tasks += [(f"lever:{s}", lambda s=s: lever(s)) for s in CFG["lever"]]
     tasks += [(f"ashby:{s}", lambda s=s: ashby(s)) for s in CFG["ashby"]]
     tasks += [(f"workable:{a['account']}", lambda a=a: workable(a)) for a in CFG["workable"]]
-    tasks += [(f"workday:{w['prefix']}", lambda w=w: workday(w)) for w in CFG["workday"]]
     tasks += [(f"talentbrew:{t['prefix']}", lambda t=t: talentbrew(t)) for t in CFG.get("talentbrew", [])]
     tasks += [(f"smartrecruiters:{c['slug']}", lambda c=c: smartrecruiters(c)) for c in CFG.get("smartrecruiters", [])]
     tasks += [(f"bamboohr:{c['slug']}", lambda c=c: bamboohr(c)) for c in CFG.get("bamboohr", [])]
@@ -1753,9 +1693,9 @@ def main():
     if os.environ.get("USAJOBS_KEY") and os.environ.get("USAJOBS_EMAIL"):
         tasks.append(("usajobs", usajobs))
     tasks += [("uhg", uhg), ("zelis", zelis), ("amazon", amazon), ("google", google), ("microsoft", microsoft)]
-    # Workday gets its own pool: its tasks mostly wait on the gates and would hold up everything else
-    with cf.ThreadPoolExecutor(12) as ex, cf.ThreadPoolExecutor(24) as wex:
-        futs = {(wex if k.startswith("workday:") else ex).submit(run_source, k, fn): k for k, fn in tasks}
+    tasks.append(("workday-turns", workday_all))      # all Workday employers; uses its own threads
+    with cf.ThreadPoolExecutor(13) as ex:
+        futs = {ex.submit(run_source, k, fn): k for k, fn in reversed(tasks)}
         for f in cf.as_completed(futs):
             jobs.extend(f.result())
     nk = lambda j: (re.sub(r"[^a-z0-9]", "", (j.get("company") or "").lower())[:14], re.sub(r"[^a-z0-9]", "", (j.get("title") or "").lower()))
@@ -1778,17 +1718,16 @@ def main():
     json.dump({k: sorted(v) for k, v in sorted(ALL_IDS.items())}, open(os.path.join(OUT, "all_ids.json"), "w"))
     verify = verify_all(cands, now[:10])
     json.dump({"checkedAt": now, "status": verify}, open(os.path.join(OUT, "verify.json"), "w"), indent=1)
-    for dc, g in sorted(GATES.items()):
-        COUNTS[f"workdayGate:{dc}"] = {"rateLimited": g.hits, "gapSeconds": round(g.gap, 2)}
-    run = {"fetchedAt": now, "sources": len(tasks), "sourcesFailed": len(ERRORS), "candidates": len(cands),
+    sources = len(tasks) - 1 + len(CFG["workday"])
+    run = {"fetchedAt": now, "sources": sources, "sourcesFailed": len(ERRORS), "candidates": len(cands),
            "errors": ERRORS, "counts": dict(sorted(COUNTS.items()))}
     json.dump(run, open(os.path.join(OUT, "run.json"), "w"), indent=1)
     json.dump(sorted(NEAR, key=lambda n: (n["why"], n["company"], n["title"] or "")), open(os.path.join(OUT, "near_misses.json"), "w"), indent=0)
-    print(f"{now}: {len(tasks)} sources, {len(ERRORS)} failed, {len(cands)} candidates")
+    print(f"{now}: {sources} sources, {len(ERRORS)} failed, {len(cands)} candidates")
     for k, v in ERRORS.items():
         print(f"  FAILED {k}: {v}")
     # Fail the job only if most sources failed (likely a network problem)
-    return 1 if len(ERRORS) > len(tasks) / 2 else 0
+    return 1 if len(ERRORS) > sources / 2 else 0
 
 
 if __name__ == "__main__":

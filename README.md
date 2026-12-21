@@ -15,6 +15,11 @@ A Claude routine reads `data/`, judges fit and updates the job tracker.
   disappeared and records them in `data/verify.json`. `tracked.json` is optional (extra ids to check).
 - The Claude routine only reads this repo (it is public so no credentials are needed); it never pushes.
 - `data/run.json` shows per-source counts and any failures.
+- **Workday takes turns** (`workday_turns.py`): since December 2026 Workday refuses most requests from GitHub's servers, at
+  any speed. Each run reads the employers that have waited longest, starting with the two searches that find senior roles, and
+  saves its place in `data/workday.json`. Employers not reached keep the listings found earlier (`asOf` is when each was last
+  seen or checked). `counts.workday` in `data/run.json` shows how many employers were read in the last 24 hours; one that was not is listed under
+  `errors`. Tests: `python3 -m unittest discover tests`.
 - **Discovery sources** search across employers that are not on the list: 16 investor portfolio job boards (Getro),
   association career centers (AHA, AMGA, APHA, SHSMD, AMCP, CHA, MGMA), Health Tech Nerds, Andrew Hudson's Jobs
   List (Colorado), and remote-job feeds (Himalayas, Remotive, Jobicy). They keep senior, health-related, Colorado/remote
