@@ -204,7 +204,7 @@ class Employer:
         for i, k in enumerate(self.core()):
             at = self.steps.get(k, 0)
             if now - at > CORE_DUE:
-                yield 0, (i, at), k
+                yield 0, (at, i), k
             elif not throttled and now - at > REFRESH:
                 yield 3, (0, at), k
         for path, p in self.posts.items():
@@ -254,8 +254,8 @@ def run_lane(lane, employers):
                  if step not in e.skip]
         if not steps:
             return
-        # new postings alternate with core reads, so neither keeps the other waiting for a day
-        first = [s for s in steps if s[0] == turn % 2]
+        # every third step is a new posting's page, so neither kind keeps the other waiting for a day
+        first = [s for s in steps if s[0] == (1 if turn % 3 == 2 else 0)]
         _, _, n, step = min(first or steps)
         turn += 1
         e = employers[n]

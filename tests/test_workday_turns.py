@@ -123,6 +123,12 @@ class Days(unittest.TestCase):
         self.assertGreater(len(out), 3 * len(fetch.CFG["workday"]) * 0.95)
         self.assertEqual(len(out), len({c["id"] for c in out}))
 
+    def test_heavier_refusals_still_get_round_to_everyone(self):
+        wd = Workday(1, refused={**REFUSED, "wd1": 0.90, "wd5": 0.85})
+        self.day(wd)
+        self.day(wd, START + wt.DAY)
+        self.assertEqual([p for p in fetch.COUNTS["workday"]["notRead"] if fetch.COUNTS[f"workday:{p}"]["lastRead"] is None], [])
+
     def test_one_request_at_a_time_and_steady_pace(self):
         wd = Workday(2)
         self.run_once(wd, START)
