@@ -21,7 +21,7 @@
 "near": [
 "AAO Oak Brook - 2025 Windsor Dr"
 ],
-"seen": 1797961836,
+"seen": 1797963432,
 "title": "Director Managed Health Clinically Integrated Performance Program"
 },
 "/job/Advocate-Christ-Hospital--Medical-Center---4440-W-95th-St/Director-Design---Construction_R295029": {
@@ -128,7 +128,7 @@
 "checked": 1797891909,
 "id": "R290032",
 "loc": "Remote",
-"seen": 1797891985,
+"seen": 1797963430,
 "title": "Real World Data & Evidence Program Delivery & Operations Director, National Center for Clinical Trials (NCCT)"
 },
 "/job/Winston-Salem-NC---1-Medical-Center-Blvd/Associate-Director-Advance-Practice--Full-Time-NP-PA_R274406-1": {
@@ -163,9 +163,9 @@
 }
 },
 "steps": {
-"newest": 1797891964,
-"q:analytics": 1797891976,
-"q:data": 1797891979,
+"newest": 1797963429,
+"q:analytics": 1797963430,
+"q:data": 1797963432,
 "q:data product": 1797891982,
 "q:director": 1797961836,
 "q:informatics": 1797891985,
@@ -1021,8 +1021,13 @@
 "title": "Sr Director, Commercial Technology"
 },
 "/job/Marion-North-Carolina/VP-QA--Americas-ITP_JR-215020-1": {
+"checked": 1797964484,
 "id": "JR-215020",
 "loc": "2 Locations",
+"near": [
+"Marion, North Carolina",
+"Deerfield, Illinois"
+],
 "seen": 1797962270,
 "title": "Vice President, Quality Assurance, ITP Americas"
 },
@@ -1117,11 +1122,35 @@
 }
 },
 "bcbsnc": {
-"posts": {},
+"posts": {
+"/job/Hybrid-Flex---Durham/VP--Business-Operations---Technology-CuraCor-Group_RQ0019963": {
+"checked": 1797964603,
+"id": "RQ0019963",
+"loc": "Hybrid Flex - Durham",
+"near": [
+"Hybrid Flex - Durham"
+],
+"seen": 1797964594,
+"title": "VP, Operations & Technology"
+},
+"/job/Hybrid-Flex---Durham/VP--Care-Delivery---Clinical-Solutions_RQ0019964": {
+"checked": 1797964606,
+"id": "RQ0019964",
+"loc": "Hybrid Flex - Durham",
+"near": [
+"Hybrid Flex - Durham"
+],
+"seen": 1797964594,
+"title": "VP, Care Delivery & Clinical Solutions"
+}
+},
 "steps": {
+"all": 1797964594,
+"newest": 1797964591,
 "q:director": 1797962010,
 "q:vice president": 1797952243
-}
+},
+"total": 35
 },
 "bcbst": {
 "posts": {},
@@ -1187,14 +1216,22 @@
 "title": "Associate Program Director"
 },
 "/job/USA-NC---Durham---Roche-Drive/Senior-Director--Strategy-Operations_R-556266-1": {
+"checked": 1797964487,
 "id": "R-556266",
 "loc": "USA NC - Durham - Roche Drive",
+"near": [
+"USA NC - Durham - Roche Drive"
+],
 "seen": 1797962266,
 "title": "Senior Director, Strategy Operations"
 },
 "/job/USA-NJ---Franklin-Lakes/Director--BD-Excellence-Innovation_R-559587": {
+"checked": 1797964490,
 "id": "R-559587",
 "loc": "USA NJ - Franklin Lakes",
+"near": [
+"USA NJ - Franklin Lakes"
+],
 "seen": 1797962266,
 "title": "Director, BD Excellence Innovation"
 },
@@ -1205,8 +1242,13 @@
 "title": "Senior Director, Transfer Pricing"
 },
 "/job/USA-UT---Sandy/Director--Quality-Technical-Operations_R-562436": {
+"checked": 1797964493,
 "id": "R-562436",
 "loc": "2 Locations",
+"near": [
+"USA UT - Sandy",
+"USA TX - El Paso - Northwestern Dr."
+],
 "seen": 1797962266,
 "title": "Director, Quality Technical Operations"
 }
@@ -1236,6 +1278,12 @@
 "seen": 1797952853,
 "title": "Director, Perioperative Services"
 },
+"/job/Beth-Israel-Deaconess-Medical-Center/Executive-Director--Bowdoin-Street-Community-Health-Center--Dorchester--MA_JR109082": {
+"id": "JR109082",
+"loc": "Beth Israel Deaconess Medical Center",
+"seen": 1797963565,
+"title": "Executive Director: Bowdoin Street Community Health Center; Dorchester, MA"
+},
 "/job/Beth-Israel-Deaconess-Medical-Center/Investment-Director_JR97034": {
 "id": "JR97034",
 "loc": "Beth Israel Deaconess Medical Center",
@@ -1248,6 +1296,12 @@
 "seen": 1797952853,
 "title": "Director, EHR Applications-Willow"
 },
+"/job/Beth-Israel-Lahey-Health/Director--Philanthropy-Major-Gifts-Programs_JR108321": {
+"id": "JR108321",
+"loc": "Beth Israel Lahey Health",
+"seen": 1797963565,
+"title": "Director, Philanthropy Major Gifts Programs"
+},
 "/job/Beth-Israel-Lahey-Health/Executive-Director--Case-Management_JR106045": {
 "id": "JR106045",
 "loc": "Beth Israel Lahey Health",
@@ -1255,16 +1309,52 @@
 "title": "Executive Director, Case Management"
 },
 "/job/Beth-Israel-Lahey-Health/Executive-Director--Digital-Experience_JR101607": {
+"checked": 1797964635,
 "id": "JR101607",
 "loc": "Beth Israel Lahey Health",
+"near": [
+"Beth Israel Lahey Health"
+],
 "seen": 1797952853,
 "title": "Executive Director, Digital Experience"
 },
 "/job/Beth-Israel-Lahey-Health/Executive-Director--Patient-Access-Pre-Arrival-Services_JR95305": {
 "id": "JR95305",
 "loc": "Beth Israel Lahey Health",
-"seen": 1797952853,
+"seen": 1797963565,
 "title": "Executive Director, Patient Access"
+},
+"/job/Beth-Israel-Lahey-Health/Philanthropy-Director-BIDMC_JR102672-1": {
+"id": "JR102672",
+"loc": "2 Locations",
+"seen": 1797963565,
+"title": "Philanthropy Director-Beth Israel Deaconess Medical Center"
+},
+"/job/Beth-Israel-Lahey-Health/VP--Chief-Data-and-AI-Analytics-Officer_JR104987-1": {
+"checked": 1797964227,
+"id": "JR104987",
+"loc": "Beth Israel Lahey Health",
+"near": [
+"Beth Israel Lahey Health"
+],
+"seen": 1797963565,
+"title": "VP, Chief Data and AI Driven Analytics Officer"
+},
+"/job/Beth-Israel-Lahey-Health/Vice-President--Quality--Safety---Patient-Experience_JR103788": {
+"checked": 1797964230,
+"id": "JR103788",
+"loc": "Beth Israel Lahey Health",
+"near": [
+"Beth Israel Lahey Health"
+],
+"seen": 1797963565,
+"title": "Vice President, Quality, Safety & Patient Experience"
+},
+"/job/Core-Physician-Services/Executive-Director--Practice-Operations_JR107982": {
+"id": "JR107982",
+"loc": "Core Physician Services",
+"seen": 1797963565,
+"title": "Executive Director -Practice Operations"
 },
 "/job/Lahey-Clinic/Director--Plant-Operations_JR107208": {
 "id": "JR107208",
@@ -1272,15 +1362,28 @@
 "seen": 1797952853,
 "title": "Director of Plant Operations"
 },
+"/job/Mount-Auburn-Hospital/Laboratory-Director--Mount-Auburn-Hospital_JR105087": {
+"id": "JR105087",
+"loc": "Mount Auburn Hospital",
+"seen": 1797963565,
+"title": "Laboratory Director, Mount Auburn Hospital"
+},
 "/job/Winchester-Hospital/Director--Professional-Development_JR109076": {
 "id": "JR109076",
 "loc": "Winchester Hospital",
 "seen": 1797952853,
 "title": "Director, Professional Development"
+},
+"/job/Winchester-Hospital/Market-Vice-President--Philanthropy_JR96012": {
+"id": "JR96012",
+"loc": "Winchester Hospital",
+"seen": 1797963565,
+"title": "Market Vice President, Philanthropy"
 }
 },
 "steps": {
-"q:director": 1797952853
+"q:director": 1797952853,
+"q:vice president": 1797963565
 }
 },
 "cambiahealth": {
@@ -1293,7 +1396,7 @@
 "Renton, WA",
 "Portland, OR"
 ],
-"seen": 1797961835,
+"seen": 1797963430,
 "title": "Program Director - New APM Development"
 },
 "/job/Salt-Lake-City-UT/Vice-President-Stars-Performance_R-7139": {
@@ -1306,12 +1409,12 @@
 "Renton, WA",
 "Lewiston, ID"
 ],
-"seen": 1797951581,
+"seen": 1797963430,
 "title": "Vice President Stars Performance"
 }
 },
 "steps": {
-"all": 1797951581,
+"all": 1797963430,
 "newest": 1797891856,
 "q:analytics": 1797891866,
 "q:data": 1797891904,
@@ -1321,15 +1424,20 @@
 "q:insights": 1797891913,
 "q:provider data": 1797891917,
 "q:reporting": 1797891919,
-"q:vice president": 1797951580
+"q:vice president": 1797963429
 },
 "total": 67
 },
 "cardinalhealth": {
 "posts": {
 "/job/OH-Dublin-Cardinal-Place/Director--Strategic-Sourcing-Theranostic-Isotopes_20190660": {
+"checked": 1797964792,
 "id": "20190660",
 "loc": "2 Locations",
+"near": [
+"OH-Dublin-Cardinal Place",
+"US-Nationwide-FIELD"
+],
 "seen": 1797952769,
 "title": "Director, Strategic Sourcing Theranostic Isotopes"
 },
@@ -1378,8 +1486,27 @@
 "caresource": {
 "posts": {
 "/job/Remote/Director--Enrollment-Operations-Duals-Special-Needs-Enrollment-Experience-Required-_R13752": {
+"cand": {
+"board": "caresource",
+"company": "CareSource",
+"eligibility": [],
+"excerpt": "Job Summary: \nThe Director, Enrollment Operations provides strategic and operational leadership for enterprise enrollment operations across assigned product lines. This role oversees end-to-end member enrollment operations, data integrity, platform integration, vendor coordination, and regulatory compliance across CMS, state Medicaid agencies, internal systems, and external partners.\n Essential Functions: Lead end-to-end enrollment operations across markets, including lifecycle activities (prospective enrollment, auto-enrollment, disenrollment, reinstatement), ensuring accuracy, timeliness, and SLA adherence.\n Lead integration of enrollment operations for newly acquired or merging health plans, including system alignment, data migration, and process standardization.\n Establish and lead an enterprise enrollment oversight framework, including reconciliation methodologies, cross-system validation, and executive reporting to ensure data integrity across internal systems, CMS platforms, and state MMIS systems (e.g., Facets, MARx, HPMS).\n Establish and execute enrollment operations strategy aligned with product line growth, regulatory requirements, and market expansion.\n Partner with IT to define system enhancements, data governance, and integration strategies supporting scalability and compliance.\n Manage vendor relationships and enrollment partners, ensuring SLA performance and tim",
+"id": "wd-caresource-R13752",
+"locations": [
+"Remote"
+],
+"pay": [
+"$113,000.00 - $197,700"
+],
+"posted": "2026-09-22",
+"source": "workday-caresource",
+"title": "Director, Enrollment Operations(Duals Special Needs Enrollment Experience Required)",
+"url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Director--Enrollment-Operations-Duals-Special-Needs-Enrollment-Experience-Required-_R13752",
+"workplace": "Remote"
+},
+"checked": 1797963783,
 "id": "R13752",
-"seed": true
+"title": "Director, Enrollment Operations(Duals Special Needs Enrollment Experience Required)"
 },
 "/job/Remote/Director--LTSS-Provider-Engagement---Performance--Must-be-able-to-commute-to-Massachusetts-_R14626": {
 "cand": {
@@ -1409,8 +1536,27 @@
 "title": "Director, LTSS Provider Engagement & Performance (Must be able to commute to Massachusetts)"
 },
 "/job/Remote/SVP--Customer-Experience-and-Service-Operations_R14591": {
+"cand": {
+"board": "caresource",
+"company": "CareSource",
+"eligibility": [],
+"excerpt": "Job Summary:\n The SVP, Customer Experience and Service Operations provides enterprise leadership for the strategies, operations, technologies, and regulatory functions that shape member and provider service experiences. The role oversees Grievances and Appeals, Service Excellence, Digital Strategy and Operations, and Customer Care Tools and Technology. This leader establishes an\n integrated vision across service delivery, digital enablement, analytics, process improvement, and compliance to improve outcomes, reduce avoidable contacts, strengthen operational performance, and deliver consistent experiences across channels, markets, and products.\n Essential Functions\n \u2022 Provide enterprise-wide strategic leadership and operational oversight for customer experience and service operations, aligning priorities with corporate goals, market needs, regulatory requirements, and financial objectives\n \u2022 Establish and execute an integrated member and provider service strategy spanning grievances and appeals, service excellence, digital experiences, customer care technology, and issue resolution\n \u2022 Lead a unified omnichannel experience across voice, web, mobile, chat, email, self-service, and back-office interactions\n \u2022 Drive digital transformation by defining roadmaps, investment priorities, business cases, customer journeys, success measures, and operating models\n \u2022 Oversee CRM, self-servic",
+"id": "wd-caresource-R14591",
+"locations": [
+"Remote"
+],
+"pay": [
+"Compensation range $300,000-$500,000"
+],
+"posted": "2026-11-17",
+"source": "workday-caresource",
+"title": "SVP, Customer Experience and Service Operations(Preferred Experience In AI Transformation, Member Experience & Managed Care)",
+"url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/SVP--Customer-Experience-and-Service-Operations_R14591",
+"workplace": "Remote"
+},
+"checked": 1797963786,
 "id": "R14591",
-"seed": true
+"title": "SVP, Customer Experience and Service Operations(Preferred Experience In AI Transformation, Member Experience & Managed Care)"
 }
 },
 "steps": {
@@ -1491,7 +1637,7 @@
 "near": [
 "Remote-FL"
 ],
-"seen": 1797952140,
+"seen": 1797964332,
 "title": "Vice President, Contact Center Platforms"
 },
 "/job/Remote-IL/Director--Community-Relations_1679392": {
@@ -1557,7 +1703,7 @@
 "checked": 1797892091,
 "id": "1676702",
 "loc": "8 Locations",
-"seen": 1797961853,
+"seen": 1797964338,
 "title": "Director, Strategic Product Enablement"
 },
 "/job/Remote-MO/Senior-Director--Business-Operations_1679421": {
@@ -1622,14 +1768,23 @@
 "near": [
 "Remote-NC"
 ],
-"seen": 1797952140,
+"seen": 1797964341,
 "title": "Vice President, Interoperability Strategy and Operations"
 }
 },
 "steps": {
+"newest": 1797964329,
+"q:analytics": 1797964332,
+"q:data": 1797964335,
+"q:data product": 1797964338,
 "q:director": 1797961853,
+"q:informatics": 1797964341,
+"q:insights": 1797964344,
+"q:provider data": 1797964347,
+"q:reporting": 1797964350,
 "q:vice president": 1797952140
-}
+},
+"total": 369
 },
 "cff": {
 "posts": {
@@ -1640,7 +1795,7 @@
 "near": [
 "Atlanta, GA"
 ],
-"seen": 1797951580,
+"seen": 1797963430,
 "title": "Associate Executive Director"
 },
 "/job/Natick-MA/Associate-Executive-Director_JR100697": {
@@ -1650,7 +1805,7 @@
 "near": [
 "Natick, MA"
 ],
-"seen": 1797951580,
+"seen": 1797963430,
 "title": "Associate Executive Director"
 },
 "/job/Palm-Beach-FL/Executive-Director_JR100702": {
@@ -1662,7 +1817,7 @@
 "West Palm Beach, FL",
 "Fort Lauderdale, FL"
 ],
-"seen": 1797951580,
+"seen": 1797963430,
 "title": "Executive Director"
 },
 "/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712": {
@@ -1673,12 +1828,12 @@
 "West Palm Beach, FL",
 "Palm Beach, FL"
 ],
-"seen": 1797951580,
+"seen": 1797963430,
 "title": "Senior Development Director"
 }
 },
 "steps": {
-"all": 1797951580,
+"all": 1797963430,
 "newest": 1797891928,
 "q:director": 1797891845,
 "q:vice president": 1797891847
@@ -1770,6 +1925,16 @@
 "seen": 1797952209,
 "title": "VP of Client Management; O500 (Hybrid; Carolinas)"
 },
+"/job/HKGN-348-Kwun-Tong-Road/Head-of-Product_26014404": {
+"checked": 1797964524,
+"id": "26014404",
+"loc": "HKGN 348 Kwun Tong Road",
+"near": [
+"HKGN 348 Kwun Tong Road"
+],
+"seen": 1797964518,
+"title": "Head of Product"
+},
 "/job/MO-St-Louis-One-Express-Way/Managing-Director--Head-of-Philippines_25009574": {
 "cand": {
 "board": "cigna",
@@ -1818,7 +1983,19 @@
 },
 "checked": 1797951817,
 "id": "26010573",
+"loc": "2 Locations",
+"seen": 1797964585,
 "title": "Global Head of Network"
+},
+"/job/Madrid-Spain/Head-of-Customer-Operations---Experience_26014957-3": {
+"checked": 1797964585,
+"id": "26014957",
+"loc": "Madrid, Spain",
+"near": [
+"Madrid, Spain"
+],
+"seen": 1797964527,
+"title": "Head of Customer Operations & Experience"
 },
 "/job/Plano-TX/Vice-President-of-Existing-Business--U500--Plano--TX--Hybrid_26014392": {
 "checked": 1797952464,
@@ -1860,8 +2037,31 @@
 "checked": 1797962217,
 "id": "26014865",
 "loc": "United States Work at Home",
-"seen": 1797961959,
+"seen": 1797964518,
 "title": "AI Decision Intelligence Product Director"
+},
+"/job/United-States-Work-at-Home/Director--Evernorth-Wholesale-Distribution---Manufacturer-Relations---Remote_26015271": {
+"cand": {
+"board": "cigna",
+"company": "Cigna / Evernorth",
+"eligibility": [],
+"excerpt": "Director, Evernorth Wholesale Distribution & Manufacturer Relations \n Help shape the growth of Evernorth Wholesale Distribution (EWD) by building strategic pharmaceutical manufacturer partnerships and expanding a commercially successful wholesale portfolio. As Director, you will lead the Manufacturer Relations team, own executive relationships with priority manufacturers, and work closely with enterprise Pharma Account Management (PAM) and cross-functional partners to turn new opportunities into contracted, launched, and profitable business. As EWD scales, your leadership scope will expand to broader wholesale business performance and commercial execution.\n Key Responsibilities \n Manufacturer Portfolio Strategy: Set portfolio priorities, manufacturer assignments, and opportunity criteria; guide account strategies and business cases to advance growth, revenue, and margin objectives.\n Executive Manufacturer Partnerships: Build and maintain senior-level manufacturer relationships, lead strategic business discussions, and resolve significant issues and escalations.\n Team Leadership: Lead, coach, and develop Manufacturer Relations Senior Advisors; establish clear ownership, performance expectations, consistent account planning, and pipeline management practices.\n Opportunity Commercialization: Guide manufacturer and product opportunities from evaluation through contracting support, ",
+"id": "wd-cigna-26015271",
+"locations": [
+"United States Work at Home"
+],
+"pay": [],
+"posted": "2026-12-21",
+"source": "workday-cigna",
+"title": "Director, Evernorth Wholesale Distribution & Manufacturer Relations - Remote",
+"url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Director--Evernorth-Wholesale-Distribution---Manufacturer-Relations---Remote_26015271",
+"workplace": "Remote"
+},
+"checked": 1797964512,
+"id": "26015271",
+"loc": "United States Work at Home",
+"seen": 1797964448,
+"title": "Director, Evernorth Wholesale Distribution & Manufacturer Relations - Remote"
 },
 "/job/United-States-Work-at-Home/Director--Provider-Engagement--Matrix-GPO_26015173": {
 "cand": {
@@ -1883,14 +2083,23 @@
 "checked": 1797962220,
 "id": "26015173",
 "loc": "United States Work at Home",
-"seen": 1797961959,
+"seen": 1797964585,
 "title": "Director, Provider Engagement, Matrix GPO"
 }
 },
 "steps": {
+"newest": 1797964448,
+"q:analytics": 1797964512,
+"q:data": 1797964515,
+"q:data product": 1797964518,
 "q:director": 1797961959,
+"q:informatics": 1797964524,
+"q:insights": 1797964527,
+"q:provider data": 1797964585,
+"q:reporting": 1797964588,
 "q:vice president": 1797952209
-}
+},
+"total": 472
 },
 "cityblockhealth": {
 "posts": {
@@ -2006,9 +2215,29 @@
 "cvs": {
 "posts": {
 "/job/CT---Hartford/Lead-Director---Program-Project-Management_R1135012-1": {
+"cand": {
+"board": "cvshealth",
+"company": "CVS Health",
+"eligibility": [],
+"excerpt": "We\u2019re reimagining health care, making it more affordable, accessible, and connected. At CVS Health\u00ae, you\u2019ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger \u2014 helping to simplify health care one person, one family and one community at a time.\n Position Summary\n The Lead Director, Medicaid Implementation leads the team responsible for planning and executing Medicaid implementations from intake through operational stabilization. This leader establishes a consistent implementation approach, translates contractual and business requirements into executable plans, and coordinates cross-functional program design and delivery across Medicaid Product, Clinical Operations, Technology, Compliance, Communications, and other enterprise partners. The role is accountable for implementation governance, state-specific readiness, dependency and risk management, executive reporting, and successful transition to business owners following go-live. Work is performed in close partnership with our Medicaid product, care management and utilization management partners.\n Key Responsibilities\n Implementation leadership: Lead end-to-end implementation planning and execution for new Medicaid markets, expansions, regulatory commitments, and significant busine",
+"id": "wd-cvs-R1135012",
+"locations": [
+"CT - Hartford",
+"(description says remote/virtual)"
+],
+"pay": [
+"$100,000.00 - $231,540"
+],
+"posted": "2026-12-21",
+"source": "workday-cvs",
+"title": "Lead Director - Program/Project Management",
+"url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Lead-Director---Program-Project-Management_R1135012-1",
+"workplace": "Remote/Hybrid"
+},
+"checked": 1797964086,
 "id": "R1135012",
 "loc": "CT - Hartford",
-"seen": 1797892219,
+"seen": 1797963574,
 "title": "Lead Director - Program/Project Management"
 },
 "/job/CT---Hartford/Lead-Director--Digital-Product_R1080649-1": {
@@ -2081,9 +2310,29 @@
 "title": "Lead Director, ABX Performance & Value Realization"
 },
 "/job/Chicago-525-West-Monroe/Executive-Director---Product-Management_R1131170": {
+"cand": {
+"board": "cvshealth",
+"company": "CVS Health",
+"eligibility": [],
+"excerpt": "We\u2019re reimagining health care, making it more affordable, accessible, and connected. At CVS Health\u00ae, you\u2019ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger \u2014 helping to simplify health care one person, one family and one community at a time.\n CVS Health is recruiting for an Executive Director, Product Management. As a key member of the Digital, Data, Analytics and Technology (\u201cDDAT\u201d) team, this role will join a dynamic organization committed to the acceleration of business growth, enhancement of the customer experiences, and enablement of operational efficiencies by powering CVS Health to be a \u2018digital first, technology forward and data driven\u2019 company. \n The Executive Director, Technology Product Management for Payor and Life Sciences plays a pivotal role in shaping the strategic direction and execution of PBM Client Reporting and Payor Care Management product portfolio. They are responsible for defining desirable, viable, feasible, and sustainable technology solutions across the product lines that meet customer needs and achieve business objectives. \n Responsibilities: \n Product Vision, Strategy, and Roadmaps \n \u2022 Defines clear visions, strategies, and roadmaps that align to the business vision and objectives\n \u2022 Prioritizes in",
+"id": "wd-cvs-R1131170",
+"locations": [
+"Chicago-525 West Monroe",
+"(description says remote/virtual)"
+],
+"pay": [
+"$175,100.00 - $334,750"
+],
+"posted": "2026-12-21",
+"source": "workday-cvs",
+"title": "Executive Director - Product Management",
+"url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Chicago-525-West-Monroe/Executive-Director---Product-Management_R1131170",
+"workplace": "Remote/Hybrid"
+},
+"checked": 1797964089,
 "id": "R1131170",
 "loc": "Chicago-525 West Monroe",
-"seen": 1797892219,
+"seen": 1797963574,
 "title": "Executive Director - Product Management"
 },
 "/job/FL---Work-from-home/Executive-Director-Digital-Product-Growth-and-Membership_R1080859": {
@@ -2323,8 +2572,12 @@
 "title": "VP, Chief Financial Officer - Health100"
 },
 "/job/MO---Florissant/Population-Health-Director--Field_R1057018": {
+"checked": 1797964632,
 "id": "R1057018",
 "loc": "MO - Florissant",
+"near": [
+"MO - Florissant"
+],
 "seen": 1797952869,
 "title": "Population Health Director, Field"
 },
@@ -2351,6 +2604,8 @@
 },
 "checked": 1797962233,
 "id": "R1106766",
+"loc": "MO - Work from home",
+"seen": 1797963574,
 "title": "Executive Director, Network Management - Missouri and Illinois"
 },
 "/job/NC---Cary/Lead-Director---D-SNP-Market-Lead_R1106834": {
@@ -2415,6 +2670,16 @@
 "checked": 1797962266,
 "id": "R0993159",
 "title": "Lead Director, Change Management & Communication"
+},
+"/job/NY---New-York/Director-Product-Management_R1134966": {
+"checked": 1797964092,
+"id": "R1134966",
+"loc": "NY - New York",
+"near": [
+"NY - New York"
+],
+"seen": 1797963574,
+"title": "Director Product Management"
 },
 "/job/NY---New-York/Lead-Director--Enterprise-Strategy--digital-product-_R1083071": {
 "checked": 1797962303,
@@ -2542,15 +2807,65 @@
 "seen": 1797952869,
 "title": "Vice President, Interoperability"
 },
+"/job/Work-At-Home-Illinois/Meritain-National-Accounts-Director_R1126655": {
+"cand": {
+"board": "cvshealth",
+"company": "CVS Health",
+"eligibility": [],
+"excerpt": "We\u2019re reimagining health care, making it more affordable, accessible, and connected. At CVS Health\u00ae, you\u2019ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger \u2014 helping to simplify health care one person, one family and one community at a time.\n Position Summary - Meritain National Accounts Director \n **Qualified candidates will sit in the Central region to East Coast due to Book of Business**\n **In addition to a base salary, this role is eligible for Sales Incentive Compensation**\n \u00b7 The Account Director develops and implements account management and cross/up sell strategies to build and maintain strong external and internal relationships to achieve customer satisfaction, revenue, membership, and earnings objectives for existing customers in assigned business segments, products, and geographies for a base of large market or multi-product and geography accounts.\n \u00b7 Serves as the primary interface for all products and services and creates demand for the organization's products and services by raising their profile with customers. Expert level in Self-Funding.\n Fundamental Components: \n \u00b7 Develops and executes account management strategy for a strategic, multi-geography or high tier book of business to include discussions on service",
+"id": "wd-cvs-R1126655",
+"locations": [
+"Work At Home-Illinois",
+"Work At Home-Oklahoma",
+"Work At Home-Texas",
+"Work At Home-Minnesota",
+"Work At Home-Kansas",
+"Work At Home-Indiana",
+"Work At Home-Missouri"
+],
+"pay": [
+"$54,400.00 - $139,240"
+],
+"posted": "2026-12-22",
+"source": "workday-cvs",
+"title": "Meritain National Accounts Director",
+"url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Illinois/Meritain-National-Accounts-Director_R1126655",
+"workplace": "Remote"
+},
+"checked": 1797964095,
+"id": "R1126655",
+"loc": "7 Locations",
+"seen": 1797963574,
+"title": "Meritain National Accounts Director"
+},
 "/job/Work-At-Home-Rhode-Island/Lead-Director--Payer-Relations_R1033773": {
+"cand": {
+"board": "cvshealth",
+"company": "CVS Health",
+"eligibility": [],
+"excerpt": "We\u2019re reimagining health care, making it more affordable, accessible, and connected. At CVS Health\u00ae, you\u2019ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger \u2014 helping to simplify health care one person, one family and one community at a time.\n Position Summary \n The Lead Director, Payer Relations is responsible for leading strategic relationships and contract negotiations with pharmacy benefit managers (PBMs), health plans, insurance carriers, Medicaid programs, and other payer organizations. This role drives financial performance, network positioning, and long-term business growth through effective negotiation, relationship management, and commercial strategy. The ideal candidate is an experienced healthcare leader with deep expertise in payer contracting, financial accountability, and executive-level stakeholder engagement.\n What You'll Gain \n Opportunity to influence enterprise-wide payer strategy and financial outcomes\n Exposure to senior healthcare executives and industry-leading payer organizations\n Ability to mentor and develop future payer relations leaders\n Roles & Responsibilities \n Lead contract negotiations and manage an assigned portfolio of payer relationships, ensuring favorable rates, terms, and business outcomes",
+"id": "wd-cvs-R1033773",
+"locations": [
+"Work At Home-Rhode Island"
+],
+"pay": [
+"$100,000.00 - $231,540"
+],
+"posted": "2026-12-21",
+"source": "workday-cvs",
+"title": "Lead Director, Payer Relations",
+"url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Rhode-Island/Lead-Director--Payer-Relations_R1033773",
+"workplace": "Remote"
+},
+"checked": 1797964215,
 "id": "R1033773",
 "loc": "Work At Home-Rhode Island",
-"seen": 1797892219,
+"seen": 1797963574,
 "title": "Lead Director, Payer Relations"
 }
 },
 "steps": {
-"q:director": 1797892219,
+"q:director": 1797963574,
 "q:vice president": 1797952869
 }
 },
@@ -2563,6 +2878,8 @@
 "title": "Global DBS Director"
 },
 "/job/Austin-Texas-United-States/Sr-Program-Manager--Chief-Innovation-Office--CIO----Neurodegenerative-Disease--Innovation-_R1323378-1": {
+"checked": 1797963922,
+"gone": 1797963922,
 "id": "R1323378",
 "seed": true
 },
@@ -2579,14 +2896,22 @@
 "title": "Vice President, Information Technology"
 },
 "/job/Eindhoven-Netherlands/Senior-Director-Quality_R1324625": {
+"checked": 1797964234,
 "id": "R1324625",
 "loc": "Eindhoven, Netherlands",
+"near": [
+"Eindhoven, Netherlands"
+],
 "seen": 1797962947,
 "title": "Senior Director Quality"
 },
 "/job/Lodi-California-United-States/Senior-Director--Quality-Systems_R1324860": {
+"checked": 1797964236,
 "id": "R1324860",
 "loc": "Lodi, California, United States",
+"near": [
+"Lodi, California, United States"
+],
 "seen": 1797962947,
 "title": "Senior Director, Quality Systems"
 },
@@ -2609,16 +2934,59 @@
 "title": "Director, Laboratory & Health System Value Demonstration"
 },
 "/job/USA---Remote/Director-Americas-Benefits-Strategy---Enterprise-Initiatives_R1319769": {
+"cand": {
+"board": "danaher",
+"company": "Danaher",
+"eligibility": [],
+"excerpt": "Bring more to life. \n At Danaher, our work saves lives. And each of us plays a part. Fueled by our culture of continuous improvement, we turn ideas into impact \u2013 innovating at the speed of life. \n Our 60,000+ associates work across the globe at more than 15 unique businesses within life sciences, diagnostics, and biotechnology. \n Are you ready to accelerate your potential and make a real difference? At Danaher, you can build an incredible career at a leading science and technology company, where we\u2019re committed to hiring and developing from within. You\u2019ll thrive in a culture of belonging where you and your unique viewpoint matter. \n Learn about the Danaher Business Syste m which makes everything possible.\n As the Director Americas Benefits Strategy & Enterprise Initiatives you\u2019ll design and deliver health and welfare programs that truly matter balancing cost, compliance, innovation, and associate experience across the Americas. With a primary focus on the U.S., and support for Canada, Brazil, and Mexico, you\u2019ll lead end\u2011to\u2011end benefit initiatives, partner deeply across HR and Finance, and use data to drive smarter decisions. If you thrive in complex environments, enjoy ownership, and want to shape the future of benefits at scale, this role is for you. You won\u2019t just manage programs - you\u2019ll shape strategy, influence leaders, and improve the everyday experience of associates acr",
+"id": "wd-danaher-R1319769",
+"locations": [
+"USA - Remote",
+"Washington DC, United States"
+],
+"pay": [
+"The annual salary range for this role is $180,000.00 - $220,000"
+],
+"posted": "2026-09-28",
+"source": "workday-danaher",
+"title": "Director Americas Benefits Strategy & Enterprise Initiatives",
+"url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/USA---Remote/Director-Americas-Benefits-Strategy---Enterprise-Initiatives_R1319769",
+"workplace": ""
+},
+"checked": 1797963926,
 "id": "R1319769",
-"seed": true
+"title": "Director Americas Benefits Strategy & Enterprise Initiatives"
 },
 "/job/USA---Remote/Government-Programs-Director_R1322721": {
+"cand": {
+"board": "danaher",
+"company": "Danaher",
+"eligibility": [],
+"excerpt": "Bring more to life. \n Are you ready to accelerate your potential and make a real difference within life sciences, diagnostics and biotechnology?\n At Cepheid, one of Danaher\u2019s 15+ operating companies, our work saves lives\u2014and we\u2019re all united by a shared commitment to innovate for tangible impact. \n You\u2019ll thrive in a culture of belonging where you and your unique viewpoint matter. And by harnessing Danaher\u2019s system of continuous improvement, you help turn ideas into impact \u2013 innovating at the speed of life.\n At Cepheid, we are passionate about improving health care through fast, accurate, molecular diagnostic systems and tests. As a member of our team, you\u2019ll get to make an immediate, measurable impact on a global scale, within an environment that fosters career growth and development. Our mission drives us to develop groundbreaking solutions for the world\u2019s most complex health challenges. Together, we bring MORE change to the world. \n Learn about the Danaher Business Syste m which makes everything possible.\n The Government Programs Director is responsible for managing major technical development and operations programs for government agencies, including program design, scheduling, resource management and costing. This role leads and facilitates cross-functional technical and non-technical teams to achieve program objectives, oversees milestones and contractual deliverables, mo",
+"id": "wd-danaher-R1322721",
+"locations": [
+"USA - Remote"
+],
+"pay": [
+"The annual salary range for this role is $148,500 - $190,000"
+],
+"posted": "2026-11-17",
+"source": "workday-danaher",
+"title": "Government Programs Director",
+"url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/USA---Remote/Government-Programs-Director_R1322721",
+"workplace": ""
+},
+"checked": 1797963928,
 "id": "R1322721",
-"seed": true
+"title": "Government Programs Director"
 },
 "/job/Washington-DC-United-States/Director--AI-Product-Manager_R1323560": {
+"checked": 1797964357,
 "id": "R1323560",
 "loc": "Washington DC, United States",
+"near": [
+"Washington DC, United States"
+],
 "seen": 1797962947,
 "title": "Director, AI Product Manager"
 }
@@ -2657,9 +3025,13 @@
 "title": "Director, Strategy and Special Projects"
 },
 "/job/02889---Dream-Team-Group-Office/Director-of-Startegy_R0490531": {
+"checked": 1797963934,
 "id": "R0490531",
 "loc": "02889 - Dream Team Group Office",
-"seen": 1797952887,
+"near": [
+"02889 - Dream Team Group Office"
+],
+"seen": 1797963638,
 "title": "Director of Strategy"
 },
 "/job/05555---Casa-del-Mundo-Office-Denver-HQ/Director--Corporate-Strategy_R0465041": {
@@ -2689,9 +3061,31 @@
 "title": "Director, Corporate Strategy"
 },
 "/job/05555---Casa-del-Mundo-Office-Denver-HQ/Director--Technology-Change---Transformation_R0489495": {
+"cand": {
+"board": "davita",
+"company": "DaVita",
+"eligibility": [
+"12/21/2026&#xa;2000 16th Street, Denver, Colorado, 80202, United States of America&#xa; About DaVita & DaVita Technology",
+"&#xa;&#xa;&#xa; Colorado Residents: Please do not respond to any questions in this initial application that may seek age-identifying information such as age, date of birth, or dates of school attendance or graduation"
+],
+"excerpt": "Posting Date \n12/21/2026&#xa;2000 16th Street, Denver, Colorado, 80202, United States of America&#xa; About DaVita & DaVita Technology\n At DaVita, we often say that we are a community first and a company second. We care for our teammates with the same intensity with which we care for our patients.\n DaVita Technology is at the heart of our mission, undergoing a massive, multi-year transformation\u2014 Tech of the Future (ToTF) . Having recently unified our digital and IT capabilities into a modern, product-centric organization, we are accelerating how we deliver clinical and business value across kidney care. With major enterprise shifts underway\u2014spanning modern Product Development Life Cycle (PDLC) evolution, artificial intelligence integration, data modernization, and enterprise workforce redesign\u2014we are building a proactive engine of transformation.\n Role Overview\n We are seeking an exceptional Director, Technology Change & Transformation to join our tight-knit Technology Change Management & Transformation team. This is a senior, Director-equivalent Individual Contributor (IC) role designed for a master practitioner who excels at the intersection of enterprise transformation strategy and rigorous, ground-level change delivery.\n In technology organizations, transformations frequently falter when senior leaders remain at 30,000 feet, disconnected from the reality of engineering squa",
+"id": "wd-davita-R0489495",
+"locations": [
+"05555 - Casa del Mundo Office (Denver HQ)"
+],
+"pay": [
+"&#xa;The Salary Range for the role is $129,000.00 - $205,000"
+],
+"posted": "2026-12-21",
+"source": "workday-davita",
+"title": "Director, Technology Change & Transformation",
+"url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Director--Technology-Change---Transformation_R0489495",
+"workplace": "Hybrid"
+},
+"checked": 1797963937,
 "id": "R0489495",
 "loc": "05555 - Casa del Mundo Office (Denver HQ)",
-"seen": 1797892586,
+"seen": 1797963638,
 "title": "Director, Technology Change & Transformation"
 },
 "/job/05555---Casa-del-Mundo-Office-Denver-HQ/Director-Sr-Director-of-Special-Projects--Clinical-Strategy-and-Value-Based-Care_R0481688": {
@@ -2715,7 +3109,7 @@
 "/job/05555---Casa-del-Mundo-Office-Denver-HQ/Sr-Director--TM-Relations_R0491201": {
 "id": "R0491201",
 "loc": "05555 - Casa del Mundo Office (Denver HQ)",
-"seen": 1797892586,
+"seen": 1797963638,
 "title": "Sr Director, TM Relations"
 },
 "/job/09567---Denver-HQ-Non-CA-or-CO-Remote/Director--Learning-Technology_R0472493": {
@@ -2776,7 +3170,7 @@
 }
 },
 "steps": {
-"q:director": 1797892586,
+"q:director": 1797963638,
 "q:vice president": 1797952887
 }
 },
@@ -2808,12 +3202,12 @@
 "checked": 1797893075,
 "id": "R18174",
 "loc": "Denver Health Medical Plan - 601 Broadway, Denver, CO 80203",
-"seen": 1797892768,
+"seen": 1797963650,
 "title": "Senior Director, Health Plan Utilization Management - Denver Health Medical Plan (Must Live in Colorado.  Weekly On Site Requirement)"
 }
 },
 "steps": {
-"q:director": 1797892768,
+"q:director": 1797963650,
 "q:vice president": 1797952893
 }
 },
@@ -2871,14 +3265,22 @@
 "edwards": {
 "posts": {
 "/job/USA---California--Irvine/Director--Strategy_Req-53005": {
+"checked": 1797964114,
 "id": "Req-53005",
 "loc": "USA - California \u2013 Irvine",
+"near": [
+"USA - California \u2013 Irvine"
+],
 "seen": 1797951766,
 "title": "Director, Strategy"
 },
 "/job/USA---California--Irvine/Senior-Director-Strategy--Advanced-Innovation-and-Technology_Req-53118": {
+"checked": 1797964117,
 "id": "Req-53118",
 "loc": "USA - California \u2013 Irvine",
+"near": [
+"USA - California \u2013 Irvine"
+],
 "seen": 1797951766,
 "title": "Senior Director Strategy, Advanced Innovation and Technology"
 }
@@ -2891,9 +3293,13 @@
 "elv": {
 "posts": {
 "/job/FL-LAKE-MARY-3200-LAKE-EMMA-RD-STE-1000/Trade-Director-CarelonRx_JR209897": {
+"checked": 1797964219,
 "id": "JR209897",
 "loc": "FL-LAKE MARY, 3200 LAKE EMMA RD, STE 1000",
-"seen": 1797891844,
+"near": [
+"FL-LAKE MARY, 3200 LAKE EMMA RD, STE 1000"
+],
+"seen": 1797963568,
 "title": "Trade Director CarelonRx"
 },
 "/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Cost-of-Care-Director_JR215616": {
@@ -2903,9 +3309,35 @@
 "title": "Cost of Care Director"
 },
 "/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Staff-VP-Business-Improvement--US-_JR210413": {
+"cand": {
+"board": "elevancehealth",
+"company": "Elevance Health",
+"eligibility": [],
+"excerpt": "Anticipated End Date: \n2027-01-16 \n Position Title: \nStaff VP Business Improvement (US) \n Job Description: \n Staff VP Business Improvement- Federal Employee Program (FEP) \n Location : This role requires associates to be in-office 3 days per week, fostering collaboration and connectivity, while providing flexibility to support productivity and work-life balance. This approach combines structured office engagement with the autonomy of virtual work, promoting a dynamic and adaptable workplace \n Please note that per our policy on hybrid/virtual work, candidates not within a reasonable commuting distance from the posting location(s) will not be considered for employment, unless accommodation is granted as required by law. \n The Federal Employee Program (FEP) provides health benefits to federal employees, retirees, and their families. Through its longstanding partnership with the federal government, FEP offers nationwide coverage and access to a broad network of providers, with a focus on delivering quality, affordable care.\n The Staff VP Business Improvement will lead FEP's Execution & Enablement team, which turns priorities into results through portfolio governance, agile delivery, and business readiness. The leader owns day-1 readiness for each major release. Responsible for day-to-day leadership, direction and oversight for business improvement managing a portfolio of large enter",
+"id": "wd-elv-JR210413",
+"locations": [
+"IN-INDIANAPOLIS, 220 VIRGINIA AVE",
+"NY-LATHAM, 15 PLAZA DR",
+"OH-MASON, 4361 IRWIN SIMPSON RD",
+"OH-CINCINNATI, 3075 VANDERCAR WAY",
+"VA-RICHMOND, 2015 STAPLES MILL RD,",
+"IL-CHICAGO, 233 S WACKER DR, STE 3700",
+"ME-SOUTH PORTLAND, 2 GANNETT DR",
+"(description says remote anywhere in the US)"
+],
+"pay": [
+"rson or virtually in the below locations, the salary* range for this specific position is $186,800 - $380,220"
+],
+"posted": "2026-12-21",
+"source": "workday-elv",
+"title": "Staff VP Business Improvement (US)",
+"url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Staff-VP-Business-Improvement--US-_JR210413",
+"workplace": ""
+},
+"checked": 1797964221,
 "id": "JR210413",
 "loc": "7 Locations",
-"seen": 1797891844,
+"seen": 1797963568,
 "title": "Staff VP Business Improvement (US)"
 },
 "/job/KS-OVERLAND-PARK-5901-COLLEGE-BLVD-STE-315/Director-Network-Management--Kansas--KS---Missouri--MO---Nebraska--NE----Wellpoint-Federal_JR215415": {
@@ -3012,9 +3444,27 @@
 "title": "Director Network Management-NV, OR, UT"
 },
 "/job/TN-NASHVILLE-22-CENTURY-BLVD-STE-310/Business-Strategy-Plan-Director---CareBridge-Corporate-Strategy-and-Growth_JR212350": {
+"cand": {
+"board": "elevancehealth",
+"company": "Elevance Health",
+"eligibility": [],
+"excerpt": "Anticipated End Date: \n2027-01-01 \n Position Title: \nBusiness Strategy Plan Director - CareBridge Corporate Strategy and Growth \n Job Description: \n Business Strategy Plan Director - CareBridge Corporate Strategy and Growth \n Location: This role enables associates to work virtually full-time, except for required in-person training sessions, providing maximum flexibility and autonomy. This approach promotes productivity, supports work-life integration, and ensures essential face-to-face onboarding and skill development. Alternate locations may be considered if candidates reside within a commuting distance from an office. \n Please note that per our policy on hybrid/virtual work, candidates not within a reasonable commuting distance from the posting location(s) will not be considered for employment, unless an accommodation is granted as required by law.\n The Business Strategy Plan Director will be responsible for business unit strategic planning, growth initiatives, and customer insight work, supporting CareBridge, a value-based care organization focused on improving outcomes for individuals with complex health and long-term care needs. This highly analytical, execution-oriented role partners with senior CareBridge and Elevance leadership to drive strategic growth, market expansion, and transformation initiatives, supporting CareBridge's continued growth and partnership with Eleva",
+"id": "wd-elv-JR212350",
+"locations": [
+"TN-NASHVILLE, 22 CENTURY BLVD, STE 310",
+"(description says remote/virtual)"
+],
+"pay": [],
+"posted": "2026-12-21",
+"source": "workday-elv",
+"title": "Business Strategy Plan Director - CareBridge Corporate Strategy and Growth",
+"url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/TN-NASHVILLE-22-CENTURY-BLVD-STE-310/Business-Strategy-Plan-Director---CareBridge-Corporate-Strategy-and-Growth_JR212350",
+"workplace": ""
+},
+"checked": 1797964224,
 "id": "JR212350",
 "loc": "TN-NASHVILLE, 22 CENTURY BLVD, STE 310",
-"seen": 1797891844,
+"seen": 1797963568,
 "title": "Business Strategy Plan Director - CareBridge Corporate Strategy and Growth"
 },
 "/job/TN-NASHVILLE-22-CENTURY-BLVD-STE-310/Business-Strategy-Plan-Director---CareBridge-Operations-Strategy---Transformation_JR212606-1": {
@@ -3041,15 +3491,19 @@
 }
 },
 "steps": {
-"q:director": 1797891844,
+"q:director": 1797963568,
 "q:vice president": 1797952860
 }
 },
 "enovis": {
 "posts": {
 "/job/San-Daniele-del-Friuli-Friuli-Venezia-Giulia-Italy/Director-Quality-Assurance_R0034532": {
+"checked": 1797963573,
 "id": "R0034532",
 "loc": "San Daniele del Friuli, Friuli Venezia-Giulia, Italy",
+"near": [
+"San Daniele del Friuli, Friuli Venezia-Giulia, Italy"
+],
 "seen": 1797951979,
 "title": "Director Quality Assurance"
 }
@@ -3061,16 +3515,32 @@
 },
 "ensemblehp": {
 "posts": {
+"/job/Austin-TX/Head-of-Applied-AI_R052401": {
+"checked": 1797964821,
+"id": "R052401",
+"loc": "Austin, TX",
+"near": [
+"Austin, TX"
+],
+"seen": 1797964831,
+"title": "Head of Applied AI"
+},
+"/job/Austin-TX/Head-of-Operator-Engagement_R052400-1": {
+"id": "R052400",
+"loc": "Austin, TX",
+"seen": 1797964821,
+"title": "Head of Operator Engagement"
+},
 "/job/Cincinnati-OH/Director-I--Client-Delivery_R038652": {
 "id": "R038652",
 "loc": "Cincinnati, OH",
-"seen": 1797962047,
+"seen": 1797964821,
 "title": "Director I, Client Delivery"
 },
 "/job/Kansas-City-MO/Director-Regional-Practice_R054618": {
 "id": "R054618",
 "loc": "Kansas City, MO",
-"seen": 1797962047,
+"seen": 1797964828,
 "title": "Director Regional Practice"
 },
 "/job/Memphis-TN/Director--Client-Coding-Integrations_R041869": {
@@ -3082,7 +3552,7 @@
 "/job/Remote---Nationwide/Director--Accounts-Receivable_R054291": {
 "id": "R054291",
 "loc": "Remote - Nationwide",
-"seen": 1797962047,
+"seen": 1797964834,
 "title": "Director, Accounts Receivable"
 },
 "/job/Remote---Nationwide/Director--Client-Delivery_R055376": {
@@ -3094,7 +3564,7 @@
 "/job/Remote---Nationwide/Director--Coding_R051908": {
 "id": "R051908",
 "loc": "Remote - Nationwide",
-"seen": 1797962047,
+"seen": 1797964633,
 "title": "Director, Coding"
 },
 "/job/Remote---Nationwide/Director--Coding_R051951-1": {
@@ -3102,6 +3572,32 @@
 "loc": "Remote - Nationwide",
 "seen": 1797962047,
 "title": "Director, Coding"
+},
+"/job/Remote---Nationwide/Director--Virtual-Utilization-Review--Pediatric-focused-_R055846": {
+"cand": {
+"board": "ensemblehp",
+"company": "Ensemble Health Partners",
+"eligibility": [],
+"excerpt": "Thank you for considering a career at Ensemble! \n Ensemble is a leading provider of technology-enabled revenue cycle management solutions for health systems, including hospitals and affiliated physician groups. They offer end-to-end revenue cycle solutions as well as a comprehensive suite of point solutions to clients across the country.\n Ensemble keeps communities healthy by keeping hospitals healthy. We recognize that healthcare requires a human touch, and we believe that every touch should be meaningful. This is why our people are the most important part of who we are. By empowering them to challenge the status quo, we know they will be the difference!\n O.N.E Purpose:\n Customer Obsession: Consistently provide exceptional experiences for our clients, patients, and colleagues by understanding their needs and exceeding their expectations.\n Embracing New Ideas: Continuously innovate by embracing emerging technology and fostering a culture of creativity and experimentation.\n Striving for Excellence: Execute at a high level by demonstrating our \u201cBest in KLAS\u201d Ensemble Difference Principles and consistently delivering outstanding results.\n Total Base Pay Range: \n$115,000.00-$172,500.00 \n The Opportunity: \n By embodying our core purpose of customer obsession, driving innovation, and delivering excellence, you will help ensure that every touchpoint is meaningful and contributes to ou",
+"id": "wd-ensemblehp-R055846",
+"locations": [
+"Remote - Nationwide"
+],
+"pay": [
+"$115,000.00-$172,500",
+"**This position pays between $101,600 - $142,000 based on experience, and is eligible for annual incentives"
+],
+"posted": "2026-12-17",
+"source": "workday-ensemblehp",
+"title": "Director, Virtual Utilization Review (Pediatric-focused)",
+"url": "https://ensemblehp.wd5.myworkdayjobs.com/EnsembleHealthPartnersCareers/job/Remote---Nationwide/Director--Virtual-Utilization-Review--Pediatric-focused-_R055846",
+"workplace": ""
+},
+"checked": 1797964694,
+"id": "R055846",
+"loc": "Remote - Nationwide",
+"seen": 1797964828,
+"title": "Director, Virtual Utilization Review (Pediatric-focused)"
 },
 "/job/Remote---Nationwide/Director--Virtual-Utilization-Review_R054406-1": {
 "checked": 1797951896,
@@ -3131,31 +3627,39 @@
 },
 "checked": 1797952006,
 "id": "R055209",
+"loc": "Remote - Nationwide",
+"seen": 1797964828,
 "title": "Director, Virtual Utilization Review"
 },
 "/job/Remote---Nationwide/Director-Accounts-Receivable_R046514": {
 "id": "R046514",
 "loc": "Remote - Nationwide",
-"seen": 1797962047,
+"seen": 1797964633,
 "title": "Director Accounts Receivable"
 },
 "/job/Remote---Nationwide/Director-Accounts-Receivable_R052028": {
 "id": "R052028",
 "loc": "Remote - Nationwide",
-"seen": 1797962047,
+"seen": 1797964633,
 "title": "Director Accounts Receivable"
 },
 "/job/Remote---Nationwide/Director-Accounts-Receivable_R053759": {
 "id": "R053759",
 "loc": "Remote - Nationwide",
-"seen": 1797962047,
+"seen": 1797964834,
 "title": "Director Accounts Receivable"
 },
 "/job/Remote---Nationwide/Director-Regional-Practice_R051462": {
 "id": "R051462",
 "loc": "Remote - Nationwide",
-"seen": 1797962047,
+"seen": 1797964828,
 "title": "Director Regional Practice"
+},
+"/job/Remote---Nationwide/Senior-Director--Operational-Assessment_R053658": {
+"id": "R053658",
+"loc": "Remote - Nationwide",
+"seen": 1797964834,
+"title": "Senior Director, Operational Assessment"
 },
 "/job/Remote---Nationwide/VP--Strategy_R056214": {
 "cand": {
@@ -3179,25 +3683,25 @@
 "checked": 1797952312,
 "id": "R056214",
 "loc": "Remote - Nationwide",
-"seen": 1797952282,
+"seen": 1797964834,
 "title": "VP, Strategy"
 },
 "/job/Remote---Nationwide/VP-Clinical-Documentation-Integrity_R047886": {
 "id": "R047886",
 "loc": "Remote - Nationwide",
-"seen": 1797952282,
+"seen": 1797964825,
 "title": "VP Clinical Documentation Integrity"
 },
 "/job/SVP--Implementation-Services_R054506": {
 "id": "R054506",
 "loc": "",
-"seen": 1797952282,
+"seen": 1797964831,
 "title": "SVP, Implementation Services"
 },
 "/job/Stamford-CT/Director-I-Client-Delivery_R039143": {
 "id": "R039143",
 "loc": "Stamford, CT",
-"seen": 1797962047,
+"seen": 1797964821,
 "title": "Director I Client Delivery"
 },
 "/job/Tallahassee-FL/Regional-Practice-Director_R040741": {
@@ -3205,12 +3709,27 @@
 "loc": "Tallahassee, FL",
 "seen": 1797962047,
 "title": "Regional Practice Director"
+},
+"/job/Work-at-Home---Arizona---Other/Director--Client-Coding-Integration_R048853-1": {
+"id": "R048853",
+"loc": "Work at Home - Arizona - Other",
+"seen": 1797964633,
+"title": "Director, Client Coding Integration"
 }
 },
 "steps": {
+"newest": 1797964630,
+"q:analytics": 1797964633,
+"q:data": 1797964694,
+"q:data product": 1797964821,
 "q:director": 1797962047,
+"q:informatics": 1797964825,
+"q:insights": 1797964828,
+"q:provider data": 1797964831,
+"q:reporting": 1797964834,
 "q:vice president": 1797952282
-}
+},
+"total": 506
 },
 "evo": {
 "posts": {
@@ -3236,7 +3755,7 @@
 "checked": 1797892586,
 "id": "JR-917032",
 "loc": "Work at Home",
-"seen": 1797892525,
+"seen": 1797963583,
 "title": "Director, Workday Finance and HCM"
 },
 "/job/Work-at-Home/Director--Operational-Reporting---Analytics_JR-917054-1": {
@@ -3261,7 +3780,7 @@
 "checked": 1797892768,
 "id": "JR-917054",
 "loc": "Work at Home",
-"seen": 1797892525,
+"seen": 1797963583,
 "title": "Director, Operational Reporting & Analytics"
 },
 "/job/Work-at-Home/VP--Growth---ESM_JR-917021": {
@@ -3291,7 +3810,7 @@
 }
 },
 "steps": {
-"q:director": 1797892525,
+"q:director": 1797963583,
 "q:vice president": 1797952872
 }
 },
@@ -3330,8 +3849,13 @@
 "gehc": {
 "posts": {
 "/job/Chalfont-St-Giles/Director-Quality-Operations-Chemistry-Systems_R4050349-1": {
+"checked": 1797964123,
 "id": "R4050349",
 "loc": "2 Locations",
+"near": [
+"Chalfont St Giles",
+"Uppsala"
+],
 "seen": 1797951629,
 "title": "Director Quality Operations Chemistry Systems"
 },
@@ -3377,6 +3901,25 @@
 "title": "Enterprise Client Director"
 },
 "/job/Remote/ASC-Portfolio-Strategy-Director_R4051144-2": {
+"cand": {
+"board": "gehc",
+"company": "GE HealthCare",
+"eligibility": [],
+"excerpt": "Job Description Summary \nThe ASC Portfolio Strategy Director leads the development and evolution of GE HealthCare's portfolio strategy for ambulatory surgery centers (ASCs) and office-based labs (OBLs).\nAs procedures continue to shift to outpatient settings, this role shapes how GE HealthCare combines products, services, financing, digital capabilities and strategic partnerships to meet the needs of these customers. The ASC Portfolio Strategy Director builds a deep understanding of customer needs, clinical workflows and economics, and translates that insight into portfolio priorities, differentiated solutions and a long-term growth roadmap, including new innovations that address needs across various sites of care. They will establish and lead the operating mechanism that runs the portfolio: clear priorities, accountable owners, performance measures and a regular review rhythm that surfaces issues early and drives fast, fact-based corrective action.\nThe role sits within Cardiovascular & Interventional Solutions and partners across GE HealthCare businesses, with product, commercial, clinical, service, finance, business development and marketing teams. \n Job Description \n Roles and Responsibilities\n Provide portfolio leadership for outpatient sites of care, aligning perspectives across GE HealthCare businesses to set priorities and maintain an integrated 12\u201324 month portfolio view",
+"id": "wd-gehc-R4051144",
+"locations": [
+"Remote"
+],
+"pay": [
+"based positions only, the pay range for this position is $149,600.00-$224,400"
+],
+"posted": "2026-12-21",
+"source": "workday-gehc",
+"title": "ASC Portfolio Strategy Director",
+"url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/ASC-Portfolio-Strategy-Director_R4051144-2",
+"workplace": ""
+},
+"checked": 1797964126,
 "id": "R4051144",
 "loc": "Remote",
 "seen": 1797951629,
@@ -3395,6 +3938,25 @@
 "title": "Care Alliance Program Director"
 },
 "/job/Remote/Director--Program-Delivery-CMU-Outcomes_R4050917-1": {
+"cand": {
+"board": "gehc",
+"company": "GE HealthCare",
+"eligibility": [],
+"excerpt": "Job Description Summary \nThe Director \u2013 Program Delivery CMU Outcomes will be an integral part of the Outcomes Team and will lead all aspects of the assigned programs across local, regional and national initiatives. This individual will work with every level of GEHC and the client organization to bring GE HealthCare\u2019s disruptive technologies to life\u2013 which will include end to end project management. This individual will work deeply with internal stakeholders, vendor partners and clients to ensure results are delivered. \nThis role requires the ability to lead multiple strategic delivery programs simultaneously and/or own a single enterprise customer program. This is a great opportunity for someone who is interested in a Player/Coach role that may include managing direct reports and implementing large scale digital solutions across high visibility customers. \n Job Description \n Roles and Responsibilities \n Program Delivery Director for one or more customers in GEHC disruptive technology portfolio of business\n Develop and implement executive level governance structure, while helping to drive meeting structure and discussions \n Work with clients to implement disruptive technology initiatives that range in scope and complexity from local, regional and national centers of excellence\n Own the post-sale deployment process from a project standpoint \u2013 from implementation efforts through ",
+"id": "wd-gehc-R4050917",
+"locations": [
+"Remote"
+],
+"pay": [
+"based positions only, the pay range for this position is $128,800.00-$193,200"
+],
+"posted": "2026-12-17",
+"source": "workday-gehc",
+"title": "Director, Program Delivery CMU Outcomes",
+"url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Director--Program-Delivery-CMU-Outcomes_R4050917-1",
+"workplace": ""
+},
+"checked": 1797964247,
 "id": "R4050917",
 "loc": "Remote",
 "seen": 1797951629,
@@ -3426,6 +3988,16 @@
 },
 "geisinger": {
 "posts": {
+"/job/Danville-PA/Director-of-Pediatric-Quality-and-Safety_R-55397": {
+"checked": 1797964927,
+"id": "R-55397",
+"loc": "Danville, PA",
+"near": [
+"Danville, PA"
+],
+"seen": 1797964921,
+"title": "Director of Pediatric Quality and Safety"
+},
 "/job/Frackville-PA/Chief-Advanced-Practitioner-Community-Medicine_R-21077": {
 "id": "R-21077",
 "loc": "Frackville, PA",
@@ -3442,7 +4014,30 @@
 "seen": 1797952370,
 "title": "System Chief, Cardiovascular Prevention and Population Health"
 },
+"/job/Work-from-Home/Director-Experience-Design_R-17619": {
+"id": "R-17619",
+"loc": "Work from Home",
+"seen": 1797964912,
+"title": "Director Experience Design"
+},
 "/job/Work-from-Home/Director-Service-Coordination-and-Long-Term-Services-and-Supports--Geisinger-Health-Plan--Pennsylvania-_R-21130": {
+"cand": {
+"board": "geisinger",
+"company": "Geisinger",
+"eligibility": [],
+"excerpt": "Location: \nWork from home (Pennsylvania) \n Shift: \nDays (United States of America) \n Scheduled Weekly Hours: \n40 \n Worker Type: \nRegular \n Exemption Status: \nYes \n Job Summary: \nThe Director Service Coordination and Long-Term Services and Supports (LTSS) leads strategy, program design, and implementation for all LTSS/HCBS requirements and functions of the Community HealthChoices agreement. Community HealthChoices (CHC) is Pennsylvania's managed long-term services and supports (MLTSS) program serving older adults and individuals with physical disabilities who are enrolled in Medicare and Medicaid. \n Job Duties: \n *The individual filling this role must live in Pennsylvania post award \n The successful candidate has an understanding of long-term care services and supports policies, practices, and regulations.\n Frequent travel required to locations across Pennsylvania including attendance at State meetings.\n Master's Degree required: Healthcare, Nursing, Social Work, Public Administration, or related field\n Supports strategy and implementation of Geisinger Health Plan\u2019s CHC program, inclusive of Service Coordination and Service Integration. \n Develops and oversees implementation of strategic partnerships on behalf of GHP with LTSS providers, community organizations, advocacy groups, associations, vendors, and others. \n Represents GHP as a CHC leader and LTSS subject matter expert in",
+"id": "wd-geisinger-R-21130",
+"locations": [
+"Work from Home"
+],
+"pay": [],
+"posted": "2026-12-08",
+"source": "workday-geisinger",
+"title": "Director Service Coordination and Long-Term Services and Supports, Geisinger Health Plan (Pennsylvania)",
+"url": "https://geisinger.wd5.myworkdayjobs.com/GeisingerExternal/job/Work-from-Home/Director-Service-Coordination-and-Long-Term-Services-and-Supports--Geisinger-Health-Plan--Pennsylvania-_R-21130",
+"workplace": ""
+},
+"checked": 1797964250,
 "id": "R-21130",
 "loc": "Work from Home",
 "seen": 1797951579,
@@ -3471,9 +4066,15 @@
 }
 },
 "steps": {
+"newest": 1797964909,
+"q:analytics": 1797964912,
+"q:data": 1797964915,
+"q:data product": 1797964918,
 "q:director": 1797951579,
+"q:informatics": 1797964921,
 "q:vice president": 1797952370
-}
+},
+"total": 1339
 },
 "globusmedical": {
 "posts": {
@@ -3543,33 +4144,42 @@
 "title": "Sr. Director Managed Services - UAB"
 },
 "/job/US---CO-Boulder/Director---AI---Data---Energy-Providers_45751": {
+"checked": 1797963497,
+"gone": 1797963497,
 "id": "45751",
 "seed": true
 },
 "/job/US---GA-Atlanta/Federal-Health-Advisory-Director_39222": {
 "id": "39222",
 "loc": "US - GA, Atlanta",
-"seen": 1797893075,
+"seen": 1797963698,
 "title": "Federal Health Advisory Director"
 },
 "/job/US---VA-Arlington/Technology-Data-Director_46999": {
+"checked": 1797963931,
 "id": "46999",
 "loc": "US - VA, Arlington",
-"seen": 1797893075,
+"near": [
+"US - VA, Arlington"
+],
+"seen": 1797963698,
 "title": "Technology/Data Director"
 }
 },
 "steps": {
-"q:director": 1797893075,
+"q:director": 1797963698,
 "q:vice president": 1797952926
 }
 },
 "hc": {
 "posts": {},
 "steps": {
+"all": 1797964360,
+"newest": 1797964353,
 "q:director": 1797961880,
 "q:vice president": 1797952148
-}
+},
+"total": 5
 },
 "hcsc": {
 "posts": {
@@ -3586,10 +4196,14 @@
 "title": "Director of Stop Loss Operations - LH"
 },
 "/job/National-Remote/Head-of-Group-Retirement-Sales_R0054803": {
+"checked": 1797963716,
+"gone": 1797963716,
 "id": "R0054803",
 "seed": true
 },
 "/job/Work-From-Home-HB/Executive-Director--Client-Management-Hospitals-and-Health-Systems--Luminare-Health_R0047494-3": {
+"checked": 1797963780,
+"gone": 1797963780,
 "id": "R0047494",
 "seed": true
 }
@@ -3608,8 +4222,12 @@
 "title": "Director, Appeals and Grievances Operations"
 },
 "/job/New-York-NY/VP-Operations-Innovation-and-Implementation_R022875": {
+"checked": 1797964626,
 "id": "R022875",
 "loc": "New York, NY",
+"near": [
+"New York, NY"
+],
 "seen": 1797961837,
 "title": "Vice President, Operations Innovation and Implementation"
 }
@@ -3723,7 +4341,7 @@
 "near": [
 "Indianapolis, IN"
 ],
-"seen": 1797961835,
+"seen": 1797964308,
 "title": "Director, Indiana Market Quality"
 },
 "/job/Louisville-KY/Director--Enterprise-Transformation-Programs_R-437314": {
@@ -3748,7 +4366,7 @@
 "Nashville, TN",
 "Dallas, TX"
 ],
-"seen": 1797961835,
+"seen": 1797964265,
 "title": "Director, IT Portfolio Management - Core Admin, Claims & Medicare"
 },
 "/job/Louisville-KY/Director--Member-Services--Medicaid_R-432343-1": {
@@ -3787,7 +4405,7 @@
 "Tampa, FL",
 "Dallas, TX"
 ],
-"seen": 1797961835,
+"seen": 1797964274,
 "title": "Director of Provider Operations (VA)"
 },
 "/job/Louisville-KY/VP--Medicaid-Market-Development_R-439224": {
@@ -3889,7 +4507,7 @@
 "checked": 1797892940,
 "id": "R-437059",
 "loc": "Remote Kentucky",
-"seen": 1797961835,
+"seen": 1797964265,
 "title": "Director, Stars HEDIS Improvement and Operations \u2013 Care Coordination"
 },
 "/job/Remote-Nationwide/Director--Channel-Development_R-439774": {
@@ -3920,7 +4538,7 @@
 "checked": 1797891907,
 "id": "R-438478",
 "loc": "Remote Nationwide",
-"seen": 1797961835,
+"seen": 1797964259,
 "title": "Director, Product Management"
 },
 "/job/Remote-Nationwide/EHR-Data-Acquisition-Director_R-425610": {
@@ -3946,7 +4564,7 @@
 "checked": 1797963147,
 "id": "R-425610",
 "loc": "Remote Nationwide",
-"seen": 1797961835,
+"seen": 1797964274,
 "title": "EHR Data Acquisition Director"
 },
 "/job/Remote-South-Carolina/Director--Health-Services_R-438123": {
@@ -3986,20 +4604,60 @@
 "Louisville, KY",
 "Arlington, VA"
 ],
-"seen": 1797961835,
+"seen": 1797964263,
 "title": "Director, Care Pathways"
 }
 },
 "steps": {
+"newest": 1797964250,
+"q:analytics": 1797964253,
+"q:data": 1797964256,
+"q:data product": 1797964259,
 "q:director": 1797961835,
+"q:informatics": 1797964263,
+"q:insights": 1797964265,
+"q:provider data": 1797964274,
+"q:reporting": 1797964308,
 "q:vice president": 1797952121
-}
+},
+"total": 443
 },
 "huron": {
 "posts": {
 "/job/Boston---225-Franklin-St/Consulting-Senior-Director---Innosight-Healthcare-Provider-Strategy---Innovation_JR-0014024": {
+"cand": {
+"board": "huron",
+"company": "Huron",
+"eligibility": [],
+"excerpt": "Innosight is a global strategy consulting firm focused on helping leading organizations design and create the future. We work with them to develop growth strategies, build innovation capabilities, and accelerate new growth initiatives. As a member of the Innosight team, you\u2019ll have the opportunity to work with leaders at Global 1000 companies to tackle some of the most interesting challenges in business. \n \u2022 We are the leading practitioners of disruptive innovation, building on the work of our co-founder, Harvard Business School professor Clay Christensen. \n \u2022 Because we focus on growth strategy and innovation, we bring unique expertise and authority to the challenges our clients face: Where is our next big opportunity, and what is our strategy to get there? How do we build an organization that is innovative and future focused? How do we disrupt ourselves before others do? \n \u2022 Our values \u2013 including humility, collaboration, transparency, and intellectual curiosity \u2013 guide our work with clients, with each other, and our commitment to enabling innovation in organizations. \n \u2022 Our work environment emphasizes the exchange of ideas, continuous learning, and collaboration. And our smaller team structure offers exposure to senior-level executives early in your consulting career. \nHealthcare organizations must stay ahead of disruption by making data-driven decisions that accelerate tra",
+"id": "wd-huron-JR-0014024",
+"locations": [
+"Boston - 225 Franklin St",
+"Houston - 2929 Allen",
+"Denver - 1331 17th",
+"Dallas - 2651 N Harwood St",
+"Georgia",
+"Washington DC - 1800 M Street, NW",
+"California-Los Angeles",
+"California-San Francisco",
+"New York - 1166 Ave of Americas",
+"Minnesota",
+"Chicago - 550 Van Buren",
+"Pennsylvania-Philadelphia"
+],
+"pay": [
+"The estimated base salary range for this job is $235,000 - $275,000",
+"ncentive compensation opportunity, the total estimated compensation range for this job is $352,500 - $412,500"
+],
+"posted": "2026-11-22",
+"source": "workday-huron",
+"title": "Consulting Senior Director \u2013 Innosight Healthcare Provider Strategy & Innovation",
+"url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Boston---225-Franklin-St/Consulting-Senior-Director---Innosight-Healthcare-Provider-Strategy---Innovation_JR-0014024",
+"workplace": "Hybrid"
+},
+"checked": 1797963565,
 "id": "JR-0014024",
-"seed": true
+"title": "Consulting Senior Director \u2013 Innosight Healthcare Provider Strategy & Innovation"
 },
 "/job/Chicago---550-Van-Buren/Digital-Consulting-Senior-Director---Oracle-Engineering---Construction_JR-0016592": {
 "cand": {
@@ -4026,10 +4684,12 @@
 "checked": 1797893200,
 "id": "JR-0016592",
 "loc": "2 Locations",
-"seen": 1797893138,
+"seen": 1797963707,
 "title": "Digital Consulting Senior Director - Oracle Energy & Utilities"
 },
 "/job/Chicago---550-Van-Buren/Digital-Senior-Director---Data---Analytics--Financial-Services_JR-0016154": {
+"checked": 1797963574,
+"gone": 1797963574,
 "id": "JR-0016154",
 "seed": true
 },
@@ -4057,7 +4717,7 @@
 "checked": 1797952869,
 "id": "JR-0016889",
 "loc": "Chicago - 550 Van Buren",
-"seen": 1797893138,
+"seen": 1797963707,
 "title": "Director, AI Advisory"
 },
 "/job/Chicago---550-Van-Buren/Healthcare-Consulting-Senior-Director---Business-Transformation_JR-0014970": {
@@ -4084,50 +4744,103 @@
 "checked": 1797953042,
 "id": "JR-0014970",
 "loc": "Chicago - 550 Van Buren",
-"seen": 1797893138,
+"seen": 1797963707,
 "title": "Healthcare Consulting Senior Director - Business Transformation"
 },
 "/job/Chicago---550-Van-Buren/Healthcare-Technical-Director---Epic-EHR_JR-0016204": {
 "id": "JR-0016204",
 "loc": "Chicago - 550 Van Buren",
-"seen": 1797893138,
+"seen": 1797963707,
 "title": "Healthcare Technical Director \u2013 Epic EHR"
 },
 "/job/Chicago---550-Van-Buren/Senior-Director----HIM--Coding---CDI_JR-0017446-2": {
 "id": "JR-0017446",
 "loc": "Chicago - 550 Van Buren",
-"seen": 1797893138,
+"seen": 1797963707,
 "title": "Senior Director  - HIM, Coding & CDI"
 },
 "/job/Chicago---550-Van-Buren/Workday-Engagement-Leader---Senior-Director---Higher-Ed_JR-0015808": {
 "id": "JR-0015808",
 "loc": "2 Locations",
-"seen": 1797893138,
+"seen": 1797963707,
 "title": "Workday Engagement Leader - Senior Director - Higher Ed"
 },
 "/job/Chicago---550-Van-Buren/Workday-Financials-Director---Healthcare_JR-0014735": {
 "id": "JR-0014735",
 "loc": "3 Locations",
-"seen": 1797893138,
+"seen": 1797963707,
 "title": "Workday Financials Director"
 },
 "/job/Chicago---550-Van-Buren/Workday-HCM-Director---Healthcare_JR-0016293": {
 "id": "JR-0016293",
 "loc": "4 Locations",
-"seen": 1797893138,
+"seen": 1797963707,
 "title": "Workday HCM Director - Healthcare"
 },
 "/job/Montreal-Canada/Digital-Consulting-Director-Oracle-EPM-Planning--Bilingual-French-and-English-_JR-0015516": {
+"cand": {
+"board": "huron",
+"company": "Huron",
+"eligibility": [],
+"excerpt": "Huron is a global consultancy that collaborates with clients to drive strategic growth, ignite innovation and navigate constant change. Through a combination of strategy, expertise and creativity, we help clients accelerate operational, digital and cultural transformation, enabling the change they need to own their future. \n Join our team as the expert you are now and create your future. \nThe correlation between World-Class Professional Services firms and Directors\u2026\nThriving professional services firms share a number of traits\u2014 a team of first-rate Directors heads the list. At Huron, Directors represent the pinnacle of professionalism and expertise. They effectively collaborate with Huron and client senior leaders to architect and implement goal-achieving enterprise technology solutions while delivering remarkable results that meet - but usually exceed - specified engagement objectives. They provide client engagement delivery oversight, team leadership and program management. Throughout the process, they construct enduring relationships that benefit the firm in profound ways including selling additional project work into clients. \nHuron Directors contribute more than 10+ years of experience and dedication to helping organizations solve their most complex challenges\u2014and they consistently convert expertise and intuition into the growth of our clients and Huron alike. Their talent",
+"id": "wd-huron-JR-0015516",
+"locations": [
+"Montreal Canada",
+"Toronto - 55 University Ave",
+"(description says remote/virtual)"
+],
+"pay": [
+"The estimated base salary range for this job is CAD $165,000-$225,000",
+"tive compensation opportunity, the total estimated compensation range for this job is CAD $206,250 \u2013 CAD $303,750"
+],
+"posted": "2026-06-11",
+"source": "workday-huron",
+"title": "Digital Consulting Director-Oracle EPM Planning (Bilingual French and English)",
+"url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Montreal-Canada/Digital-Consulting-Director-Oracle-EPM-Planning--Bilingual-French-and-English-_JR-0015516",
+"workplace": "Remote"
+},
+"checked": 1797963638,
 "id": "JR-0015516",
-"seed": true
+"title": "Digital Consulting Director-Oracle EPM Planning (Bilingual French and English)"
 },
 "/job/New-York---1166-Ave-of-Americas/Consulting-Director---Innosight-Healthcare-Provider-Strategy---Innovation_JR-0015749": {
+"cand": {
+"board": "huron",
+"company": "Huron",
+"eligibility": [],
+"excerpt": "Innosight is a global strategy consulting firm focused on helping leading organizations design and create the future. We work with them to develop growth strategies, build innovation capabilities, and accelerate new growth initiatives. As a member of the Innosight team, you\u2019ll have the opportunity to work with leaders at Global 1000 companies to tackle some of the most interesting challenges in business. \n \u2022 We are the leading practitioners of disruptive innovation, building on the work of our co-founder, Harvard Business School professor Clay Christensen. \n \u2022 Because we focus on growth strategy and innovation, we bring unique expertise and authority to the challenges our clients face: Where is our next big opportunity, and what is our strategy to get there? How do we build an organization that is innovative and future focused? How do we disrupt ourselves before others do? \n \u2022 Our values \u2013 including humility, collaboration, transparency, and intellectual curiosity \u2013 guide our work with clients, with each other, and our commitment to enabling innovation in organizations. \n \u2022 Our work environment emphasizes the exchange of ideas, continuous learning, and collaboration. And our smaller team structure offers exposure to senior-level executives early in your consulting career. \nHealthcare organizations must stay ahead of disruption by making data-driven decisions that accelerate tra",
+"id": "wd-huron-JR-0015749",
+"locations": [
+"New York - 1166 Ave of Americas",
+"Houston - 2929 Allen",
+"Denver - 1331 17th",
+"Dallas - 2651 N Harwood St",
+"Georgia",
+"Washington DC - 1800 M Street, NW",
+"California-Los Angeles",
+"Boston - 225 Franklin St",
+"California-San Francisco",
+"Chicago - 550 Van Buren",
+"Pennsylvania-Philadelphia",
+"(description says remote/virtual)"
+],
+"pay": [
+"The estimated base salary range for this job is $215,000 - $250,000",
+"ncentive compensation opportunity, the total estimated compensation range for this job is $311,750 - $362,500"
+],
+"posted": "2026-12-04",
+"source": "workday-huron",
+"title": "Consulting Director \u2013 Innosight Healthcare Provider Strategy & Innovation",
+"url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/New-York---1166-Ave-of-Americas/Consulting-Director---Innosight-Healthcare-Provider-Strategy---Innovation_JR-0015749",
+"workplace": "Remote"
+},
+"checked": 1797963698,
 "id": "JR-0015749",
-"seed": true
+"title": "Consulting Director \u2013 Innosight Healthcare Provider Strategy & Innovation"
 }
 },
 "steps": {
-"q:director": 1797893138,
+"q:director": 1797963707,
 "q:vice president": 1797952993
 }
 },
@@ -4142,7 +4855,7 @@
 "/job/Reston-VA/Art-Director--Future-Opportunity-_R2601575": {
 "id": "R2601575",
 "loc": "Reston, VA",
-"seen": 1797961900,
+"seen": 1797964433,
 "title": "Art Director (Future Opportunity)"
 },
 "/job/Reston-VA/Director--Commercial-Energy_R2603036-1": {
@@ -4154,7 +4867,7 @@
 "/job/Reston-VA/Director--Senior-Director-Power-Markets_R2603742": {
 "id": "R2603742",
 "loc": "4 Locations",
-"seen": 1797961900,
+"seen": 1797964433,
 "title": "Director, Energy Markets/Senior Director, Energy Markets"
 },
 "/job/Reston-VA/Disaster-Recovery-Director--Housing-and-Community-Development--REMOTE-ROLE-_R2603829": {
@@ -4170,7 +4883,7 @@
 "near": [
 "Reston, VA"
 ],
-"seen": 1797961900,
+"seen": 1797964360,
 "title": "Director, Digital Growth"
 },
 "/job/Rockville-MD/Technology-Director---Global-Health--REMOTE-ROLE-_R2603383": {
@@ -4193,9 +4906,18 @@
 }
 },
 "steps": {
+"newest": 1797964360,
+"q:analytics": 1797964367,
+"q:data": 1797964424,
+"q:data product": 1797964427,
 "q:director": 1797961900,
+"q:informatics": 1797964430,
+"q:insights": 1797964433,
+"q:provider data": 1797964436,
+"q:reporting": 1797964439,
 "q:vice president": 1797952163
-}
+},
+"total": 331
 },
 "illumina": {
 "posts": {
@@ -4212,8 +4934,12 @@
 "title": "Assoc Director, Strategic Sourcing"
 },
 "/job/US---California---San-Diego/Associate-Director--Corporate-Strategy--San-Diego---Hybrid-_43578-JOB-1": {
+"checked": 1797964481,
 "id": "43578-JOB",
 "loc": "US - California - San Diego",
+"near": [
+"US - California - San Diego"
+],
 "seen": 1797962309,
 "title": "Director, Corporate Strategy (San Diego / Hybrid)"
 },
@@ -4328,8 +5054,12 @@
 "title": "Senior Director, Design Assurance - Hardware & Systems (Hybrid - Acton, MA)"
 },
 "/job/Gelang-Patah-Johor/Director--Quality-Operations_REQ-2026-17995": {
+"checked": 1797964120,
 "id": "REQ-2026-17995",
 "loc": "Gelang Patah, Johor",
+"near": [
+"Gelang Patah, Johor"
+],
 "seen": 1797951760,
 "title": "Director, Quality Operations"
 },
@@ -4364,14 +5094,22 @@
 "title": "Director, Plant Manager"
 },
 "/job/US-MA-Braintree-220-Facility/Director--Site-Quality_JR-6959": {
+"checked": 1797964786,
 "id": "JR-6959",
 "loc": "US-MA-Braintree-220-Facility",
+"near": [
+"US-MA-Braintree-220-Facility"
+],
 "seen": 1797952793,
 "title": "Director, Site Quality"
 },
 "/job/US-NJ-Princeton-100-Headquarters/Director--R-D-Operations--AI---Digital-Enablement_JR-6865": {
+"checked": 1797964789,
 "id": "JR-6865",
 "loc": "US-NJ-Princeton-100-Headquarters",
+"near": [
+"US-NJ-Princeton-100-Headquarters"
+],
 "seen": 1797952793,
 "title": "Director, R&D Operations, AI & Digital Enablement"
 },
@@ -4402,8 +5140,12 @@
 "iqvia": {
 "posts": {
 "/job/Beijing-China/Senior-Director--BioAnalytical_R1283089": {
+"checked": 1797964502,
 "id": "R1283089",
 "loc": "Beijing, China",
+"near": [
+"Beijing, China"
+],
 "seen": 1797961962,
 "title": "Senior Director, BioAnalytical"
 },
@@ -4513,8 +5255,13 @@
 "title": "Vice President, US Medical Affairs Immunology - Gastroenterology and Autoantibody"
 },
 "/job/Hyderabad-Andhra-Pradesh-India/Director--Data-Management---Central-Monitoring-Methods_R-114417-2": {
+"checked": 1797963814,
 "id": "R-114417",
 "loc": "2 Locations",
+"near": [
+"Hyderabad, Andhra Pradesh, India",
+"Beerse, Antwerp, Belgium"
+],
 "seen": 1797951905,
 "title": "Director, Data Management & Central Monitoring Methods"
 },
@@ -4567,8 +5314,13 @@
 "title": "Area Vice President (Florida) - Johnson & Johnson MedTech, Circulatory Restoration (Shockwave IVL)"
 },
 "/job/Titusville-New-Jersey-United-States-of-America/Senior-Director--US-Commercial-Data-Strategy---Operations_R-115897-1": {
+"checked": 1797963975,
 "id": "R-115897",
 "loc": "2 Locations",
+"near": [
+"Titusville, New Jersey, United States of America",
+"Horsham, Pennsylvania, United States of America"
+],
 "seen": 1797951905,
 "title": "Senior Director, US Commercial Data Strategy & Operations"
 },
@@ -4627,6 +5379,26 @@
 "labcorp": {
 "posts": {
 "/job/Durham-NC/Director--Consumer-Pricing-and-Analytics_2641239": {
+"cand": {
+"board": "labcorp",
+"company": "Labcorp",
+"eligibility": [],
+"excerpt": "Labcorp is a global leader in laboratory services, providing the insights and answers that help healthcare providers, patients, researchers, pharmaceutical companies and health systems make confident decisions and improve outcomes. Through our unparalleled science, data, technology and laboratory network, we advance diagnostics, accelerate innovation and help address some of the world\u2019s most important health challenges. As we shape the future of healthcare, we are leveraging advanced technologies, intelligent digital solutions and data-driven innovation across our operations to enhance how work gets done and deliver greater value to customers and patients. With our global scale and deep expertise, you\u2019ll have the opportunity to do meaningful work, grow your career and make a real impact on people\u2019s health around the world. Together, we\u2019re improving health and improving lives. \n Director, Consumer Pricing and Analytics \n Labcorp is seeking a remote-based Director, Consumer Pricing and Analytics to join our team!\n Responsibilities: \n Pricing & Demand Modeling \n Lead price elasticity, demand forecasting, and scenario modeling to inform pricing, promotional, subscription, bundling, margin, and portfolio decisions.\n Evaluate pricing opportunities and risks by balancing consumer demand, competitive dynamics, and business objectives.\n Establish pricing frameworks and governance that s",
+"id": "wd-labcorp-2641239",
+"locations": [
+"Durham NC",
+"Remote_United States"
+],
+"pay": [
+"Pay Range : $150,000 - $165,000 annually + annual bonus eligibility"
+],
+"posted": "2026-12-17",
+"source": "workday-labcorp",
+"title": "Director, Consumer Pricing and Analytics",
+"url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Durham-NC/Director--Consumer-Pricing-and-Analytics_2641239",
+"workplace": ""
+},
+"checked": 1797964795,
 "id": "2641239",
 "loc": "2 Locations",
 "seen": 1797952745,
@@ -4639,14 +5411,22 @@
 "title": "Director, Medical Affairs - Oncology and Hematologic Malignancies"
 },
 "/job/Durham-NC/VP--Data-and-AI-Readiness-Platforms_2632570": {
+"checked": 1797964360,
 "id": "2632570",
 "loc": "Durham NC",
+"near": [
+"Durham NC"
+],
 "seen": 1797962935,
 "title": "VP, Data and AI Readiness Platforms"
 },
 "/job/IND---Bangalore---MSR-Vaishnavi-No-29-Union-Street---Off-Cubbon-Road/Director--Customers---Market-Insights_2532837": {
+"checked": 1797964798,
 "id": "2532837",
 "loc": "IND - Bangalore - MSR Vaishnavi, No 29 Union Street - Off Cubbon Road",
+"near": [
+"IND - Bangalore - MSR Vaishnavi, No 29 Union Street - Off Cubbon Road"
+],
 "seen": 1797952745,
 "title": "Director, Customers & Market Insights"
 },
@@ -4743,8 +5523,12 @@
 "lumeris": {
 "posts": {
 "/job/Massachusetts/Director--Product-and-Solutions-Management---Agentic-Services_R0007031": {
+"checked": 1797964499,
 "id": "R0007031",
 "loc": "Massachusetts",
+"near": [
+"Massachusetts"
+],
 "seen": 1797962001,
 "title": "Vice President, Product and Solutions Management \u2013 Agentic Services (Hybrid-Boston)"
 },
@@ -4831,13 +5615,17 @@
 "q:reporting": 1797891967,
 "q:vice president": 1797961835
 },
-"total": 524
+"total": 523
 },
 "massgeneralbrigham": {
 "posts": {
 "/job/Boston-MA/Administrative-Director--Division-of-Experimental-and-Analytical-Genetics-and-Genomics_RQ4081506": {
+"checked": 1797964496,
 "id": "RQ4081506",
 "loc": "Boston-MA",
+"near": [
+"Boston-MA"
+],
 "seen": 1797962182,
 "title": "Administrative Director, Division of Experimental and Analytical Genetics and Genomics"
 },
@@ -5233,6 +6021,8 @@
 "title": "Israel Country Director EA & IHS Leader"
 },
 "/job/Minneapolis-Minnesota-United-States-of-America/Sr-Strategic-Planning-Program-Director---Digital-Strategy---Innovation_R81622-1": {
+"checked": 1797963919,
+"gone": 1797963919,
 "id": "R81622",
 "seed": true
 },
@@ -5322,7 +6112,7 @@
 "/job/Mercy-Clinics-of-Springfield-and-Communities/Exec-Director---Foundation_JR279032": {
 "id": "JR279032",
 "loc": "Mercy Clinics of Springfield and Communities",
-"seen": 1797952833,
+"seen": 1797963497,
 "title": "Exec Director - Foundation"
 },
 "/job/Mercy-Hospital-Ardmore/Director---Laboratory-Services_JR280454": {
@@ -5330,10 +6120,23 @@
 "loc": "Mercy Hospital Ardmore",
 "seen": 1797952833,
 "title": "Director - Laboratory Services"
+},
+"/job/Mercy-Hospital-Oklahoma-City/Vice-President---Operations_JR281556": {
+"id": "JR281556",
+"loc": "Mercy Hospital Oklahoma City",
+"seen": 1797963497,
+"title": "Vice President - Operations"
+},
+"/job/Mercy-Hospital-St-Louis/Executive-Director-Surgical-Service_JR253740": {
+"id": "JR253740",
+"loc": "Mercy Hospital St Louis",
+"seen": 1797963497,
+"title": "Executive Director Surgical Service"
 }
 },
 "steps": {
-"q:director": 1797952833
+"q:director": 1797952833,
+"q:vice president": 1797963497
 }
 },
 "merit": {
@@ -5341,7 +6144,7 @@
 "/job/Remote---USA/Director--Shared-Services_JR118040": {
 "id": "JR118040",
 "loc": "Remote - USA",
-"seen": 1797951584,
+"seen": 1797963432,
 "title": "Director, Shared Services"
 }
 },
@@ -5350,12 +6153,12 @@
 "q:analytics": 1797891993,
 "q:data": 1797891996,
 "q:data product": 1797892005,
-"q:director": 1797951580,
+"q:director": 1797963430,
 "q:informatics": 1797892024,
 "q:insights": 1797892027,
 "q:provider data": 1797892033,
 "q:reporting": 1797892042,
-"q:vice president": 1797951581
+"q:vice president": 1797963431
 },
 "total": 89
 },
@@ -5430,7 +6233,8 @@
 }
 },
 "steps": {
-"q:director": 1797952827
+"q:director": 1797952827,
+"q:vice president": 1797963436
 }
 },
 "nextgen": {
@@ -5556,14 +6360,19 @@
 }
 },
 "steps": {
-"q:director": 1797952823
+"q:director": 1797952823,
+"q:vice president": 1797963429
 }
 },
 "oneoncology": {
 "posts": {
 "/job/Nashville-TN/Sr-Director--Enterprise-AI_R-0000025775-1": {
+"checked": 1797964801,
 "id": "R-0000025775",
 "loc": "Nashville, TN",
+"near": [
+"Nashville, TN"
+],
 "seen": 1797952687,
 "title": "Sr. Director, Enterprise AI"
 },
@@ -5669,12 +6478,12 @@
 "checked": 1797893138,
 "id": "JR102300",
 "loc": "United States (Remote)",
-"seen": 1797893118,
+"seen": 1797963702,
 "title": "Director of Apprenticeship Operations"
 }
 },
 "steps": {
-"q:director": 1797893118,
+"q:director": 1797963702,
 "q:vice president": 1797952951
 }
 },
@@ -5789,7 +6598,7 @@
 "near": [
 "Boston, MA"
 ],
-"seen": 1797962022,
+"seen": 1797964615,
 "title": "Director, Research Computing, Data & Technology"
 },
 "/job/Canton-MA/Director--Affordability_R9597": {
@@ -5799,7 +6608,7 @@
 "near": [
 "Canton, MA"
 ],
-"seen": 1797962022,
+"seen": 1797964615,
 "title": "Director, Affordability"
 },
 "/job/Canton-MA/Director-Medicare-Stars-Strategy_R9501": {
@@ -5825,21 +6634,27 @@
 "checked": 1797893073,
 "id": "R9501",
 "loc": "Canton, MA",
-"seen": 1797962022,
+"seen": 1797964615,
 "title": "Director Medicare Stars Strategy"
 }
 },
 "steps": {
+"all": 1797964615,
+"newest": 1797964612,
 "q:director": 1797962022,
 "q:vice president": 1797952267
-}
+},
+"total": 37
 },
 "premera": {
 "posts": {},
 "steps": {
+"all": 1797964609,
+"newest": 1797964606,
 "q:director": 1797962014,
 "q:vice president": 1797952246
-}
+},
+"total": 20
 },
 "premierinc": {
 "posts": {
@@ -5865,7 +6680,7 @@
 "checked": 1797893327,
 "id": "R0008363",
 "loc": "Remote",
-"seen": 1797893200,
+"seen": 1797963711,
 "title": "Director Advisory Services - OP Infusion"
 },
 "/job/Remote/Director-Advisory-Services_R0008486": {
@@ -5890,7 +6705,7 @@
 "checked": 1797952657,
 "id": "R0008486",
 "loc": "Remote",
-"seen": 1797893200,
+"seen": 1797963711,
 "title": "Director Advisory Services"
 },
 "/job/Remote/Director-Advisory-Services_R0008555": {
@@ -5915,7 +6730,7 @@
 "checked": 1797952678,
 "id": "R0008555",
 "loc": "Remote",
-"seen": 1797893200,
+"seen": 1797963711,
 "title": "Director Advisory Services"
 },
 "/job/Remote/Senior-Director--Enterprise-Performance-Management-Office--EPMO-_R0008651": {
@@ -5940,7 +6755,7 @@
 "checked": 1797952823,
 "id": "R0008651",
 "loc": "Remote",
-"seen": 1797893200,
+"seen": 1797963711,
 "title": "Senior Director, Enterprise Performance Management Office (EPMO)"
 },
 "/job/Remote/Senior-Director-Advisory-Services_R0008347": {
@@ -5965,7 +6780,7 @@
 "checked": 1797952833,
 "id": "R0008347",
 "loc": "Remote",
-"seen": 1797893200,
+"seen": 1797963711,
 "title": "Senior Director Advisory Services, Clinical Integrity"
 },
 "/job/Remote/Strategic-Sourcing-Director_R0008674": {
@@ -5990,27 +6805,31 @@
 "checked": 1797952853,
 "id": "R0008674",
 "loc": "Remote",
-"seen": 1797893200,
+"seen": 1797963711,
 "title": "Strategic Sourcing Director"
 }
 },
 "steps": {
-"q:director": 1797893200,
+"q:director": 1797963711,
 "q:vice president": 1797952996
 }
 },
 "pressganey": {
 "posts": {},
 "steps": {
-"q:director": 1797893327,
+"q:director": 1797963716,
 "q:vice president": 1797953042
 }
 },
 "primetherapeutics": {
 "posts": {
 "/job/Home/Director-Client-Financial-Strategy---Remote_R-17526": {
+"checked": 1797964804,
 "id": "R-17526",
 "loc": "Home",
+"near": [
+"Home"
+],
 "seen": 1797952672,
 "title": "Director Client Financial Strategy - Remote"
 },
@@ -6047,14 +6866,17 @@
 "near": [
 "New York, New York"
 ],
-"seen": 1797962087,
+"seen": 1797964900,
 "title": "Senior Director, Product & Member Journey Analytics"
 }
 },
 "steps": {
+"all": 1797964900,
+"newest": 1797964882,
 "q:director": 1797962087,
 "q:vice president": 1797952334
-}
+},
+"total": 15
 },
 "r1rcm": {
 "posts": {
@@ -6071,6 +6893,8 @@
 "title": "Director"
 },
 "/job/Remote-USA/VP--Data-Integration_R260000007462": {
+"checked": 1797963916,
+"gone": 1797963916,
 "id": "R260000007462",
 "seed": true
 }
@@ -6085,14 +6909,17 @@
 "/job/Washington-DC-DC-Metro-Area/Director--China-Research-Center--and-Distinguished-Chair-in-China-Research_R3568": {
 "id": "Regular",
 "loc": "3 Locations",
-"seen": 1797961946,
+"seen": 1797964445,
 "title": "Director, China Research Center, and Distinguished Tang Chair in China Research"
 }
 },
 "steps": {
+"all": 1797964445,
+"newest": 1797964442,
 "q:director": 1797961946,
 "q:vice president": 1797952186
-}
+},
+"total": 14
 },
 "resmed": {
 "posts": {
@@ -6312,8 +7139,13 @@
 "title": "Head of Product AI"
 },
 "/job/POL---Wroclaw/Enterprise-AI--Product-Management-Director_R93497": {
+"checked": 1797963811,
 "id": "R93497",
 "loc": "2 Locations",
+"near": [
+"POL - Wroclaw",
+"UK - Watford"
+],
 "seen": 1797951911,
 "title": "Enterprise AI  Product Management Director"
 },
@@ -6421,7 +7253,7 @@
 "checked": 1797891901,
 "id": "REQ3292",
 "loc": "United States",
-"seen": 1797951581,
+"seen": 1797963430,
 "title": "Director Product Innovation, Interoperability"
 },
 "/job/United-States/VP-Business-Technology-Solutions-and-Customer-Operations_REQ3290-1": {
@@ -6446,12 +7278,12 @@
 "checked": 1797891907,
 "id": "REQ3290",
 "loc": "United States",
-"seen": 1797951581,
+"seen": 1797963430,
 "title": "VP Business Technology Solutions and Customer Operations"
 }
 },
 "steps": {
-"all": 1797951581,
+"all": 1797963430,
 "newest": 1797891939,
 "q:director": 1797891844,
 "q:vice president": 1797891920
@@ -6578,7 +7410,7 @@
 "q:insights": 1797891981,
 "q:provider data": 1797891984,
 "q:reporting": 1797891987,
-"q:vice president": 1797951580
+"q:vice president": 1797963429
 },
 "total": 62
 },
@@ -6591,13 +7423,13 @@
 "near": [
 "Chicago"
 ],
-"seen": 1797962083,
+"seen": 1797964879,
 "title": "Director, Business Systems, Data & AI"
 },
 "/job/Chicago/Director--Customer-Operations_JR202600904-1": {
 "id": "JR202600904",
 "loc": "Chicago",
-"seen": 1797962083,
+"seen": 1797964837,
 "title": "Director, Customer Operations"
 },
 "/job/Chicago/Director--Product--Agentic-R-D_JR202601374": {
@@ -6610,7 +7442,7 @@
 "Redwood City",
 "New York City"
 ],
-"seen": 1797962083,
+"seen": 1797964852,
 "title": "Director, Product, Agentic R&D"
 },
 "/job/Chicago/Director-of-Forecasting---Predictive-Analytics_JR202601386": {
@@ -6620,7 +7452,7 @@
 "near": [
 "Chicago"
 ],
-"seen": 1797962083,
+"seen": 1797964840,
 "title": "Director of Forecasting & Predictive Analytics"
 },
 "/job/Chicago/Head-of-Data---Apps-Tradeshow---Conference-Strategy--Manager_JR202601288": {
@@ -6651,12 +7483,14 @@
 },
 "checked": 1797952057,
 "id": "JR202601288",
+"loc": "5 Locations",
+"seen": 1797964879,
 "title": "Manager, Head of Diagnostics, Tradeshow & Conference Strategy"
 },
 "/job/Redwood-City/Director--Data-Solutions_JR202601122-1": {
 "id": "JR202601122",
 "loc": "Redwood City",
-"seen": 1797962083,
+"seen": 1797964852,
 "title": "Director, Translational Research"
 },
 "/job/Remote---California/Director--Strategy---Operations---Life-Sciences-AI-Products_JR202601135": {
@@ -6692,7 +7526,7 @@
 "/job/Remote---Illinois/Area-Vice-President--Biotech_JR202600352": {
 "id": "JR202600352",
 "loc": "4 Locations",
-"seen": 1797952312,
+"seen": 1797964879,
 "title": "Account Vice President"
 },
 "/job/Remote---Illinois/Enterprise-Solutions-Director--Veteran-Affairs_JR202600983": {
@@ -6709,9 +7543,18 @@
 }
 },
 "steps": {
+"newest": 1797964837,
+"q:analytics": 1797964840,
+"q:data": 1797964843,
+"q:data product": 1797964846,
 "q:director": 1797962083,
+"q:informatics": 1797964849,
+"q:insights": 1797964852,
+"q:provider data": 1797964855,
+"q:reporting": 1797964879,
 "q:vice president": 1797952312
-}
+},
+"total": 199
 },
 "terumo": {
 "posts": {
@@ -6886,8 +7729,12 @@
 "vizient": {
 "posts": {
 "/job/Chicago-IL-60607/Assistant-Vice-President--Product-Strategy---Management---Healthcare-Operations-Domain_34057R": {
+"checked": 1797964629,
 "id": "34057R",
 "loc": "Chicago, IL 60607",
+"near": [
+"Chicago, IL 60607"
+],
 "seen": 1797953060,
 "title": "Assistant Vice President, Product Strategy & Management \u2013 Healthcare Operations Domain"
 },
@@ -6965,6 +7812,8 @@
 "title": "Category Management Director - IT/HTM"
 },
 "/job/Irving-TX-75062-Vizient-Corporate-HQ/Category-Management-Director---Indirect_36113R": {
+"checked": 1797963707,
+"gone": 1797963707,
 "id": "36113R",
 "seed": true
 },
@@ -7272,8 +8121,13 @@
 "title": "VP, Business Analytics"
 },
 "/job/Atlanta-GA/Vice-President--Corporate-Enterprise-Systems_R3467": {
-"id": "Regular",
+"checked": 1797964623,
+"id": "R3467",
 "loc": "2 Locations",
+"near": [
+"Atlanta, GA",
+"Lehi, UT"
+],
 "seen": 1797961839,
 "title": "Vice President, Corporate Enterprise Systems"
 }
@@ -7305,21 +8159,25 @@
 "title": "Director, Credentials Verification Organization"
 },
 "/job/1800-Parkway-Place/Director--Labor-Management---Productivity_JR-78990": {
+"checked": 1797964783,
 "id": "JR-78990",
 "loc": "1800 Parkway Place",
+"near": [
+"1800 Parkway Place"
+],
 "seen": 1797952839,
 "title": "Director, Labor Management & Productivity"
 },
 "/job/1800-Parkway-Place/System-Director--Radiation-Oncology_JR-84080": {
 "id": "JR-84080",
 "loc": "1800 Parkway Place",
-"seen": 1797952839,
+"seen": 1797963501,
 "title": "System Director, Radiation Oncology"
 },
 "/job/55-Whitcher-Street/Director--Specialty-Operations---Cardiovascular-Services_JR-77162": {
 "id": "JR-77162",
 "loc": "55 Whitcher Street",
-"seen": 1797952839,
+"seen": 1797963501,
 "title": "Director, Cardiovascular Specialty Operations"
 },
 "/job/AU-Medical-Center-Inc/Director-Patient-Experience-WMCG_JR-80153": {
@@ -7360,7 +8218,8 @@
 }
 },
 "steps": {
-"q:director": 1797952839
+"q:director": 1797952839,
+"q:vice president": 1797963501
 }
 },
 "zoll": {
