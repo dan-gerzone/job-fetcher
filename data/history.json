@@ -2933,7 +2933,8 @@
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Director%2C-Program-Delivery-RI-99999/1456599500/",
 "firstSeen": "2026-12-08",
 "lastListed": "2026-12-22",
-"source": "successfactors:gainwell"
+"source": "successfactors:gainwell",
+"closed": "2026-12-22"
 },
 "sf-gainwell-1458047600": {
 "url": "https://jobs.gainwelltechnologies.com/job/Any-city-Vice-President%2C-Delivery-MT-99999/1458047600/",
@@ -3722,6 +3723,24 @@
 "lastListed": "2026-12-22",
 "source": "uhg"
 },
+"uhg-104934565152": {
+"url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-digital-product-payer-strategy-and-app-leader-remote/34088/104934565152",
+"firstSeen": "2026-12-22",
+"lastListed": "2026-12-22",
+"source": "uhg"
+},
+"uhg-104939825472": {
+"url": "https://careers.unitedhealthgroup.com/job/minnetonka/director-of-population-intelligence-and-value-strategy-remote/34088/104939825472",
+"firstSeen": "2026-12-22",
+"lastListed": "2026-12-22",
+"source": "uhg"
+},
+"uhg-104939826048": {
+"url": "https://careers.unitedhealthgroup.com/job/eden-prairie/vice-president-rcm-intelligence-remote/34088/104939826048",
+"firstSeen": "2026-12-22",
+"lastListed": "2026-12-22",
+"source": "uhg"
+},
 "uhg-97483656928": {
 "url": "https://careers.unitedhealthgroup.com/job/boise/director-provider-relations-and-network-management-remote-in-id/34088/97483656928",
 "firstSeen": "2026-11-09",
@@ -4349,8 +4368,8 @@
 "wd-cvs-R1066551": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Work-from-home/Executive-Director--Enterprise-Strategy_R1066551",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-11-09",
-"closed": "2026-11-10"
+"lastListed": "2026-12-22",
+"source": "workday-turns"
 },
 "wd-cvs-R1067294": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Texas/Lead-Director--Medical-Benefit-Portfolio-Product-Management--Central-Region-_R1067294",
@@ -4969,11 +4988,23 @@
 "lastListed": "2026-11-12",
 "closed": "2026-11-13"
 },
+"wd-hcsc-R0056579": {
+"url": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/IL---Rosemont/Director-of-Stop-Loss-Operations---LH_R0056579",
+"firstSeen": "2026-12-22",
+"lastListed": "2026-12-22",
+"source": "workday-turns"
+},
 "wd-highmarkhealth-J288325": {
 "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/VP-Ancillary-Provider-Strategy---Management_J288325-1",
 "firstSeen": "2026-11-11",
 "lastListed": "2026-12-01",
 "closed": "2026-12-05"
+},
+"wd-highmarkhealth-J292341": {
+"url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Strategic-Intelligence-and-Enterprise-Sensing-Director_J292341",
+"firstSeen": "2026-12-22",
+"lastListed": "2026-12-22",
+"source": "workday-turns"
 },
 "wd-hum-R-425610": {
 "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/EHR-Data-Acquisition-Director_R-425610",
