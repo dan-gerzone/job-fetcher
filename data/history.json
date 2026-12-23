@@ -1890,7 +1890,8 @@
 "hm-nttdata--senior-director-of-ai-gtm-for-healthcare-payers-remote-role-in-us-plano-tx": {
 "url": "https://himalayas.app/companies/nttdata/jobs/senior-director-of-ai-gtm-for-healthcare-payers-remote-role-in-us-plano-tx",
 "firstSeen": "2026-11-21",
-"lastListed": "2026-12-20"
+"lastListed": "2026-12-23",
+"source": "remoteboards"
 },
 "hm-oscar--head-of-network-development-senior-director": {
 "url": "https://himalayas.app/companies/oscar/jobs/head-of-network-development-senior-director",
@@ -2435,6 +2436,12 @@
 "firstSeen": "2026-11-11",
 "lastListed": "2026-12-23",
 "source": "lever:veeva"
+},
+"lv-4ae05a84-b123-4bb9-bb90-88f43ed6dc9e": {
+"url": "https://jobs.lever.co/aledade/4ae05a84-b123-4bb9-bb90-88f43ed6dc9e",
+"firstSeen": "2026-12-23",
+"lastListed": "2026-12-23",
+"source": "lever:aledade"
 },
 "lv-4c0d2cda-9d98-4d0b-a443-8957d8259daa": {
 "url": "https://jobs.lever.co/veeva/4c0d2cda-9d98-4d0b-a443-8957d8259daa",
@@ -3803,6 +3810,24 @@
 },
 "uhg-104947022768": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/sr-director-of-product-management-ai-and-product-office-remote/34088/104947022768",
+"firstSeen": "2026-12-23",
+"lastListed": "2026-12-23",
+"source": "uhg"
+},
+"uhg-104974362992": {
+"url": "https://careers.unitedhealthgroup.com/job/indianapolis/sr-director-of-product-management-ai-and-product-office-indianapolis-in/34088/104974362992",
+"firstSeen": "2026-12-23",
+"lastListed": "2026-12-23",
+"source": "uhg"
+},
+"uhg-104974363232": {
+"url": "https://careers.unitedhealthgroup.com/job/minnetonka/director-paid-media-planning-and-strategy-minnesota-preferred/34088/104974363232",
+"firstSeen": "2026-12-23",
+"lastListed": "2026-12-23",
+"source": "uhg"
+},
+"uhg-104974363792": {
+"url": "https://careers.unitedhealthgroup.com/job/eden-prairie/sr-director-product-conversational-ai-experiences-remote/34088/104974363792",
 "firstSeen": "2026-12-23",
 "lastListed": "2026-12-23",
 "source": "uhg"
@@ -5686,16 +5711,14 @@
 "wd-tegria-JR1579": {
 "url": "https://tegria.wd12.myworkdayjobs.com/EXT/job/Implementation-Managing-Director_JR1579-1",
 "firstSeen": "2026-12-19",
-"lastListed": "2026-12-22",
-"source": "workday-turns",
-"closed": "2026-12-23"
+"lastListed": "2026-12-23",
+"source": "workday-turns"
 },
 "wd-tegria-JR1580": {
 "url": "https://tegria.wd12.myworkdayjobs.com/EXT/job/Managed-Services-Managing-Director_JR1580",
 "firstSeen": "2026-12-19",
-"lastListed": "2026-12-22",
-"source": "workday-turns",
-"closed": "2026-12-23"
+"lastListed": "2026-12-23",
+"source": "workday-turns"
 },
 "wd-teladoc-JR21357": {
 "url": "https://teladoc.wd503.myworkdayjobs.com/teladochealth_is_hiring/job/USA---Any-Location-Remote/Head-of-Cardiometabolic-Solutions_JR21357",
