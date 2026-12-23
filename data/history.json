@@ -4078,6 +4078,12 @@
 "lastListed": "2026-12-05",
 "closed": "2026-12-08"
 },
+"wd-bdx-R-562574": {
+"url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-IL---Vernon-Hills/Director--Commercial-Data---AI-Enablement_R-562574",
+"firstSeen": "2026-12-23",
+"lastListed": "2026-12-23",
+"source": "workday-turns"
+},
 "wd-cardinalhealth-20190859": {
 "url": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/US-Nationwide-FIELD/Director--AI-Strategy---Business-Transformation_20190859",
 "firstSeen": "2026-11-11",
@@ -4105,7 +4111,7 @@
 "wd-caresource-R13752": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Director--Enrollment-Operations-Duals-Special-Needs-Enrollment-Experience-Required-_R13752",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-22",
+"lastListed": "2026-12-23",
 "source": "workday-turns"
 },
 "wd-caresource-R13977": {
@@ -5412,14 +5418,14 @@
 "wd-medtronic-R81619": {
 "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Minneapolis-Minnesota-United-States-of-America/Sr-Strategic-Planning-Program-Director---Enterprise-Tech-Strategy_R81619-1",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-01",
-"closed": "2026-12-03"
+"lastListed": "2026-12-23",
+"source": "workday-turns"
 },
 "wd-medtronic-R81622": {
 "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Minneapolis-Minnesota-United-States-of-America/Sr-Strategic-Planning-Program-Director---Digital-Strategy---Innovation_R81622-1",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-01",
-"closed": "2026-12-22"
+"lastListed": "2026-12-23",
+"source": "workday-turns"
 },
 "wd-medtronic-R81729": {
 "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Minneapolis-Minnesota-United-States-of-America/Director--Quality-Center-of-Expertise---Design-Quality_R81729-1",
