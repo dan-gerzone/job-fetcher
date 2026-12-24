@@ -2,7 +2,7 @@
 "aafp": {
 "posts": {},
 "steps": {
-"all": 1798038693,
+"all": 1798124620,
 "newest": 1798038691,
 "q:director": 1798037729,
 "q:vice president": 1798038017
@@ -24,19 +24,19 @@
 "near": [
 "AAO Oak Brook - 2025 Windsor Dr"
 ],
-"seen": 1798058322,
+"seen": 1798124080,
 "title": "Director Managed Health Clinically Integrated Performance Program"
 },
 "/job/Advocate-Christ-Hospital--Medical-Center---4440-W-95th-St/Director-Design---Construction_R295029": {
 "id": "R295029",
 "loc": "Advocate Christ Hospital & Medical Center - 4440 W 95th St",
-"seen": 1798058322,
+"seen": 1798123830,
 "title": "Director Design & Construction"
 },
 "/job/Advocate-Lutheran-General-Hospital---1775-Dempster-St/Director-Ambulatory-Services--Heart-and-Vascular_R280895": {
 "id": "R280895",
 "loc": "5 Locations",
-"seen": 1798058322,
+"seen": 1798123830,
 "title": "Director Ambulatory Services- Heart and Vascular"
 },
 "/job/Advocate-Lutheran-General-Hospital---1775-Dempster-St/Director-Service-Line-Operations---Primary-Care--FP-IM----North-Chicago-Area_R291977-1": {
@@ -48,19 +48,19 @@
 "/job/Atrium-Health-Navicent-The-Medical-Center---777-Hemlock-St-Macon-GA/Chief-Operating-Officer_R290933": {
 "id": "R290933",
 "loc": "Atrium Health Navicent The Medical Center - 777 Hemlock St, Macon, GA",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "Chief Operating Officer"
 },
 "/job/Atrium-Health-Navicent-The-Medical-Center---777-Hemlock-St-Macon-GA/Director--Service-Line-Operations---Neurosciences-and-Behavioral-Health--Navicent-_R292467": {
 "id": "R292467",
 "loc": "Atrium Health Navicent The Medical Center - 777 Hemlock St, Macon, GA",
-"seen": 1798058322,
+"seen": 1798123830,
 "title": "Director, Service Line Operations - Neurosciences and Behavioral Health (Navicent)"
 },
 "/job/Atrium-Health-Pineville---10628-Park-Rd-Charlotte-NC/Director-Radiology--Atrium-Health-Pineville_R296342": {
 "id": "R296342",
 "loc": "Atrium Health Pineville - 10628 Park Rd, Charlotte, NC",
-"seen": 1798058322,
+"seen": 1798123830,
 "title": "Director Radiology, Atrium Health Pineville"
 },
 "/job/Atrium-Health-Wake-Forest-Baptist---Medical-Center-Blvd-Winston-Salem-NC/Director--Provider-Relations_R292549": {
@@ -70,7 +70,7 @@
 "near": [
 "Atrium Health Wake Forest Baptist - Medical Center Blvd, Winston Salem, NC"
 ],
-"seen": 1798058322,
+"seen": 1798124080,
 "title": "Director, Provider Relations"
 },
 "/job/Atrium-Health-Wake-Forest-Baptist---Medical-Center-Blvd-Winston-Salem-NC/Hospital-Medicine-Full-Time-NP-PA_R246048": {
@@ -88,7 +88,7 @@
 "/job/Carolinas-Medical-Center---1000-Blythe-Blvd-Charlotte-NC/Director---Perioperative-Services--Levine-Children-s-Hospital_R286608": {
 "id": "R286608",
 "loc": "Carolinas Medical Center - 1000 Blythe Blvd, Charlotte, NC",
-"seen": 1798058322,
+"seen": 1798123830,
 "title": "Director - Perioperative Services, Levine Children's Hospital"
 },
 "/job/Carolinas-Medical-Center---1000-Blythe-Blvd-Charlotte-NC/Hematology-Oncology-Director--NCGA-Division_R236599": {
@@ -100,13 +100,13 @@
 "/job/Carolinas-Medical-Center---1000-Blythe-Blvd-Charlotte-NC/Vice-President-Service-Line-Clinical-Administration-Division_R249176": {
 "id": "R249176",
 "loc": "Carolinas Medical Center - 1000 Blythe Blvd, Charlotte, NC",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "Vice President Service Line Clinical Administration Division - North Carolina"
 },
 "/job/Charlotte-NC---1001-Blythe-Blvd/Area-Vice-President--Anesthesia_R241976-1": {
 "id": "R241976",
 "loc": "Charlotte, NC - 1001 Blythe Blvd",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "Area Vice President, Anesthesia"
 },
 "/job/Charlotte-NC---1001-Blythe-Blvd/Director-Service-Line-Operations--Children-s-Specialty-GA_R286305": {
@@ -118,7 +118,7 @@
 "/job/Pleasant-Prairie-WI---12500-Aurora-Dr/Director-of-Surgical-Specialties--Southeast-Wisconsin_R296751": {
 "id": "R296751",
 "loc": "Pleasant Prairie, WI - 12500 Aurora Dr",
-"seen": 1798058322,
+"seen": 1798123830,
 "title": "Director of Surgical Specialties- Southeast Wisconsin"
 },
 "/job/Remote/Clinical-Transformation-Director_R294448": {
@@ -143,7 +143,7 @@
 "checked": 1798037745,
 "id": "R294448",
 "loc": "Remote",
-"seen": 1798058322,
+"seen": 1798123948,
 "title": "Clinical Transformation Director"
 },
 "/job/Remote/Philanthropy-Governance-Director_R292963": {
@@ -172,25 +172,25 @@
 "checked": 1797891909,
 "id": "R290032",
 "loc": "Remote",
-"seen": 1798049746,
+"seen": 1798123948,
 "title": "Real World Data & Evidence Program Delivery & Operations Director, National Center for Clinical Trials (NCCT)"
 },
 "/job/Winston-Salem-NC---1-Medical-Center-Blvd/Associate-Director-Advance-Practice--Full-Time-NP-PA_R274406-1": {
 "id": "R274406",
 "loc": "Winston Salem, NC - 1 Medical Center Blvd",
-"seen": 1798058322,
+"seen": 1798123830,
 "title": "Wake Area Director of Advanced Practice - Oncology"
 },
 "/job/Winston-Salem-NC---100-Lockland-Ave/Director--Clinical-Research-Services_R290344": {
 "id": "R290344",
 "loc": "Winston Salem, NC - 100 Lockland Ave",
-"seen": 1798058322,
+"seen": 1798123957,
 "title": "Director, Clinical Research Services"
 },
 "/job/Winston-Salem-NC---1920-W-1st-St/Director--Alumni-Philanthropy---Reunion-Giving_R285134": {
 "id": "R285134",
 "loc": "Winston Salem, NC - 1920 W 1st St",
-"seen": 1798058322,
+"seen": 1798123830,
 "title": "Director, Alumni Philanthropy & Reunion Giving"
 },
 "/job/Winston-Salem-NC---1920-W-1st-St/Director-of-Philanthropy--Centers---Institutes_R285133": {
@@ -213,23 +213,23 @@
 }
 },
 "steps": {
-"newest": 1798049745,
-"q:analytics": 1798049746,
-"q:data": 1798049748,
-"q:data product": 1798048249,
-"q:director": 1798058322,
-"q:informatics": 1798048286,
-"q:insights": 1798048289,
-"q:provider data": 1798048292,
-"q:reporting": 1798048311,
-"q:vice president": 1798058320
+"newest": 1798124077,
+"q:analytics": 1798124080,
+"q:data": 1798124083,
+"q:data product": 1798123944,
+"q:director": 1798123830,
+"q:informatics": 1798123948,
+"q:insights": 1798123951,
+"q:provider data": 1798123954,
+"q:reporting": 1798123957,
+"q:vice president": 1798123828
 },
 "total": 2000
 },
 "aamc": {
 "posts": {},
 "steps": {
-"all": 1798038688,
+"all": 1798124614,
 "newest": 1798038663,
 "q:director": 1798037709,
 "q:vice president": 1798038001
@@ -277,19 +277,19 @@
 "/job/Singapore/Commercial-Excellence-Director_31167296": {
 "id": "31167296",
 "loc": "Singapore",
-"seen": 1798049745,
+"seen": 1798124863,
 "title": "Commercial Excellence Director"
 },
 "/job/Singapore/Market-Access-Director_31168689": {
 "id": "31168689",
 "loc": "Singapore",
-"seen": 1798049745,
+"seen": 1798124863,
 "title": "Market Access Director"
 },
 "/job/Spain---Remote/Director--Medical-Affairs_31144421": {
 "id": "31144421",
 "loc": "3 Locations",
-"seen": 1798049745,
+"seen": 1798124000,
 "title": "Director, Medical Affairs (m/f/d)"
 },
 "/job/Thailand---Bangkok/Commercial-Excellence-Director_31168110": {
@@ -327,7 +327,7 @@
 "/job/United-States---California---Santa-Clara/Director-BHR---Commercial_31166674-1": {
 "id": "31166674",
 "loc": "United States - California - Santa Clara",
-"seen": 1798049745,
+"seen": 1798124863,
 "title": "Director BHR - Commercial"
 },
 "/job/United-States---California---Santa-Rosa/Site-Lab-Operations-Director_31168039-1": {
@@ -371,7 +371,7 @@
 "near": [
 "United States - Minnesota - Maple Grove"
 ],
-"seen": 1798049745,
+"seen": 1798124878,
 "title": "Director, Clinical Data Review"
 },
 "/job/United-States---Ohio---Columbus/Sr-Director--Commercial-Excellence-and-Productivity--Nutrition_31162669-1": {
@@ -387,7 +387,7 @@
 "/job/United-States--Alameda--Plaza-6-Building/Director--Customer-Service_31163089": {
 "id": "31163089",
 "loc": "United States > Alameda : Plaza 6 Building",
-"seen": 1798049745,
+"seen": 1798124863,
 "title": "Director, Customer Service"
 },
 "/job/United-States--Austin--8701-Bee-Caves-Rd/Director-of-Global-Strategy---Insights_31148239-1": {
@@ -442,7 +442,7 @@
 "/job/United-States-of-America--Remote/Regional-Service-Director_31169959-1": {
 "id": "31169959",
 "loc": "United States of America : Remote",
-"seen": 1798049745,
+"seen": 1798124863,
 "title": "Regional Service Director"
 },
 "/job/Vietnam---Ho-Chi-Minh-City/Head-of-IT-Vietnam--Nutrition-_31149517-1": {
@@ -457,12 +457,12 @@
 "q:analytics": 1798049202,
 "q:data": 1798049206,
 "q:data product": 1798049209,
-"q:director": 1798049745,
+"q:director": 1798124863,
 "q:informatics": 1798049215,
 "q:insights": 1798049221,
-"q:provider data": 1798038378,
-"q:reporting": 1798038385,
-"q:vice president": 1798037949
+"q:provider data": 1798124878,
+"q:reporting": 1798124882,
+"q:vice president": 1798124000
 },
 "total": 2000
 },
@@ -477,7 +477,7 @@
 "/job/01-M1-AH-CANCER-INSTITUTE/Executive-Director--Cancer-Institute_R-0393806": {
 "id": "R-0393806",
 "loc": "01 M1 AH CANCER INSTITUTE",
-"seen": 1798058364,
+"seen": 1798123862,
 "title": "Executive Director Cancer Institute"
 },
 "/job/01-WH-ADVENTHEALTH-WESTHALL/Director-Ambulatory-Network-Support_R-0420708": {
@@ -487,13 +487,13 @@
 "near": [
 "01 WH ADVENTHEALTH WESTHALL"
 ],
-"seen": 1798058372,
+"seen": 1798123866,
 "title": "Director Ambulatory Network Support"
 },
 "/job/01-WH-ADVENTHEALTH-WESTHALL/Director-of-Hospitalist-Practice-Operations_R-0416779": {
 "id": "R-0416779",
 "loc": "01 WH ADVENTHEALTH WESTHALL",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "Director of Hospitalist Practice Operations"
 },
 "/job/01-ZE-ONE-ORLANDO-CENTRE/Director--Study-Intake-Program-Management_R-0413054": {
@@ -511,43 +511,43 @@
 "/job/ADVENTHEALTH-6061-S-WILLOW/Ex-Director-Neurosciences-Service-Line_R-0420152-1": {
 "id": "R-0420152",
 "loc": "ADVENTHEALTH 6061 S WILLOW",
-"seen": 1798058372,
+"seen": 1798123866,
 "title": "Ex. Director Neurosciences Service Line"
 },
 "/job/ADVENTHEALTH-6061-S-WILLOW/VP--Foundation-Operations--RMR_R-0418256": {
 "id": "R-0418256",
 "loc": "ADVENTHEALTH 6061 S WILLOW",
-"seen": 1798058382,
+"seen": 1798123874,
 "title": "VP, Foundation Operations, RMR"
 },
 "/job/ADVENTHEALTH-6061-S-WILLOW/VP-Primary-Care-Operations---Rocky-Mountain-Region_R-0382291": {
 "id": "R-0382291",
 "loc": "ADVENTHEALTH 6061 S WILLOW",
-"seen": 1798058326,
+"seen": 1798123833,
 "title": "VP Primary Care Operations - Rocky Mountain Region"
 },
 "/job/ADVENTHEALTH-ALTAMONTE-SPRINGS/Director-of-Home-Health_R-0391123": {
 "id": "R-0391123",
 "loc": "ADVENTHEALTH ALTAMONTE SPRINGS",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "Director of Home Health"
 },
 "/job/ADVENTHEALTH-CARROLLWOOD/Executive-Director-Surgical-Services_R-0420001": {
 "id": "R-0420001",
 "loc": "ADVENTHEALTH CARROLLWOOD",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "Executive Director Surgical Services"
 },
 "/job/ADVENTHEALTH-CONNERTON/VP-Administrator--Connerton_R-0422111-1": {
 "id": "R-0422111",
 "loc": "ADVENTHEALTH CONNERTON",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "VP Administrator, Connerton"
 },
 "/job/ADVENTHEALTH-GLENOAKS/Director-Emergency-Services_R-0411755": {
 "id": "R-0411755",
 "loc": "ADVENTHEALTH GLENOAKS",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "Director Emergency Services"
 },
 "/job/ADVENTHEALTH-HEADQUARTERS/Chief-Data-and-Insights-Officer_R-0409460-1": {
@@ -557,13 +557,13 @@
 "near": [
 "ADVENTHEALTH HEADQUARTERS"
 ],
-"seen": 1798058382,
+"seen": 1798123874,
 "title": "Chief Data and Insights Officer"
 },
 "/job/ADVENTHEALTH-HEADQUARTERS/VP-Global-Services_R-0409992": {
 "id": "R-0409992",
 "loc": "ADVENTHEALTH HEADQUARTERS",
-"seen": 1798058326,
+"seen": 1798123833,
 "title": "VP Global Services"
 },
 "/job/ADVENTHEALTH-HEADQUARTERS/VP-Operations--OBGYN---Florida-Specialty-Network_R-0409580": {
@@ -573,7 +573,7 @@
 "near": [
 "ADVENTHEALTH HEADQUARTERS"
 ],
-"seen": 1798058364,
+"seen": 1798123862,
 "title": "VP Operations, OBGYN - Florida Specialty Network"
 },
 "/job/ADVENTHEALTH-HEADQUARTERS/VP-Operations-Hospital-Based--Florida-Specialty-Network_R-0390817": {
@@ -583,7 +583,7 @@
 "near": [
 "ADVENTHEALTH HEADQUARTERS"
 ],
-"seen": 1798058364,
+"seen": 1798123862,
 "title": "VP Operations, Hospital Medicine - Florida Specialty Network"
 },
 "/job/ADVENTHEALTH-HEADQUARTERS/VP-Service-Line-Executive--Adult-Hospitalist-Services---Florida-Specialty-Network_R-0396471": {
@@ -593,7 +593,7 @@
 "near": [
 "ADVENTHEALTH HEADQUARTERS"
 ],
-"seen": 1798058364,
+"seen": 1798123862,
 "title": "VP Service Line Executive, Hospital Medicine - Florida Specialty Network"
 },
 "/job/ADVENTHEALTH-HEADQUARTERS/VP-Service-Line-Executive--OBGYN---Florida-Specialty-Network_R-0409798": {
@@ -603,19 +603,19 @@
 "near": [
 "ADVENTHEALTH HEADQUARTERS"
 ],
-"seen": 1798058364,
+"seen": 1798123862,
 "title": "VP Service Line Executive, OBGYN - Florida Specialty Network"
 },
 "/job/ADVENTHEALTH-HINSDALE/Dir--Clinical-Pastoral-Education_R-0417084": {
 "id": "R-0417084",
 "loc": "ADVENTHEALTH HINSDALE",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "Director Clinical Pastoral Education"
 },
 "/job/ADVENTHEALTH-LITTLETON/Director-of-Emergency-Services_R-0410820": {
 "id": "R-0410820",
 "loc": "ADVENTHEALTH LITTLETON",
-"seen": 1798058339,
+"seen": 1798123842,
 "title": "Director of Emergency Services"
 },
 "/job/ADVENTHEALTH-MEDICAL-GROUP-GA/Director-Practice-Performance_R-0418707": {
@@ -625,61 +625,61 @@
 "near": [
 "ADVENTHEALTH MEDICAL GROUP GA"
 ],
-"seen": 1798058382,
+"seen": 1798123874,
 "title": "Director Practice Performance"
 },
 "/job/ADVENTHEALTH-ORLANDO/Director-of-Foundation-Operations_R-0420783": {
 "id": "R-0420783",
 "loc": "ADVENTHEALTH ORLANDO",
-"seen": 1798058382,
+"seen": 1798123833,
 "title": "Director of Foundation Operations"
 },
 "/job/ADVENTHEALTH-ORLANDO/Executive-Director--ACMO_R-0403927": {
 "id": "R-0403927",
 "loc": "ADVENTHEALTH ORLANDO",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "Executive Director, ACMO"
 },
 "/job/ADVENTHEALTH-ORLANDO/Executive-Director-of-Patient-Experience_R-0420163-1": {
 "id": "R-0420163",
 "loc": "ADVENTHEALTH ORLANDO",
-"seen": 1798058364,
+"seen": 1798123862,
 "title": "Executive Director of Patient Experience"
 },
 "/job/ADVENTHEALTH-ORLANDO/VP--Digestive-Health-Institute_R-0407280": {
 "id": "R-0407280",
 "loc": "ADVENTHEALTH ORLANDO",
-"seen": 1798058326,
+"seen": 1798123833,
 "title": "VP, Digestive Health Institute"
 },
 "/job/ADVENTHEALTH-ORLANDO/VP-Risk-and-Safety-Operations--CFD_R-0419219-1": {
 "id": "R-0419219",
 "loc": "ADVENTHEALTH ORLANDO",
-"seen": 1798058364,
+"seen": 1798123862,
 "title": "VP Risk and Safety Operations, CFD"
 },
 "/job/ADVENTHEALTH-PORT-CHARLOTTE/Director-of-Medical-Practice-Operations_R-0370114-1": {
 "id": "R-0370114",
 "loc": "ADVENTHEALTH PORT CHARLOTTE",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "Director of Medical Practice Operations - Cardiology"
 },
 "/job/ADVENTHEALTH-REDMOND/Emergency-Department-Director_R-0416204": {
 "id": "R-0416204",
 "loc": "ADVENTHEALTH REDMOND",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "Emergency Department Director"
 },
 "/job/ADVENTHEALTH-REDMOND/Foundation-Executive-Director_R-0397479-2": {
 "id": "R-0397479",
 "loc": "ADVENTHEALTH REDMOND",
-"seen": 1798058351,
+"seen": 1798123853,
 "title": "Foundation Executive Director"
 },
 "/job/ADVENTHEALTH-SHAWNEE-MISSION/VP-CNO-Shawnee-Mission_R-0404976": {
 "id": "R-0404976",
 "loc": "ADVENTHEALTH SHAWNEE MISSION",
-"seen": 1798058351,
+"seen": 1798123853,
 "title": "VP CNO Shawnee Mission"
 },
 "/job/ADVENTHEALTH-TAMPA/VP--Strategy---Growth--Region-1--WFD_R-0396320": {
@@ -689,51 +689,51 @@
 "near": [
 "ADVENTHEALTH TAMPA"
 ],
-"seen": 1798058351,
+"seen": 1798123853,
 "title": "VP, Strategy & Growth, Region 1, WFD"
 },
 "/job/ADVENTHEALTH-UNIVERSITY/Assistant-Program-Director-DNAP-AHU_264002-2": {
 "id": "264002",
 "loc": "ADVENTHEALTH UNIVERSITY",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "Assistant Program Director DNAP AHU"
 },
 "/job/ADVENTHEALTH-WATERMAN/Director-Associate-Chief-Academic-Officer-ADIO-Program-Director-Internal-Medicine-Residency_R-0398553": {
 "id": "R-0398553",
 "loc": "ADVENTHEALTH WATERMAN",
-"seen": 1798058372,
+"seen": 1798123866,
 "title": "Director Associate Chief Academic Officer ADIO/Program Director Internal Medicine Residency"
 },
 "/job/AH-PARTIN-SETTLEMENT-ED/Director-of-Foundation-Development_R-0418611-1": {
 "id": "R-0418611",
 "loc": "AH PARTIN SETTLEMENT ED",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "Director of Foundation Development"
 },
 "/job/AH-SUPPORT-CENTER/Director-of-Virtual-Care_R-0413657": {
 "id": "R-0413657",
 "loc": "AH SUPPORT CENTER",
-"seen": 1798058326,
+"seen": 1798123833,
 "title": "Director of Virtual Care"
 },
 "/job/HU-SW-UNION-CONF-7TH-DAY-ADVEN/Director-Practice-Operations---Cardiology_R-0399619": {
 "id": "R-0399619",
 "loc": "HU SW UNION CONF 7TH DAY ADVEN",
-"seen": 1798058320,
+"seen": 1798123828,
 "title": "Director Practice Operations - Cardiology"
 }
 },
 "steps": {
-"newest": 1798058335,
-"q:analytics": 1798058336,
-"q:data": 1798058339,
-"q:data product": 1798058351,
-"q:director": 1798058320,
-"q:informatics": 1798058362,
-"q:insights": 1798058364,
-"q:provider data": 1798058372,
-"q:reporting": 1798058382,
-"q:vice president": 1798058326
+"newest": 1798123839,
+"q:analytics": 1798123840,
+"q:data": 1798123842,
+"q:data product": 1798123853,
+"q:director": 1798123828,
+"q:informatics": 1798123860,
+"q:insights": 1798123862,
+"q:provider data": 1798123866,
+"q:reporting": 1798123874,
+"q:vice president": 1798123833
 },
 "total": 2000
 },
@@ -742,13 +742,13 @@
 "/job/US-CA-Santa-Clara/Director--Automation-Enablement_4040822": {
 "id": "4040822",
 "loc": "US-CA-Santa Clara",
-"seen": 1798038889,
+"seen": 1798123867,
 "title": "Director, Automation Enablement"
 },
 "/job/US-CA-Santa-Clara/Director--Global-Benefits_4041084": {
 "id": "4041084",
 "loc": "2 Locations",
-"seen": 1798037749,
+"seen": 1798123867,
 "title": "Director, Americas Benefits"
 },
 "/job/US-CA-Santa-Clara/VP--Data--Automation---AI-Enablement_4041246": {
@@ -764,7 +764,7 @@
 "/job/US-WI-Remote-Location/Service-Delivery-Director_4039705": {
 "id": "4039705",
 "loc": "US-WI-Remote Location",
-"seen": 1798037749,
+"seen": 1798123867,
 "title": "Service Delivery Director"
 }
 },
@@ -773,12 +773,12 @@
 "q:analytics": 1798038866,
 "q:data": 1798038867,
 "q:data product": 1798038873,
-"q:director": 1798037749,
+"q:director": 1798123867,
 "q:informatics": 1798038889,
 "q:insights": 1798038894,
 "q:provider data": 1798038898,
 "q:reporting": 1798038916,
-"q:vice president": 1798038056
+"q:vice president": 1798124171
 },
 "total": 339
 },
@@ -812,7 +812,7 @@
 "near": [
 "Chicago"
 ],
-"seen": 1798058321,
+"seen": 1798123944,
 "title": "Director, AONL Member Engagement"
 },
 "/job/Chicago/Director--Workday-Platforms_": {
@@ -822,12 +822,12 @@
 "near": [
 "Chicago"
 ],
-"seen": 1798058321,
+"seen": 1798123944,
 "title": "Director, Workday Platforms"
 }
 },
 "steps": {
-"all": 1798058321,
+"all": 1798123944,
 "newest": 1797891973,
 "q:director": 1797891860,
 "q:vice president": 1797891937
@@ -843,7 +843,7 @@
 "near": [
 "Fort Worth - Main"
 ],
-"seen": 1798039031,
+"seen": 1798123894,
 "title": "Director, Strategic Sourcing - Corporate Services"
 },
 "/job/Fort-Worth---Main/Director-of-Market-Development--US-Pharma_R-2026-51345-2": {
@@ -855,13 +855,13 @@
 "/job/Fort-Worth-Texas/Director--Employee-Relations--Americas_R-2026-51195-1": {
 "id": "R-2026-51195",
 "loc": "Fort Worth, Texas",
-"seen": 1798037816,
+"seen": 1798123894,
 "title": "Director, Employee Relations, Americas"
 },
 "/job/Fort-Worth-Texas/Sr-Director---ATP-Leader---Unity-DX_R-2026-49556-1": {
 "id": "R-2026-49556",
 "loc": "Fort Worth, Texas",
-"seen": 1798037816,
+"seen": 1798123894,
 "title": "Senior Director, Alcon Top Project Lead"
 },
 "/job/Fort-Worth-Texas/Sr-Director--Business-Strategy-and-Planning_R-2026-51034-1": {
@@ -871,19 +871,19 @@
 "near": [
 "Fort Worth, Texas"
 ],
-"seen": 1798039079,
+"seen": 1798123894,
 "title": "Sr. Director, Business Strategy and Planning"
 },
 "/job/Fort-Worth-Texas/Sr-Director-Organization-Capability---Enablement_R-2026-50919-2": {
 "id": "R-2026-50919",
 "loc": "Fort Worth, Texas",
-"seen": 1798037816,
+"seen": 1798123894,
 "title": "Sr. Director Organization Capability & Enablement"
 },
 "/job/Geneva-Switzerland/Director--Compensation_R-2026-49416-1": {
 "id": "R-2026-49416",
 "loc": "Geneva, Switzerland",
-"seen": 1798037816,
+"seen": 1798123894,
 "title": "Director, Compensation"
 },
 "/job/Johns-Creek-Georgia/Sr-Director--Quality-Leadership-Team--QLT-_R-2026-45382-1": {
@@ -893,7 +893,7 @@
 "near": [
 "Johns Creek, Georgia"
 ],
-"seen": 1798037816,
+"seen": 1798123894,
 "title": "Sr. Director, Quality Leadership (QLT)"
 }
 },
@@ -902,12 +902,12 @@
 "q:analytics": 1798039055,
 "q:data": 1798039064,
 "q:data product": 1798039070,
-"q:director": 1798037816,
+"q:director": 1798123894,
 "q:informatics": 1798039073,
 "q:insights": 1798039079,
 "q:provider data": 1798039082,
 "q:reporting": 1798039085,
-"q:vice president": 1798038102
+"q:vice president": 1798124313
 },
 "total": 324
 },
@@ -935,7 +935,7 @@
 "checked": 1797891849,
 "id": "R2436",
 "loc": "Anywhere in the U.S.",
-"seen": 1798058392,
+"seen": 1798123882,
 "title": "Director, Analytics & Reporting"
 },
 "/job/Anywhere-in-the-US/Director--CAHPS-and-HOS-Strategy-and-Execution_R2722": {
@@ -960,29 +960,12 @@
 "checked": 1797891850,
 "id": "R2722",
 "loc": "Anywhere in the U.S.",
-"seen": 1798058392,
+"seen": 1798123882,
 "title": "Director, CAHPS and HOS Strategy and Execution"
 },
 "/job/Anywhere-in-the-US/Remote-Sr-Director--Healthcare-Analytics_R2433-1": {
-"cand": {
-"board": "alignmenthealthcare",
-"company": "Alignment Health",
-"eligibility": [],
-"excerpt": "Alignment Health is breaking the mold in conventional health care, committed to serving seniors and those who need it most: the chronically ill and frail. It takes an entire team of passionate and caring people, united in our mission to put the senior first. We have built a team of talented and experienced people who are passionate about transforming the lives of the seniors we serve. In this fast-growing company, you will find ample room for growth and innovation alongside the Alignment Health community. Working at Alignment Health provides an opportunity to do work that really matters, not only changing lives but saving them. Together. \nThe Remote Senior Director, Healthcare Analytics is accountable for building and leading the organization\u2019s program evaluation and causal analytics capability, designing and executing rigorous assessments of clinical, operational, and benefit interventions (e.g., care management, utilization management, pharmacy programs, network initiatives, supplemental benefits, and value-based arrangements). This leader translates healthcare data into credible causal impact estimates, quantifies savings/ROI and quality outcomes, and establishes evaluation standards, governance, and analytic best practices across the enterprise. This role partners closely with Clinical Operations, UM, Finance, Product, Network, and IT/Data teams to ensure interventions are ",
-"id": "wd-alignmenthealthcare-R2433",
-"locations": [
-"Anywhere in the U.S."
-],
-"pay": [
-"Pay Range: $172,364.00 - $258,547"
-],
-"posted": "2026-12-15",
-"source": "workday-alignmenthealthcare",
-"title": "Remote Sr. Director, Healthcare Analytics",
-"url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/ahc_external/job/Anywhere-in-the-US/Remote-Sr-Director--Healthcare-Analytics_R2433-1",
-"workplace": "Fully Remote"
-},
-"checked": 1797891851,
+"checked": 1798123885,
+"gone": 1798123885,
 "id": "R2433",
 "loc": "Anywhere in the U.S.",
 "seen": 1798058392,
@@ -1010,7 +993,7 @@
 "checked": 1797891852,
 "id": "R2774",
 "loc": "Anywhere in the U.S.",
-"seen": 1798058392,
+"seen": 1798123882,
 "title": "Sr Director, Provider Data Management & Credentialing"
 },
 "/job/Orange-CA/Director--Claims-OpEx_R2789": {
@@ -1036,7 +1019,7 @@
 "checked": 1797891853,
 "id": "R2789",
 "loc": "Orange, CA",
-"seen": 1798058392,
+"seen": 1798123882,
 "title": "Director, Claims OpEx"
 },
 "/job/Orange-CA/VP--General-Manager--OC-_R2700": {
@@ -1068,29 +1051,12 @@
 "checked": 1797891857,
 "id": "R2670",
 "loc": "Orange, CA",
-"seen": 1798058392,
+"seen": 1798123882,
 "title": "Vice President, Payment Integrity"
 },
 "/job/Remote-Nevada/VP--Market-President_R2809": {
-"cand": {
-"board": "alignmenthealthcare",
-"company": "Alignment Health",
-"eligibility": [],
-"excerpt": "Alignment Health is breaking the mold in conventional health care, committed to serving seniors and those who need it most: the chronically ill and frail. It takes an entire team of passionate and caring people, united in our mission to put the senior first. We have built a team of talented and experienced people who are passionate about transforming the lives of the seniors we serve. In this fast-growing company, you will find ample room for growth and innovation alongside the Alignment Health community. Working at Alignment Health provides an opportunity to do work that really matters, not only changing lives but saving them. Together. \nThe Vice President/Market President role is a critical leadership position responsible for driving market performance and achieving operational excellence. The primary focus of this role is to meet the market\u2019s key performance indicators and operating targets. The VP/Market President will manage end-to-end market performance, including overseeing P&L performance, market planning, and execution, while fostering effective relationships with key stakeholders across the healthcare ecosystem. To achieve key metrics, the VP/Market President must drive collaboration and hold stakeholders accountable (internal and external). \n Responsibilities: \n P&L Management: Develop and execute the P&L strategy for assigned markets and expansion markets, ensuring ",
-"id": "wd-alignmenthealthcare-R2809",
-"locations": [
-"Remote Nevada"
-],
-"pay": [
-"Pay Range: $227,952.00 - $341,928"
-],
-"posted": "2026-12-18",
-"source": "workday-alignmenthealthcare",
-"title": "VP, Market President",
-"url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/ahc_external/job/Remote-Nevada/VP--Market-President_R2809",
-"workplace": "Fully Remote"
-},
-"checked": 1797891858,
+"checked": 1798123885,
+"gone": 1798123885,
 "id": "R2809",
 "loc": "Remote Nevada",
 "seen": 1798058392,
@@ -1119,35 +1085,41 @@
 "checked": 1798037633,
 "id": "R2996",
 "loc": "San Antonio, TX",
-"seen": 1798058392,
+"seen": 1798123882,
 "title": "VP, Market President TX"
 }
 },
 "steps": {
-"all": 1798058392,
-"q:director": 1798058327,
-"q:vice president": 1798058327
+"all": 1798123882,
+"q:director": 1798123834,
+"q:vice president": 1798123834
 },
 "total": 86
 },
 "allina": {
 "posts": {
+"/job/Allina-Commons/Director-Clinical-Programs-Clinical-Service-Line_R-0077744": {
+"id": "R-0077744",
+"loc": "Allina Commons",
+"seen": 1798123940,
+"title": "Director Clinical Programs-Clinical Service Line"
+},
 "/job/Allina-Health-Emergency-Medical-Services-St-Paul/Medical-Program-Director---Emergency-Medical-Services_R-0076584": {
 "id": "R-0076584",
 "loc": "Allina Health Emergency Medical Services St Paul",
-"seen": 1798037828,
+"seen": 1798123940,
 "title": "Medical Program Director - Emergency Medical Services (Part Time - .2 FTE)"
 },
 "/job/Allina-Health-Emergency-Medical-Services-St-Paul/Medical-Program-Director---Emergency-Medical-Services_R-0076590": {
 "id": "R-0076590",
 "loc": "Allina Health Emergency Medical Services St Paul",
-"seen": 1798037828,
+"seen": 1798123940,
 "title": "Medical Program Director - Emergency Medical Services (Part Time - .2 FTE)"
 },
 "/job/Allina-Health-Emergency-Medical-Services-St-Paul/Medical-Program-Director---Emergency-Medical-Services_R-0076591": {
 "id": "R-0076591",
 "loc": "Allina Health Emergency Medical Services St Paul",
-"seen": 1798037828,
+"seen": 1798123940,
 "title": "Medical Program Director - Emergency Medical Services (Part Time - .2 FTE)"
 }
 },
@@ -1156,19 +1128,19 @@
 "q:analytics": 1798048423,
 "q:data": 1798048426,
 "q:data product": 1798048429,
-"q:director": 1798037828,
+"q:director": 1798123940,
 "q:informatics": 1798048432,
 "q:insights": 1798048435,
 "q:provider data": 1798048444,
 "q:reporting": 1798048463,
-"q:vice president": 1798038126
+"q:vice president": 1798124340
 },
 "total": 924
 },
 "asco": {
 "posts": {},
 "steps": {
-"all": 1798038711,
+"all": 1798124639,
 "newest": 1798038696,
 "q:director": 1798037731,
 "q:vice president": 1798038023
@@ -1208,7 +1180,7 @@
 "q:insights": 1798049191,
 "q:provider data": 1798049212,
 "q:reporting": 1798049218,
-"q:vice president": 1798038384
+"q:vice president": 1798124801
 },
 "total": 82
 },
@@ -1274,49 +1246,49 @@
 "/job/BUMC-Phoenix-1111-E-McDowell-Rd/Director-Perioperative-Services_R4463317": {
 "id": "R4463317",
 "loc": "BUMC Phoenix (1111 E McDowell Rd)",
-"seen": 1798058373,
+"seen": 1798123896,
 "title": "Director Perioperative Services"
 },
 "/job/BUMC-Tucson-1625-N-Campbell-Ave/Director-Perioperative-Services_R4460660": {
 "id": "R4460660",
 "loc": "BUMC Tucson (1625 N Campbell Ave)",
-"seen": 1798058373,
+"seen": 1798123896,
 "title": "Director Perioperative Services"
 },
 "/job/Banner-Alzheimers-Institute-1114-E-McDowell-Rd/Executive-Director--Banner-Alzheimer-s-Institutes_R4457402": {
 "id": "R4457402",
 "loc": "Banner Alzheimer's Institute (1114 E McDowell Rd)",
-"seen": 1798058373,
+"seen": 1798123896,
 "title": "Executive Director, Banner Alzheimer's Institutes"
 },
 "/job/Banner-Health-Corp-Greeley-1801-16th-St/Chief-Financial-Officer_R4462803": {
 "id": "R4462803",
 "loc": "Banner Health Corp Greeley (1801 16th St)",
-"seen": 1798058373,
+"seen": 1798123896,
 "title": "Chief Financial Officer"
 },
 "/job/Banner-Health-Corp-Phoenix-at-The-Bond-3200-E-Camelback-Rd/Associate-VP--Internal-Assurance_R4451198": {
 "id": "R4451198",
 "loc": "Banner Health Corp Phoenix at The Bond (3200 E Camelback Rd)",
-"seen": 1798058373,
+"seen": 1798123896,
 "title": "Associate VP, Internal Assurance"
 },
 "/job/Banner-Health-Corp-Phoenix-at-The-Bond-3200-E-Camelback-Rd/Director-Practice-Operations-Gastroenterology_R4458614": {
 "id": "R4458614",
 "loc": "Banner Health Corp Phoenix at The Bond (3200 E Camelback Rd)",
-"seen": 1798058373,
+"seen": 1798123896,
 "title": "Director Practice Operations Gastroenterology"
 },
 "/job/Banner-Health-Corp-Phoenix-at-The-Bond-3200-E-Camelback-Rd/Director-Self-Insurance-Operations_R4451426": {
 "id": "R4451426",
 "loc": "Banner Health Corp Phoenix at The Bond (3200 E Camelback Rd)",
-"seen": 1798058373,
+"seen": 1798123896,
 "title": "Director Self Insurance Operations"
 },
 "/job/Banner-MD-Anderson-Cancer-Center-2946-E-Gateway-Dr/Director-Multidisciplinary-Programs_R4462373": {
 "id": "R4462373",
 "loc": "Banner MD Anderson Cancer Center (2946 E Gateway Dr)",
-"seen": 1798058373,
+"seen": 1798123896,
 "title": "Director Multidisciplinary Programs"
 },
 "/job/Banner-MD-Anderson-Cancer-Center-2946-E-Gateway-Dr/Practice-Operations-Director_R4461803": {
@@ -1328,29 +1300,29 @@
 "/job/Banner-Med-Grp-1801-16th-St/Senior-Manager-Physician-Practice-Cardiology_R4459461": {
 "id": "R4459461",
 "loc": "Banner Med Grp (1801 16th St)",
-"seen": 1798058373,
+"seen": 1798123896,
 "title": "Practice Management Director Cardiology"
 },
 "/job/Banner-Med-Grp-525-W-Brown-Rd-Suite-9/Senior-Director--Division-Operations_R4460381": {
 "id": "R4460381",
 "loc": "Banner Med Grp (525 W Brown Rd, Suite 9)",
-"seen": 1798058373,
+"seen": 1798123896,
 "title": "Senior Director, Division Operations"
 }
 },
 "steps": {
-"all": 1798058373,
-"q:director": 1798058323,
-"q:vice president": 1798058328
+"all": 1798123896,
+"q:director": 1798123831,
+"q:vice president": 1798123837
 },
-"total": 1357
+"total": 1331
 },
 "baxter": {
 "posts": {
 "/job/Deerfield-Illinois/Sr-Director--Commercial-Technology_JR-213484-1": {
 "id": "JR-213484",
 "loc": "Deerfield, Illinois",
-"seen": 1798050175,
+"seen": 1798124085,
 "title": "Sr Director, Commercial Technology"
 },
 "/job/Marion-North-Carolina/VP-QA--Americas-ITP_JR-215020-1": {
@@ -1361,13 +1333,13 @@
 "Marion, North Carolina",
 "Deerfield, Illinois"
 ],
-"seen": 1798050212,
+"seen": 1798124920,
 "title": "Vice President, Quality Assurance, ITP Americas"
 },
 "/job/Round-Lake-Illinois/Director--R-D-Program-Management--Infusion-Systems_JR-213515": {
 "id": "JR-213515",
 "loc": "Round Lake, Illinois",
-"seen": 1798050212,
+"seen": 1798124085,
 "title": "Director, R&D Program Management, Infusion Systems"
 }
 },
@@ -1376,12 +1348,12 @@
 "q:analytics": 1798050175,
 "q:data": 1798050194,
 "q:data product": 1798050200,
-"q:director": 1798038035,
+"q:director": 1798124085,
 "q:informatics": 1798050203,
 "q:insights": 1798050209,
 "q:provider data": 1798050212,
 "q:reporting": 1798050230,
-"q:vice president": 1798038469
+"q:vice president": 1798124920
 },
 "total": 563
 },
@@ -1439,7 +1411,7 @@
 "near": [
 "Boston"
 ],
-"seen": 1798038034,
+"seen": 1798124088,
 "title": "Director, Government Legislative Affairs"
 },
 "/job/Boston/Director--Risk-Adjustment_R09137": {
@@ -1450,7 +1422,7 @@
 "Boston",
 "Hingham"
 ],
-"seen": 1798038745,
+"seen": 1798125278,
 "title": "Director, Risk Adjustment"
 },
 "/job/Boston/Vice-President--Enterprise-Risk-Management_R09069-1": {
@@ -1461,21 +1433,21 @@
 "Boston",
 "Hingham"
 ],
-"seen": 1798038748,
+"seen": 1798125278,
 "title": "Vice President, Enterprise Risk Management"
 }
 },
 "steps": {
-"newest": 1798038720,
-"q:analytics": 1798038724,
-"q:data": 1798038727,
-"q:data product": 1798038730,
-"q:director": 1798037734,
+"newest": 1798125245,
+"q:analytics": 1798125257,
+"q:data": 1798125275,
+"q:data product": 1798125278,
+"q:director": 1798123831,
 "q:informatics": 1798038739,
 "q:insights": 1798038742,
 "q:provider data": 1798038745,
 "q:reporting": 1798038748,
-"q:vice president": 1798038034
+"q:vice president": 1798124088
 },
 "total": 43
 },
@@ -1488,7 +1460,7 @@
 "near": [
 "Hybrid Flex - Durham"
 ],
-"seen": 1798038317,
+"seen": 1798124547,
 "title": "VP, Operations & Technology"
 },
 "/job/Hybrid-Flex---Durham/VP--Care-Delivery---Clinical-Solutions_RQ0019964": {
@@ -1498,17 +1470,17 @@
 "near": [
 "Hybrid Flex - Durham"
 ],
-"seen": 1798038317,
+"seen": 1798124547,
 "title": "VP, Care Delivery & Clinical Solutions"
 }
 },
 "steps": {
-"all": 1798038317,
+"all": 1798124547,
 "newest": 1797964591,
 "q:director": 1797962010,
 "q:vice president": 1797952243
 },
-"total": 35
+"total": 33
 },
 "bcbst": {
 "posts": {},
@@ -1525,49 +1497,49 @@
 "/job/USA-AZ---Tempe-Headquarters/Pharma-COE-QMS-Director_R-556577-1": {
 "id": "R-556577",
 "loc": "4 Locations",
-"seen": 1798038462,
+"seen": 1798124917,
 "title": "Pharma COE QMS Director"
 },
 "/job/USA-AZ---Tempe-Headquarters/R-D-Director_R-556601-1": {
 "id": "R-556601",
 "loc": "USA AZ - Tempe Headquarters",
-"seen": 1798038031,
+"seen": 1798124082,
 "title": "R&D Director"
 },
 "/job/USA-AZ---Tempe-Headquarters/Vice-President---General-Manager--Vascular_R-558960": {
 "id": "R-558960",
 "loc": "USA AZ - Tempe Headquarters",
-"seen": 1798038462,
+"seen": 1798124917,
 "title": "Vice President / General Manager, Vascular"
 },
 "/job/USA-DC---Washington-DC/Senior-Director--Healthcare-Policy-and-Market-Access_R-558943-1": {
 "id": "R-558943",
 "loc": "2 Locations",
-"seen": 1798038462,
+"seen": 1798124917,
 "title": "Senior Director, Healthcare Policy and Market Access"
 },
 "/job/USA-DC---Washington-DC/Vice-President--Head-of-Market-Access_R-558553": {
 "id": "R-558553",
 "loc": "USA DC - Washington, DC",
-"seen": 1798038462,
+"seen": 1798124917,
 "title": "Vice President, Head of Market Access"
 },
 "/job/USA-GA---Covington-BMD/Senior-Director-R-D_R-557066-1": {
 "id": "R-557066",
 "loc": "USA GA - Covington BMD",
-"seen": 1798050071,
+"seen": 1798124082,
 "title": "Senior Director R&D"
 },
 "/job/USA-GA---Covington-BMD/Sr-Director--Platform-Leader_R-557145": {
 "id": "R-557145",
 "loc": "USA GA - Covington BMD",
-"seen": 1798038031,
+"seen": 1798124082,
 "title": "Sr. Director, Platform Leader"
 },
 "/job/USA-GA---Covington-Global-Dist-Center/Director-Distribution-GDC_R-557788": {
 "id": "R-557788",
 "loc": "USA GA - Covington Global Dist Center",
-"seen": 1798038031,
+"seen": 1798124082,
 "title": "Director Distribution GDC"
 },
 "/job/USA-IL---Vernon-Hills/Director--Commercial-Data---AI-Enablement_R-562574": {
@@ -1605,7 +1577,7 @@
 "/job/USA-NC---Durham---Roche-Drive/Associate-Program-Director_R-559580-1": {
 "id": "R-559580",
 "loc": "USA NC - Durham - Roche Drive",
-"seen": 1798038031,
+"seen": 1798124082,
 "title": "Associate Program Director"
 },
 "/job/USA-NC---Durham---Roche-Drive/Senior-Director--Strategy-Operations_R-556266-1": {
@@ -1615,7 +1587,7 @@
 "near": [
 "USA NC - Durham - Roche Drive"
 ],
-"seen": 1798050074,
+"seen": 1798124917,
 "title": "Senior Director, Strategy Operations"
 },
 "/job/USA-NJ---Franklin-Lakes/Director--BD-Excellence-Innovation_R-559587": {
@@ -1625,7 +1597,7 @@
 "near": [
 "USA NJ - Franklin Lakes"
 ],
-"seen": 1798038462,
+"seen": 1798124917,
 "title": "Director, BD Excellence Innovation"
 },
 "/job/USA-NJ---Franklin-Lakes/Director--Emerging-Care-Settings-Commercialization_R-561132": {
@@ -1637,7 +1609,7 @@
 "/job/USA-NJ---Franklin-Lakes/Senior-Director--Transfer-Pricing_R-558661": {
 "id": "R-558661",
 "loc": "2 Locations",
-"seen": 1798049994,
+"seen": 1798124082,
 "title": "Senior Director, Transfer Pricing"
 },
 "/job/USA-UT---Sandy/Director--Quality-Technical-Operations_R-562436": {
@@ -1648,7 +1620,7 @@
 "USA UT - Sandy",
 "USA TX - El Paso - Northwestern Dr."
 ],
-"seen": 1798050021,
+"seen": 1798124917,
 "title": "Director, Quality Technical Operations"
 }
 },
@@ -1657,12 +1629,12 @@
 "q:analytics": 1798049994,
 "q:data": 1798050021,
 "q:data product": 1798050062,
-"q:director": 1798038031,
+"q:director": 1798124082,
 "q:informatics": 1798050071,
 "q:insights": 1798050074,
 "q:provider data": 1798050089,
 "q:reporting": 1798050117,
-"q:vice president": 1798038462
+"q:vice president": 1798124917
 },
 "total": 565
 },
@@ -1671,49 +1643,49 @@
 "/job/Anna-Jaques-Hospital/Director--Maternal-Child-Health_JR106421": {
 "id": "JR106421",
 "loc": "Anna Jaques Hospital",
-"seen": 1798051073,
+"seen": 1798124525,
 "title": "Director, Maternal Child Health"
 },
 "/job/Beth-Israel-Deaconess-Hospital-Milton/Director-Surgical-Services_JR87458": {
 "id": "JR87458",
 "loc": "Beth Israel Deaconess Hospital Milton",
-"seen": 1798038192,
+"seen": 1798124525,
 "title": "Director Surgical Services"
 },
 "/job/Beth-Israel-Deaconess-Hospital-Plymouth/Director--Perioperative-Services_JR105836": {
 "id": "JR105836",
 "loc": "Beth Israel Deaconess Hospital Plymouth",
-"seen": 1798038192,
+"seen": 1798124525,
 "title": "Director, Perioperative Services"
 },
 "/job/Beth-Israel-Deaconess-Medical-Center/Executive-Director--Bowdoin-Street-Community-Health-Center--Dorchester--MA_JR109082": {
 "id": "JR109082",
 "loc": "Beth Israel Deaconess Medical Center",
-"seen": 1798038674,
+"seen": 1798125162,
 "title": "Executive Director: Bowdoin Street Community Health Center; Dorchester, MA"
 },
 "/job/Beth-Israel-Deaconess-Medical-Center/Investment-Director_JR97034": {
 "id": "JR97034",
 "loc": "Beth Israel Deaconess Medical Center",
-"seen": 1798051085,
+"seen": 1798124525,
 "title": "Investment Director"
 },
 "/job/Beth-Israel-Lahey-Health/Director--EHR-Applications-Willow_JR106642": {
 "id": "JR106642",
 "loc": "Beth Israel Lahey Health",
-"seen": 1798038192,
+"seen": 1798124525,
 "title": "Director, EHR Applications-Willow"
 },
 "/job/Beth-Israel-Lahey-Health/Director--Philanthropy-Major-Gifts-Programs_JR108321": {
 "id": "JR108321",
 "loc": "Beth Israel Lahey Health",
-"seen": 1798051073,
+"seen": 1798125162,
 "title": "Director, Philanthropy Major Gifts Programs"
 },
 "/job/Beth-Israel-Lahey-Health/Executive-Director--Case-Management_JR106045": {
 "id": "JR106045",
 "loc": "Beth Israel Lahey Health",
-"seen": 1798051085,
+"seen": 1798124525,
 "title": "Executive Director, Case Management"
 },
 "/job/Beth-Israel-Lahey-Health/Executive-Director--Digital-Experience_JR101607": {
@@ -1723,19 +1695,19 @@
 "near": [
 "Beth Israel Lahey Health"
 ],
-"seen": 1798051085,
+"seen": 1798124525,
 "title": "Executive Director, Digital Experience"
 },
 "/job/Beth-Israel-Lahey-Health/Executive-Director--Patient-Access-Pre-Arrival-Services_JR95305": {
 "id": "JR95305",
 "loc": "Beth Israel Lahey Health",
-"seen": 1798038674,
+"seen": 1798125162,
 "title": "Executive Director, Patient Access"
 },
 "/job/Beth-Israel-Lahey-Health/Philanthropy-Director-BIDMC_JR102672-1": {
 "id": "JR102672",
 "loc": "2 Locations",
-"seen": 1798038674,
+"seen": 1798125162,
 "title": "Philanthropy Director-Beth Israel Deaconess Medical Center"
 },
 "/job/Beth-Israel-Lahey-Health/VP--Chief-Data-and-AI-Analytics-Officer_JR104987-1": {
@@ -1745,7 +1717,7 @@
 "near": [
 "Beth Israel Lahey Health"
 ],
-"seen": 1798051091,
+"seen": 1798125162,
 "title": "VP, Chief Data and AI Driven Analytics Officer"
 },
 "/job/Beth-Israel-Lahey-Health/Vice-President--Quality--Safety---Patient-Experience_JR103788": {
@@ -1755,19 +1727,19 @@
 "near": [
 "Beth Israel Lahey Health"
 ],
-"seen": 1798038674,
+"seen": 1798125162,
 "title": "Vice President, Quality, Safety & Patient Experience"
 },
 "/job/Core-Physician-Services/Executive-Director--Practice-Operations_JR107982": {
 "id": "JR107982",
 "loc": "Core Physician Services",
-"seen": 1798038674,
+"seen": 1798125162,
 "title": "Executive Director -Practice Operations"
 },
 "/job/Lahey-Clinic/Director--Plant-Operations_JR107208": {
 "id": "JR107208",
 "loc": "Lahey Clinic",
-"seen": 1798038192,
+"seen": 1798124525,
 "title": "Director of Plant Operations"
 },
 "/job/Lahey-Clinic/Executive-Director-of-Radiology_JR98352": {
@@ -1779,19 +1751,19 @@
 "/job/Mount-Auburn-Hospital/Laboratory-Director--Mount-Auburn-Hospital_JR105087": {
 "id": "JR105087",
 "loc": "Mount Auburn Hospital",
-"seen": 1798038674,
+"seen": 1798125162,
 "title": "Laboratory Director, Mount Auburn Hospital"
 },
 "/job/Winchester-Hospital/Director--Professional-Development_JR109076": {
 "id": "JR109076",
 "loc": "Winchester Hospital",
-"seen": 1798038192,
+"seen": 1798124525,
 "title": "Director, Professional Development"
 },
 "/job/Winchester-Hospital/Market-Vice-President--Philanthropy_JR96012": {
 "id": "JR96012",
 "loc": "Winchester Hospital",
-"seen": 1798038674,
+"seen": 1798125162,
 "title": "Market Vice President, Philanthropy"
 }
 },
@@ -1800,12 +1772,12 @@
 "q:analytics": 1798051073,
 "q:data": 1798051076,
 "q:data product": 1798051079,
-"q:director": 1798038192,
+"q:director": 1798124525,
 "q:informatics": 1798051082,
 "q:insights": 1798051085,
 "q:provider data": 1798051088,
 "q:reporting": 1798051091,
-"q:vice president": 1798038674
+"q:vice president": 1798125162
 },
 "total": 2000
 },
@@ -1819,7 +1791,7 @@
 "Renton, WA",
 "Portland, OR"
 ],
-"seen": 1798058322,
+"seen": 1798123830,
 "title": "Program Director - New APM Development"
 },
 "/job/Salt-Lake-City-UT/Vice-President-Stars-Performance_R-7139": {
@@ -1832,22 +1804,22 @@
 "Renton, WA",
 "Lewiston, ID"
 ],
-"seen": 1798058322,
+"seen": 1798123830,
 "title": "Vice President Stars Performance"
 }
 },
 "steps": {
-"all": 1798058322,
+"all": 1798123830,
 "newest": 1797891856,
 "q:analytics": 1797891866,
 "q:data": 1797891904,
 "q:data product": 1797891907,
-"q:director": 1798058320,
+"q:director": 1798123828,
 "q:informatics": 1797891910,
 "q:insights": 1797891913,
 "q:provider data": 1797891917,
 "q:reporting": 1797891919,
-"q:vice president": 1798058321
+"q:vice president": 1798123829
 },
 "total": 71
 },
@@ -1861,7 +1833,7 @@
 "OH-Dublin-Cardinal Place",
 "US-Nationwide-FIELD"
 ],
-"seen": 1798038162,
+"seen": 1798124431,
 "title": "Director, Strategic Sourcing Theranostic Isotopes"
 },
 "/job/OH-Ohio-FIELD/Director--AI---Emerging-Technology-Risk_20191134": {
@@ -1888,7 +1860,7 @@
 "checked": 1797952793,
 "id": "20191134",
 "loc": "2 Locations",
-"seen": 1798038598,
+"seen": 1798125029,
 "title": "Director, AI & Emerging Technology Risk"
 }
 },
@@ -1897,19 +1869,19 @@
 "q:analytics": 1798050902,
 "q:data": 1798050905,
 "q:data product": 1798050908,
-"q:director": 1798038162,
+"q:director": 1798124431,
 "q:informatics": 1798050911,
 "q:insights": 1798050914,
 "q:provider data": 1798050917,
 "q:reporting": 1798050920,
-"q:vice president": 1798038598
+"q:vice president": 1798125029
 },
 "total": 801
 },
 "careoregon": {
 "posts": {},
 "steps": {
-"all": 1798058331,
+"all": 1798123838,
 "q:director": 1797891852,
 "q:vice president": 1797891860
 },
@@ -2005,7 +1977,7 @@
 "q:insights": 1798049064,
 "q:provider data": 1798049070,
 "q:reporting": 1798049073,
-"q:vice president": 1798038359
+"q:vice president": 1798124770
 },
 "total": 124
 },
@@ -2026,19 +1998,19 @@
 "/job/Cleveland-Clinic-Main-Campus/Senior-Director-Continuous-Improvement-Shared-Services-Clinical_362003": {
 "id": "362003",
 "loc": "Cleveland Clinic Main Campus",
-"seen": 1798038416,
+"seen": 1798124901,
 "title": "Senior Director Continuous Improvement Shared Services Clinical"
 },
 "/job/Cleveland-Clinic-Main-Campus/Senior-Director-Continuous-Improvement-Shared-Services-Non-Clinical_361998": {
 "id": "361998",
 "loc": "Cleveland Clinic Main Campus",
-"seen": 1798038416,
+"seen": 1798124901,
 "title": "Senior Director Continuous Improvement Shared Services Non-Clinical"
 },
 "/job/Cleveland-Clinic-Main-Campus/Senior-Director-of-Continuous-Improvement-Markets_362006": {
 "id": "362006",
 "loc": "Cleveland Clinic Main Campus",
-"seen": 1798038416,
+"seen": 1798124901,
 "title": "Senior Director of Continuous Improvement Markets"
 },
 "/job/Martin-Health-North/Director-Human-Resource-Services_361926-1": {
@@ -2059,12 +2031,12 @@
 "q:analytics": 1798049630,
 "q:data": 1798049633,
 "q:data product": 1798049636,
-"q:director": 1798037965,
+"q:director": 1798123902,
 "q:informatics": 1798049639,
 "q:insights": 1798049642,
 "q:provider data": 1798049645,
 "q:reporting": 1798049648,
-"q:vice president": 1798038416
+"q:vice president": 1798124901
 },
 "total": 2328
 },
@@ -2077,7 +2049,7 @@
 "near": [
 "Remote-FL"
 ],
-"seen": 1798048903,
+"seen": 1798124411,
 "title": "Director, Provider Grievance & Appeals"
 },
 "/job/Remote-FL/Director--Product-Performance_1672466-1": {
@@ -2087,7 +2059,7 @@
 "near": [
 "Remote-FL"
 ],
-"seen": 1798038226,
+"seen": 1798124411,
 "title": "Director, Product Performance"
 },
 "/job/Remote-FL/Senior-Director--Vendor-Oversight_1680001": {
@@ -2103,7 +2075,7 @@
 "near": [
 "Remote-FL"
 ],
-"seen": 1798048866,
+"seen": 1798123967,
 "title": "Vice President, Contact Center Platforms"
 },
 "/job/Remote-IL/Director--Community-Relations_1679392": {
@@ -2114,7 +2086,7 @@
 "Remote-IL",
 "Burr Ridge - 1333 Burr Ridge Pkwy, Ste 125 (10938)"
 ],
-"seen": 1798038226,
+"seen": 1798124411,
 "title": "Director, Community Relations"
 },
 "/job/Remote-IL/Director--Quality-Improvement_1680700": {
@@ -2134,7 +2106,7 @@
 "near": [
 "Remote-KY"
 ],
-"seen": 1798037877,
+"seen": 1798123967,
 "title": "Vice President, Operations (Health Plan)"
 },
 "/job/Remote-MI/Director--Quality-Improvement_1680707": {
@@ -2154,7 +2126,7 @@
 "near": [
 "Remote-MO"
 ],
-"seen": 1797961853,
+"seen": 1798124411,
 "title": "Director, Process Owner - Authorizations"
 },
 "/job/Remote-MO/Director--Strategic-Product-Enablement_1676702": {
@@ -2189,7 +2161,7 @@
 "checked": 1797892091,
 "id": "1676702",
 "loc": "8 Locations",
-"seen": 1798048885,
+"seen": 1798124411,
 "title": "Director, Strategic Product Enablement"
 },
 "/job/Remote-MO/Senior-Director--Business-Operations_1679421": {
@@ -2234,8 +2206,18 @@
 "Remote-TX",
 "Remote-FL"
 ],
-"seen": 1798037877,
+"seen": 1798123967,
 "title": "VP, Network Strategy and Management Solutions"
+},
+"/job/Remote-MO/Vice-President--Operations-Strategy---Business-Planning_1680542": {
+"checked": 1798123979,
+"id": "1680542",
+"loc": "Remote-MO",
+"near": [
+"Remote-MO"
+],
+"seen": 1798123967,
+"title": "Vice President, Operations Strategy & Business Planning"
 },
 "/job/Remote-MS/Director--Quality-Improvement_1680696": {
 "checked": 1798038314,
@@ -2254,7 +2236,7 @@
 "near": [
 "Remote-NC"
 ],
-"seen": 1798038226,
+"seen": 1798124411,
 "title": "Director, Product Performance"
 },
 "/job/Remote-NC/Vice-President--Interoperability-Strategy-and-Operations_1651529": {
@@ -2264,7 +2246,7 @@
 "near": [
 "Remote-NC"
 ],
-"seen": 1798048891,
+"seen": 1798123967,
 "title": "Vice President, Interoperability Strategy and Operations"
 },
 "/job/Remote-NJ/Director--Quality-Improvement_1680713": {
@@ -2303,12 +2285,12 @@
 "q:analytics": 1798048866,
 "q:data": 1798048878,
 "q:data product": 1798048885,
-"q:director": 1798038226,
+"q:director": 1798124411,
 "q:informatics": 1798048891,
 "q:insights": 1798048893,
 "q:provider data": 1798048900,
 "q:reporting": 1798048903,
-"q:vice president": 1798037877
+"q:vice president": 1798123967
 },
 "total": 364
 },
@@ -2321,7 +2303,7 @@
 "near": [
 "Atlanta, GA"
 ],
-"seen": 1798058321,
+"seen": 1798123829,
 "title": "Associate Executive Director"
 },
 "/job/Natick-MA/Associate-Executive-Director_JR100697": {
@@ -2331,7 +2313,7 @@
 "near": [
 "Natick, MA"
 ],
-"seen": 1798058321,
+"seen": 1798123829,
 "title": "Associate Executive Director"
 },
 "/job/Palm-Beach-FL/Executive-Director_JR100702": {
@@ -2343,7 +2325,7 @@
 "West Palm Beach, FL",
 "Fort Lauderdale, FL"
 ],
-"seen": 1798058321,
+"seen": 1798123829,
 "title": "Executive Director"
 },
 "/job/West-Palm-Beach-FL/Senior-Development-Director_JR100712": {
@@ -2354,12 +2336,12 @@
 "West Palm Beach, FL",
 "Palm Beach, FL"
 ],
-"seen": 1798058321,
+"seen": 1798123829,
 "title": "Senior Development Director"
 }
 },
 "steps": {
-"all": 1798058321,
+"all": 1798123829,
 "newest": 1797891928,
 "q:director": 1797891845,
 "q:vice president": 1797891847
@@ -2387,7 +2369,7 @@
 "/job/North-St-Louis/Associate-Center-Operations-Director--Float-various-locations-_R0051246": {
 "id": "R0051246",
 "loc": "North St. Louis",
-"seen": 1798037901,
+"seen": 1798123878,
 "title": "Associate Center Operations Director (Float various locations)"
 }
 },
@@ -2396,12 +2378,12 @@
 "q:analytics": 1798049469,
 "q:data": 1798049488,
 "q:data product": 1798049491,
-"q:director": 1798037901,
+"q:director": 1798123878,
 "q:informatics": 1798049500,
 "q:insights": 1798049515,
 "q:provider data": 1798049518,
 "q:reporting": 1798049521,
-"q:vice president": 1798038392
+"q:vice president": 1798124841
 },
 "total": 569
 },
@@ -2410,13 +2392,13 @@
 "/job/Christiana-Hospital/Neurology-Residency-Program-Director_JR87826": {
 "id": "JR87826",
 "loc": "Christiana Hospital",
-"seen": 1798037837,
+"seen": 1798123952,
 "title": "Neurology Residency Program Director"
 },
 "/job/Newark-DE/Director--Laboratory-Operations---Newark_JR93801": {
 "id": "JR93801",
 "loc": "Newark, DE",
-"seen": 1798048645,
+"seen": 1798124343,
 "title": "Director, Laboratory Operations MT/MLS ASCP"
 },
 "/job/Wilmington-DE/Director--Provider-Compensation_JR94550": {
@@ -2444,7 +2426,7 @@
 "checked": 1797952968,
 "id": "JR94550",
 "loc": "Wilmington, DE",
-"seen": 1798048654,
+"seen": 1798123952,
 "title": "Director, Provider Compensation"
 }
 },
@@ -2453,12 +2435,12 @@
 "q:analytics": 1798048502,
 "q:data": 1798048635,
 "q:data product": 1798048642,
-"q:director": 1798037837,
+"q:director": 1798123952,
 "q:informatics": 1798048645,
 "q:insights": 1798048648,
 "q:provider data": 1798048650,
 "q:reporting": 1798048654,
-"q:vice president": 1798038157
+"q:vice president": 1798124343
 },
 "total": 387
 },
@@ -2471,7 +2453,7 @@
 "near": [
 "Bloomfield, CT"
 ],
-"seen": 1798038272,
+"seen": 1798124474,
 "title": "Production Support Director- Hybrid"
 },
 "/job/Charlotte-NC/VP-of-Client-Management--O500--Hybrid--Carolinas-_26012197": {
@@ -2482,7 +2464,7 @@
 "Charlotte, NC",
 "Raleigh, NC"
 ],
-"seen": 1798037907,
+"seen": 1798123973,
 "title": "VP of Client Management; O500 (Hybrid; Carolinas)"
 },
 "/job/HKGN-348-Kwun-Tong-Road/Head-of-Product_26014404": {
@@ -2520,7 +2502,7 @@
 "checked": 1797892600,
 "id": "25009574",
 "loc": "5 Locations",
-"seen": 1798038272,
+"seen": 1798124474,
 "title": "Managing Director, Head of Philippines"
 },
 "/job/Madrid-Spain/Global-Head-of-Network--Chief-Network-Officer-_26010573": {
@@ -2589,7 +2571,7 @@
 "near": [
 "Plano, TX"
 ],
-"seen": 1798037907,
+"seen": 1798123973,
 "title": "Vice President of Existing Business; U500 (Plano, TX) Hybrid"
 },
 "/job/Singapore/Global-Head-of-Clinical_26015001": {
@@ -2599,7 +2581,7 @@
 "near": [
 "Singapore"
 ],
-"seen": 1798038272,
+"seen": 1798124474,
 "title": "Global Head of Clinical"
 },
 "/job/United-States-Work-at-Home/AI-Decision-Intelligence-Product-Director_26014865": {
@@ -2622,7 +2604,7 @@
 "checked": 1797962217,
 "id": "26014865",
 "loc": "United States Work at Home",
-"seen": 1798049000,
+"seen": 1798124474,
 "title": "AI Decision Intelligence Product Director"
 },
 "/job/United-States-Work-at-Home/Director--Evernorth-Wholesale-Distribution---Manufacturer-Relations---Remote_26015271": {
@@ -2677,12 +2659,12 @@
 "q:analytics": 1798048990,
 "q:data": 1798048994,
 "q:data product": 1798049000,
-"q:director": 1798038272,
+"q:director": 1798124474,
 "q:informatics": 1798049006,
 "q:insights": 1798049012,
 "q:provider data": 1798049015,
 "q:reporting": 1798049021,
-"q:vice president": 1798037907
+"q:vice president": 1798123973
 },
 "total": 465
 },
@@ -2726,27 +2708,27 @@
 "Mechelen, Belgium",
 "Addlestone, United Kingdom"
 ],
-"seen": 1798048570,
+"seen": 1798124523,
 "title": "Director, Portfolio and Product Management, EMEA"
 },
 "/job/United-States-of-America-Remote/Director-Medical-Education---Clinical-Application_R-624725": {
 "id": "R-624725",
 "loc": "2 Locations",
-"seen": 1798048323,
+"seen": 1798124477,
 "title": "Director Medical Education & Clinical Application"
 }
 },
 "steps": {
-"newest": 1798048323,
-"q:analytics": 1798048360,
-"q:data": 1798048370,
-"q:data product": 1798048514,
-"q:director": 1798048222,
-"q:informatics": 1798048551,
-"q:insights": 1798048570,
-"q:provider data": 1798048594,
-"q:reporting": 1798048748,
-"q:vice president": 1798037888
+"newest": 1798124477,
+"q:analytics": 1798124480,
+"q:data": 1798124486,
+"q:data product": 1798124493,
+"q:director": 1798124037,
+"q:informatics": 1798124496,
+"q:insights": 1798124523,
+"q:provider data": 1798124526,
+"q:reporting": 1798124558,
+"q:vice president": 1798123984
 },
 "total": 86
 },
@@ -2772,7 +2754,7 @@
 "checked": 1797952742,
 "id": "JR106842",
 "loc": "US - Remote",
-"seen": 1798050767,
+"seen": 1798124252,
 "title": "Director, Denials Management"
 }
 },
@@ -2781,12 +2763,12 @@
 "q:analytics": 1798050724,
 "q:data": 1798050727,
 "q:data product": 1798050736,
-"q:director": 1798038131,
+"q:director": 1798124252,
 "q:informatics": 1798050745,
 "q:insights": 1798050755,
 "q:provider data": 1798050764,
 "q:reporting": 1798050767,
-"q:vice president": 1798038574
+"q:vice president": 1798124983
 },
 "total": 102
 },
@@ -2797,12 +2779,12 @@
 "q:analytics": 1798050591,
 "q:data": 1798050593,
 "q:data product": 1798050596,
-"q:director": 1798038108,
+"q:director": 1798124216,
 "q:informatics": 1798050599,
 "q:insights": 1798050609,
 "q:provider data": 1798050612,
 "q:reporting": 1798050630,
-"q:vice president": 1798038553
+"q:vice president": 1798124950
 },
 "total": 48
 },
@@ -2893,6 +2875,12 @@
 "loc": "CT - Work from home",
 "seen": 1797892219,
 "title": "Executive Director, Enterprise Strategy"
+},
+"/job/CT---Work-from-home/Lead-Director---Artificial-Intelligence--AI--Operations-and-Excellence_R1130774": {
+"id": "R1130774",
+"loc": "CT - Work from home",
+"seen": 1798125298,
+"title": "Lead Director - Artificial Intelligence (AI) Operations and Excellence"
 },
 "/job/CT---Work-from-home/Lead-Director--ABX-Performance---Value-Realization_R1094363": {
 "cand": {
@@ -3120,8 +3108,20 @@
 "checked": 1797952926,
 "id": "R1089010",
 "loc": "6 Locations",
-"seen": 1798038201,
+"seen": 1798124552,
 "title": "National Accounts Vice President of Client Management - West Coast"
+},
+"/job/Field-Florida/Division-Vice-President_R1138880": {
+"checked": 1798124634,
+"id": "R1138880",
+"loc": "3 Locations",
+"near": [
+"Field-Florida",
+"Field-South Carolina",
+"Field-GA"
+],
+"seen": 1798125298,
+"title": "Division Vice President"
 },
 "/job/Hartford-Farmington-Ave-Atrium/Lead-Director--Clinical-Strategy-Execution--Menal-Well-Being-_R1102365": {
 "checked": 1797962038,
@@ -3425,8 +3425,31 @@
 "checked": 1797952993,
 "id": "R1089237",
 "loc": "RI - Work from home",
-"seen": 1798038201,
+"seen": 1798124552,
 "title": "Vice President, Interoperability"
+},
+"/job/RI---Work-from-home/Vice-President--Product-Management---Enablement_R1113598": {
+"cand": {
+"board": "cvshealth",
+"company": "CVS Health",
+"eligibility": [],
+"excerpt": "We\u2019re reimagining health care, making it more affordable, accessible, and connected. At CVS Health\u00ae, you\u2019ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger \u2014 helping to simplify health care one person, one family and one community at a time.\n Health100 is a CVS Health technology subsidiary building America\u2019s trusted front door to health and care, connecting consumers, health plans, pharmacies, providers, and employers in one AI-powered experience. Health Plan and Employer Services is the part of Health100 that turns proven digital health, care navigation, and clinical solutions into products that help health plans and employers lower medical and administrative costs and better support their members. We are building this team now, pairing experienced colleagues from across CVS Health with new talent to own the full product lifecycle, from strategy and partnerships to sales and client growth.\n In this role, you will own the product strategy and portfolio for HPES. You will lead the work to rationalize, productize, and monetize 60 member-facing digital health solutions (32 condition management and 28 navigation and access) and more than 13 payer enablement solutions that are currently spread across the Enterprise\n You will be acco",
+"id": "wd-cvs-R1113598",
+"locations": [
+"RI - Work from home"
+],
+"pay": [],
+"posted": "2026-12-23",
+"source": "workday-cvs",
+"title": "Vice President, Product Management & Enablement",
+"url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Work-from-home/Vice-President--Product-Management---Enablement_R1113598",
+"workplace": "Remote"
+},
+"checked": 1798124655,
+"id": "R1113598",
+"loc": "RI - Work from home",
+"seen": 1798125298,
+"title": "Vice President, Product Management & Enablement"
 },
 "/job/Work-At-Home-Illinois/Meritain-National-Accounts-Director_R1126655": {
 "cand": {
@@ -3490,12 +3513,12 @@
 "q:analytics": 1798038853,
 "q:data": 1798038856,
 "q:data product": 1798038868,
-"q:director": 1798038735,
+"q:director": 1798125298,
 "q:informatics": 1798038874,
 "q:insights": 1798038889,
 "q:provider data": 1798038895,
 "q:reporting": 1798038898,
-"q:vice president": 1798038201
+"q:vice president": 1798124552
 },
 "total": 18358
 },
@@ -3504,13 +3527,13 @@
 "/job/Angelholm-Sweden/Global-DBS-Director_R1325228": {
 "id": "R1325228",
 "loc": "Angelholm, Sweden",
-"seen": 1798050896,
+"seen": 1798124409,
 "title": "Global DBS Director"
 },
 "/job/Angelholm-Sweden/Senior-Director-RA-QA_R1325400": {
 "id": "R1325400",
 "loc": "Angelholm, Sweden",
-"seen": 1798050893,
+"seen": 1798125013,
 "title": "Senior Director RA/QA"
 },
 "/job/Austin-Texas-United-States/Sr-Program-Manager--Chief-Innovation-Office--CIO----Neurodegenerative-Disease--Innovation-_R1323378-1": {
@@ -3528,7 +3551,7 @@
 "/job/Deer-Park-Illinois-United-States/Vice-President--Information-Technology_R1324459": {
 "id": "R1324459",
 "loc": "Deer Park, Illinois, United States",
-"seen": 1798050877,
+"seen": 1798125013,
 "title": "Vice President, Information Technology"
 },
 "/job/Eindhoven-Netherlands/Senior-Director-Quality_R1324625": {
@@ -3548,7 +3571,7 @@
 "near": [
 "Lodi, California, United States"
 ],
-"seen": 1798050834,
+"seen": 1798125013,
 "title": "Senior Director, Quality Systems"
 },
 "/job/Pasching-Austria/Director--Global-Materials-Strategy--DMS----Cell-Culture-Media--f-m-d-_R1324189-1": {
@@ -3564,7 +3587,7 @@
 "/job/Pensacola-Florida-United-States/Senior-Director-of-Filtration-Operations-Membrane-Plants_R1312123": {
 "id": "R1312123",
 "loc": "Pensacola, Florida, United States",
-"seen": 1798038595,
+"seen": 1798125013,
 "title": "Senior Director of Filtration Operations Membrane Plants"
 },
 "/job/Torrance-California-United-States/Vice-President-Continuous-Improvement---DBSL-_R1324091-1": {
@@ -3576,7 +3599,7 @@
 "/job/USA---Remote/Director--Laboratory---Health-System-Value-Demonstration_R1322910": {
 "id": "R1322910",
 "loc": "USA - Remote",
-"seen": 1798038595,
+"seen": 1798125013,
 "title": "Director, Laboratory & Health System Value Demonstration"
 },
 "/job/USA---Remote/Director-Americas-Benefits-Strategy---Enterprise-Initiatives_R1319769": {
@@ -3633,7 +3656,7 @@
 "near": [
 "Washington DC, United States"
 ],
-"seen": 1798038595,
+"seen": 1798125013,
 "title": "Director, AI Product Manager"
 }
 },
@@ -3642,12 +3665,12 @@
 "q:analytics": 1798050841,
 "q:data": 1798050874,
 "q:data product": 1798050877,
-"q:director": 1798038150,
+"q:director": 1798124409,
 "q:informatics": 1798050880,
 "q:insights": 1798050886,
 "q:provider data": 1798050893,
 "q:reporting": 1798050896,
-"q:vice president": 1798038595
+"q:vice president": 1798125013
 },
 "total": 1479
 },
@@ -3710,7 +3733,7 @@
 "near": [
 "02889 - Dream Team Group Office"
 ],
-"seen": 1798038987,
+"seen": 1798124603,
 "title": "Director of Strategy"
 },
 "/job/05555---Casa-del-Mundo-Office-Denver-HQ/Director--Clinical-Programs_R0488220": {
@@ -3934,7 +3957,7 @@
 "q:insights": 1798038987,
 "q:provider data": 1798039002,
 "q:reporting": 1798039015,
-"q:vice president": 1798038210
+"q:vice president": 1798124603
 },
 "total": 3193
 },
@@ -3980,7 +4003,7 @@
 "q:insights": 1798039055,
 "q:provider data": 1798039058,
 "q:reporting": 1798039061,
-"q:vice president": 1798038231
+"q:vice president": 1798124634
 },
 "total": 340
 },
@@ -3996,7 +4019,7 @@
 "q:insights": 1798049031,
 "q:provider data": 1798049037,
 "q:reporting": 1798049043,
-"q:vice president": 1798038338
+"q:vice president": 1798124759
 },
 "total": 77
 },
@@ -4009,7 +4032,7 @@
 "near": [
 "San Diego, California"
 ],
-"seen": 1798050233,
+"seen": 1798124088,
 "title": "Director - Quality Management Systems"
 },
 "/job/San-Diego-California/Director-of-Engineering_JR121873": {
@@ -4019,19 +4042,19 @@
 "near": [
 "San Diego, California"
 ],
-"seen": 1798050254,
+"seen": 1798124088,
 "title": "Director - Early Innovation & Ventures"
 },
 "/job/San-Diego-California/Director-of-Sensor-Research_JR119158": {
 "id": "JR119158",
 "loc": "San Diego, California",
-"seen": 1798038059,
+"seen": 1798124088,
 "title": "Director of Sensor Research"
 },
 "/job/San-Diego-California/Director-of-Technical-Program-Management---Stelo_JR121991": {
 "id": "JR121991",
 "loc": "San Diego, California",
-"seen": 1798050246,
+"seen": 1798124088,
 "title": "Director of Technical Program Management - Stelo"
 },
 "/job/San-Diego-California/Sr-Director-Product-Management---Provider-Experience---Solutions_JR121859": {
@@ -4041,13 +4064,13 @@
 "near": [
 "San Diego, California"
 ],
-"seen": 1798050264,
+"seen": 1798124088,
 "title": "Sr Director Product Management - Provider Experience & Solutions"
 },
 "/job/Taguig-Philippines/Director-Program-Mgmt_JR121216": {
 "id": "JR121216",
 "loc": "Taguig, Philippines",
-"seen": 1798038059,
+"seen": 1798124088,
 "title": "Director Program Mgmt"
 }
 },
@@ -4056,12 +4079,12 @@
 "q:analytics": 1798050236,
 "q:data": 1798050239,
 "q:data product": 1798050246,
-"q:director": 1798038059,
+"q:director": 1798124088,
 "q:informatics": 1798050248,
 "q:insights": 1798050254,
 "q:provider data": 1798050264,
 "q:reporting": 1798050276,
-"q:vice president": 1798038477
+"q:vice president": 1798124923
 },
 "total": 289
 },
@@ -4122,7 +4145,7 @@
 "near": [
 "USA - California \u2013 Irvine"
 ],
-"seen": 1798058321,
+"seen": 1798124875,
 "title": "Director, Strategy"
 },
 "/job/USA---California--Irvine/Senior-Director--GPS-L-Strategy-and-PMO_Req-52338": {
@@ -4142,7 +4165,7 @@
 "near": [
 "USA - California \u2013 Irvine"
 ],
-"seen": 1798058321,
+"seen": 1798124969,
 "title": "Senior Director Strategy, Advanced Innovation and Technology"
 },
 "/job/USA---Minnesota--Minneapolis/Director--Health-Economics---Reimbursementnt_Req-51013-1": {
@@ -4174,18 +4197,18 @@
 }
 },
 "steps": {
-"newest": 1798038539,
-"q:analytics": 1798038542,
-"q:data": 1798038545,
-"q:data product": 1798038572,
-"q:director": 1798058321,
-"q:informatics": 1798038575,
-"q:insights": 1798038578,
-"q:provider data": 1798038584,
-"q:reporting": 1798038630,
-"q:vice president": 1798037971
+"newest": 1798124960,
+"q:analytics": 1798124969,
+"q:data": 1798124981,
+"q:data product": 1798125036,
+"q:director": 1798124875,
+"q:informatics": 1798125048,
+"q:insights": 1798125057,
+"q:provider data": 1798125072,
+"q:reporting": 1798125084,
+"q:vice president": 1798124070
 },
-"total": 388
+"total": 385
 },
 "elv": {
 "posts": {
@@ -4347,6 +4370,41 @@
 "id": "JR214297",
 "title": "Director Network Management-NV, OR, UT"
 },
+"/job/OH-SEVEN-HILLS-6000-LOMBARDO-CENTER-STE-200/Director-Network-Management-Western-Region_JR212726-1": {
+"cand": {
+"board": "elevancehealth",
+"company": "Elevance Health",
+"eligibility": [],
+"excerpt": "Anticipated End Date: \n2026-12-30 \n Position Title: \nDirector Network Management-Western Region \n Job Description: \n Director Network Management Western Region \n Anticipated End Date: 12/19/2026 \n Location: Virtual : This role enables associates to work virtually full-time, except for required in-person training sessions, providing maximum flexibility and autonomy. This approach promotes productivity, supports work-life integration, and ensures essential face-to-face onboarding and skill development. Alternate locations may be considered if candidates reside within a commuting distance from an office.\u202f \n Please note that per our policy on hybrid/virtual work, candidates not within a reasonable commuting distance from the posting location(s) will not be considered for employment, unless an accommodation is granted as required by law. \n The Director Network Management is responsible for Transplant/Cellular Immunotherapy/Gene Therapy specialties for Wellpoint Federal Veteran Affairs Community Care Network (VA CCN). \n How you will make an impact: \n Responsible for maintaining ongoing adequacy and managing the network post implementation.\n Oversees contracting and maintenance of all contracts for the Transplant/Cellular Immunotherapy/Gene Therapy specialties . \n Attracts, develops and manages key contracting and servicing staff.\n Develops innovative ways to maintain a cost-effective",
+"id": "wd-elv-JR212726",
+"locations": [
+"OH-SEVEN HILLS, 6000 LOMBARDO CENTER, STE 200",
+"WI-Waukesha, N17W24222 Riverwood Dr., Ste 300",
+"CO-DENVER, 700 BROADWAY",
+"TX-GRAND PRAIRIE, 2505 N HWY 360, STE 200 & 300",
+"(description says remote/virtual)"
+],
+"pay": [
+"rson or virtually in the below locations, the salary* range for this specific position is $158,312 to $237,468"
+],
+"posted": "2026-12-23",
+"source": "workday-elv",
+"title": "Director Network Management-Western Region",
+"url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/OH-SEVEN-HILLS-6000-LOMBARDO-CENTER-STE-200/Director-Network-Management-Western-Region_JR212726-1",
+"workplace": ""
+},
+"checked": 1798125298,
+"id": "JR212726",
+"loc": "4 Locations",
+"seen": 1798125175,
+"title": "Director Network Management-Western Region"
+},
+"/job/OH-SEVEN-HILLS-6000-LOMBARDO-CENTER-STE-200/Director-Network-Management-Western-Region_JR212960": {
+"id": "JR212960",
+"loc": "4 Locations",
+"seen": 1798125175,
+"title": "Director Network Management Western Region"
+},
 "/job/TN-NASHVILLE-22-CENTURY-BLVD-STE-310/Business-Strategy-Plan-Director---CareBridge-Corporate-Strategy-and-Growth_JR212350": {
 "cand": {
 "board": "elevancehealth",
@@ -4401,12 +4459,12 @@
 "q:analytics": 1798051096,
 "q:data": 1798038768,
 "q:data product": 1798038777,
-"q:director": 1798038678,
+"q:director": 1798125175,
 "q:informatics": 1798038780,
 "q:insights": 1798038823,
 "q:provider data": 1798038826,
 "q:reporting": 1798038829,
-"q:vice president": 1798038198
+"q:vice president": 1798124528
 },
 "total": 262
 },
@@ -4419,7 +4477,7 @@
 "near": [
 "San Daniele del Friuli, Friuli Venezia-Giulia, Italy"
 ],
-"seen": 1798037813,
+"seen": 1798123888,
 "title": "Director Quality Assurance"
 }
 },
@@ -4428,12 +4486,12 @@
 "q:analytics": 1798038973,
 "q:data": 1798038991,
 "q:data product": 1798038994,
-"q:director": 1798037813,
+"q:director": 1798123888,
 "q:informatics": 1798038997,
 "q:insights": 1798039000,
 "q:provider data": 1798039003,
 "q:reporting": 1798039016,
-"q:vice president": 1798038087
+"q:vice president": 1798124180
 },
 "total": 166
 },
@@ -4458,49 +4516,49 @@
 "/job/Cincinnati-OH/Director-I--Client-Delivery_R038652": {
 "id": "R038652",
 "loc": "Cincinnati, OH",
-"seen": 1798049048,
+"seen": 1798124520,
 "title": "Director I, Client Delivery"
 },
 "/job/Jupiter-FL/Director--Clinical-Documentation-Integrity_R052558": {
 "id": "R052558",
 "loc": "Jupiter, FL",
-"seen": 1798049063,
+"seen": 1798124520,
 "title": "Director, Clinical Documentation Integrity"
 },
 "/job/Kansas-City-MO/Director-Regional-Practice_R054618": {
 "id": "R054618",
 "loc": "Kansas City, MO",
-"seen": 1798049057,
+"seen": 1798124520,
 "title": "Director Regional Practice"
 },
 "/job/Memphis-TN/Director--Client-Coding-Integrations_R041869": {
 "id": "R041869",
 "loc": "Memphis, TN",
-"seen": 1798038275,
+"seen": 1798124520,
 "title": "Director, Client Coding Integrations"
 },
 "/job/Remote---Nationwide/Director--Accounts-Receivable_R054291": {
 "id": "R054291",
 "loc": "Remote - Nationwide",
-"seen": 1798049063,
+"seen": 1798124520,
 "title": "Director, Accounts Receivable"
 },
 "/job/Remote---Nationwide/Director--Client-Delivery_R055376": {
 "id": "R055376",
 "loc": "Remote - Nationwide",
-"seen": 1798038275,
+"seen": 1798124520,
 "title": "Director, Client Delivery"
 },
 "/job/Remote---Nationwide/Director--Coding_R051908": {
 "id": "R051908",
 "loc": "Remote - Nationwide",
-"seen": 1798049027,
+"seen": 1798124520,
 "title": "Director, Coding"
 },
 "/job/Remote---Nationwide/Director--Coding_R051951-1": {
 "id": "R051951",
 "loc": "Remote - Nationwide",
-"seen": 1798038275,
+"seen": 1798124520,
 "title": "Director, Coding"
 },
 "/job/Remote---Nationwide/Director--Virtual-Utilization-Review--Pediatric-focused-_R055846": {
@@ -4564,13 +4622,13 @@
 "/job/Remote---Nationwide/Director-Accounts-Receivable_R046514": {
 "id": "R046514",
 "loc": "Remote - Nationwide",
-"seen": 1798049027,
+"seen": 1798124520,
 "title": "Director Accounts Receivable"
 },
 "/job/Remote---Nationwide/Director-Accounts-Receivable_R052028": {
 "id": "R052028",
 "loc": "Remote - Nationwide",
-"seen": 1798049027,
+"seen": 1798124520,
 "title": "Director Accounts Receivable"
 },
 "/job/Remote---Nationwide/Director-Accounts-Receivable_R053759": {
@@ -4588,7 +4646,7 @@
 "/job/Remote---Nationwide/Senior-Director--Operational-Assessment_R053658": {
 "id": "R053658",
 "loc": "Remote - Nationwide",
-"seen": 1798049063,
+"seen": 1798124520,
 "title": "Senior Director, Operational Assessment"
 },
 "/job/Remote---Nationwide/VP--Strategy_R056214": {
@@ -4613,37 +4671,37 @@
 "checked": 1797952312,
 "id": "R056214",
 "loc": "Remote - Nationwide",
-"seen": 1798049063,
+"seen": 1798123979,
 "title": "VP, Strategy"
 },
 "/job/Remote---Nationwide/VP-Clinical-Documentation-Integrity_R047886": {
 "id": "R047886",
 "loc": "Remote - Nationwide",
-"seen": 1798049054,
+"seen": 1798123979,
 "title": "VP Clinical Documentation Integrity"
 },
 "/job/SVP--Implementation-Services_R054506": {
 "id": "R054506",
 "loc": "",
-"seen": 1798049060,
+"seen": 1798123979,
 "title": "SVP, Implementation Services"
 },
 "/job/Stamford-CT/Director-I-Client-Delivery_R039143": {
 "id": "R039143",
 "loc": "Stamford, CT",
-"seen": 1798049048,
+"seen": 1798124520,
 "title": "Director I Client Delivery"
 },
 "/job/Tallahassee-FL/Regional-Practice-Director_R040741": {
 "id": "R040741",
 "loc": "Tallahassee, FL",
-"seen": 1798038275,
+"seen": 1798124520,
 "title": "Regional Practice Director"
 },
 "/job/Work-at-Home---Arizona---Other/Director--Client-Coding-Integration_R048853-1": {
 "id": "R048853",
 "loc": "Work at Home - Arizona - Other",
-"seen": 1798049027,
+"seen": 1798124520,
 "title": "Director, Client Coding Integration"
 }
 },
@@ -4652,12 +4710,12 @@
 "q:analytics": 1798049027,
 "q:data": 1798049030,
 "q:data product": 1798049048,
-"q:director": 1798038275,
+"q:director": 1798124520,
 "q:informatics": 1798049054,
 "q:insights": 1798049057,
 "q:provider data": 1798049060,
 "q:reporting": 1798049063,
-"q:vice president": 1798037913
+"q:vice president": 1798123979
 },
 "total": 510
 },
@@ -4796,13 +4854,13 @@
 "Chalfont St Giles",
 "Uppsala"
 ],
-"seen": 1798048222,
+"seen": 1798124781,
 "title": "Director Quality Operations Chemistry Systems"
 },
 "/job/Chicago/Enterprise-Client-Director_R4050920-1": {
 "id": "R4050920",
 "loc": "Chicago",
-"seen": 1798048222,
+"seen": 1798124781,
 "title": "Enterprise Client Director"
 },
 "/job/IL03-01-Chicago-500-W-Monroe-St/VP--Digital-Platform-Operations_R4051494-1": {
@@ -4813,7 +4871,7 @@
 "IL03-01-Chicago-500 W Monroe St",
 "Waukesha"
 ],
-"seen": 1798049174,
+"seen": 1798123991,
 "title": "VP, Digital Platform Operations"
 },
 "/job/Krakow/AIS-ISC-Digital---AI-Capabilities--Director_R4047229-2": {
@@ -4842,13 +4900,13 @@
 "/job/Nashville/Care-Alliance-Program-Director_R4051364-1": {
 "id": "R4051364",
 "loc": "Nashville",
-"seen": 1798048222,
+"seen": 1798124781,
 "title": "Care Alliance Program Director"
 },
 "/job/New-York-5th-Ave-NY-US-1/Enterprise-Client-Director_R4051410-2": {
 "id": "R4051410",
 "loc": "New York (5th Ave) NY US 1",
-"seen": 1798048222,
+"seen": 1798124781,
 "title": "Enterprise Client Director"
 },
 "/job/Remote/ASC-Portfolio-Strategy-Director_R4051144-2": {
@@ -4873,19 +4931,19 @@
 "checked": 1797964126,
 "id": "R4051144",
 "loc": "Remote",
-"seen": 1798048222,
+"seen": 1798124781,
 "title": "ASC Portfolio Strategy Director"
 },
 "/job/Remote/Care-Alliance-Program-Director_R4049571-1": {
 "id": "R4049571",
 "loc": "2 Locations",
-"seen": 1798048222,
+"seen": 1798124781,
 "title": "Care Alliance Program Director"
 },
 "/job/Remote/Care-Alliance-Program-Director_R4049948-1": {
 "id": "R4049948",
 "loc": "Remote",
-"seen": 1798037946,
+"seen": 1798123991,
 "title": "Care Alliance Program Director"
 },
 "/job/Remote/Director--Program-Delivery-CMU-Outcomes_R4050917-1": {
@@ -4910,7 +4968,7 @@
 "checked": 1797964247,
 "id": "R4050917",
 "loc": "Remote",
-"seen": 1798048222,
+"seen": 1798124781,
 "title": "Director, Program Delivery CMU Outcomes"
 },
 "/job/Remote/Director--Technical-Solutions-Support-Professionals_R4048723": {
@@ -4922,13 +4980,13 @@
 "/job/Remote/Imaging-Service-Director---SF-Bay-Area_R4050274-1": {
 "id": "R4050274",
 "loc": "Remote",
-"seen": 1798048222,
+"seen": 1798124781,
 "title": "Imaging Service Director - SF Bay Area"
 },
 "/job/Seoul/Director-of-Services--Korea_R4051183-1": {
 "id": "R4051183",
 "loc": "Seoul",
-"seen": 1798048222,
+"seen": 1798124781,
 "title": "Director of Services, Korea"
 }
 },
@@ -4937,12 +4995,12 @@
 "q:analytics": 1798049147,
 "q:data": 1798049150,
 "q:data product": 1798049153,
-"q:director": 1798048222,
+"q:director": 1798124781,
 "q:informatics": 1798049159,
 "q:insights": 1798049162,
 "q:provider data": 1798049165,
 "q:reporting": 1798049174,
-"q:vice president": 1798037946
+"q:vice president": 1798123991
 },
 "total": 1083
 },
@@ -4961,7 +5019,7 @@
 "/job/Frackville-PA/Chief-Advanced-Practitioner-Community-Medicine_R-21077": {
 "id": "R-21077",
 "loc": "Frackville, PA",
-"seen": 1798038371,
+"seen": 1798124611,
 "title": "Chief Advanced Practitioner Community Medicine Central Region"
 },
 "/job/Scranton-PA/System-Chief--Cardiovascular-Prevention-and-Population-Health_R-50738-1": {
@@ -4971,7 +5029,7 @@
 "near": [
 "Scranton, PA"
 ],
-"seen": 1798038371,
+"seen": 1798124611,
 "title": "System Chief, Cardiovascular Prevention and Population Health"
 },
 "/job/Work-from-Home/Director-Experience-Design_R-17619": {
@@ -5000,7 +5058,7 @@
 "checked": 1797964250,
 "id": "R-21130",
 "loc": "Work from Home",
-"seen": 1798038371,
+"seen": 1798124611,
 "title": "Director Service Coordination and Long-Term Services and Supports, Geisinger Health Plan (Pennsylvania)"
 },
 "/job/Work-from-Home/Director-Strategy---Clinical-Enterprise_R-97307": {
@@ -5032,12 +5090,12 @@
 "q:analytics": 1798049114,
 "q:data": 1798049117,
 "q:data product": 1798049120,
-"q:director": 1798038371,
+"q:director": 1798124611,
 "q:informatics": 1798049129,
 "q:insights": 1798049132,
 "q:provider data": 1798049135,
 "q:reporting": 1798049138,
-"q:vice president": 1798037928
+"q:vice president": 1798123985
 },
 "total": 1340
 },
@@ -5046,19 +5104,19 @@
 "/job/Audubon-PA/Director--IT-Commercial-Management_JR108399": {
 "id": "JR108399",
 "loc": "Audubon, PA",
-"seen": 1798037822,
+"seen": 1798123897,
 "title": "Director, IT Commercial Management"
 },
 "/job/Audubon-PA/Director-of-Planning_JR106521": {
 "id": "JR106521",
 "loc": "Audubon, PA",
-"seen": 1798048285,
+"seen": 1798123897,
 "title": "Director of Planning"
 },
 "/job/Audubon-PA/Director-of-Reimbursment_JR108013": {
 "id": "JR108013",
 "loc": "Audubon, PA",
-"seen": 1798048282,
+"seen": 1798123897,
 "title": "Director of Reimbursment"
 },
 "/job/Audubon-PA/Head-of-Data-and-AI_JR108419": {
@@ -5068,13 +5126,13 @@
 "near": [
 "Audubon, PA"
 ],
-"seen": 1798048282,
+"seen": 1798124334,
 "title": "Head of Data and AI"
 },
 "/job/Audubon-PA/SVP--Operations_JR107795": {
 "id": "JR107795",
 "loc": "Audubon, PA",
-"seen": 1798038105,
+"seen": 1798124334,
 "title": "SVP, Operations"
 },
 "/job/Methuen-MA/Senior-Director--Product-Development_JR107461": {
@@ -5084,7 +5142,7 @@
 "near": [
 "Methuen, MA"
 ],
-"seen": 1798039113,
+"seen": 1798123897,
 "title": "Director, Product Development"
 }
 },
@@ -5093,12 +5151,12 @@
 "q:analytics": 1798039091,
 "q:data": 1798039094,
 "q:data product": 1798039113,
-"q:director": 1798037822,
+"q:director": 1798123897,
 "q:informatics": 1798048263,
 "q:insights": 1798048279,
 "q:provider data": 1798048282,
 "q:reporting": 1798048285,
-"q:vice president": 1798038105
+"q:vice president": 1798124334
 },
 "total": 264
 },
@@ -5117,7 +5175,7 @@
 "/job/US---AL-Birmingham/Sr-Director-Managed-Services---UAB_47449": {
 "id": "47449",
 "loc": "US - AL, Birmingham",
-"seen": 1798038234,
+"seen": 1798124637,
 "title": "Sr. Director Managed Services - UAB"
 },
 "/job/US---CO-Boulder/Director---AI---Data---Energy-Providers_45751": {
@@ -5153,14 +5211,14 @@
 "q:insights": 1798039082,
 "q:provider data": 1798039091,
 "q:reporting": 1798039113,
-"q:vice president": 1798038234
+"q:vice president": 1798124637
 },
 "total": 880
 },
 "hc": {
 "posts": {},
 "steps": {
-"all": 1798038296,
+"all": 1798124535,
 "newest": 1797964353,
 "q:director": 1797961880,
 "q:vice president": 1797952148
@@ -5233,7 +5291,7 @@
 "near": [
 "TX - Austin"
 ],
-"seen": 1798049746,
+"seen": 1798124738,
 "title": "Director State Government Relations"
 },
 "/job/Work-From-Home-HB/Executive-Director--Client-Management-Hospitals-and-Health-Systems--Luminare-Health_R0047494-3": {
@@ -5253,7 +5311,7 @@
 "q:insights": 1798048906,
 "q:provider data": 1798048931,
 "q:reporting": 1798048937,
-"q:vice president": 1798038289
+"q:vice president": 1798124738
 },
 "total": 211
 },
@@ -5277,7 +5335,7 @@
 "near": [
 "New York, NY"
 ],
-"seen": 1798049097,
+"seen": 1798124776,
 "title": "Vice President, Operations Innovation and Implementation"
 }
 },
@@ -5291,7 +5349,7 @@
 "q:insights": 1798049094,
 "q:provider data": 1798049097,
 "q:reporting": 1798049112,
-"q:vice president": 1798038362
+"q:vice president": 1798124776
 },
 "total": 71
 },
@@ -5408,7 +5466,7 @@
 "/job/Pittsburgh-PA-15212-320-E-N-Ave/Institute-Vice-President--Anesthesiology--AHN-_J291676": {
 "id": "J291676",
 "loc": "Pittsburgh PA, 15212, 320 E N Ave.",
-"seen": 1798038320,
+"seen": 1798124743,
 "title": "Institute Vice President, Anesthesiology (AHN)"
 },
 "/job/Pittsburgh-PA-15212-320-E-N-Ave/Network-Director-of-Transplant_J293346-1": {
@@ -5444,7 +5502,7 @@
 "q:insights": 1798048983,
 "q:provider data": 1798048986,
 "q:reporting": 1798048989,
-"q:vice president": 1798038320
+"q:vice president": 1798124743
 },
 "total": 1758
 },
@@ -5457,7 +5515,7 @@
 "near": [
 "Arlington, VA"
 ],
-"seen": 1798038191,
+"seen": 1798124408,
 "title": "Director, Enterprise Transformation"
 },
 "/job/Austin-TX/Associate-VP--Regional-IDN-Relationships_R-437299": {
@@ -5506,7 +5564,7 @@
 "near": [
 "Indianapolis, IN"
 ],
-"seen": 1798048857,
+"seen": 1798124408,
 "title": "Director, Indiana Market Quality"
 },
 "/job/Louisville-KY/Director--Enterprise-Transformation-Programs_R-437314": {
@@ -5544,7 +5602,7 @@
 "Boston, MA",
 "Dallas, TX"
 ],
-"seen": 1798038191,
+"seen": 1798124408,
 "title": "Director, Member Services, Medicaid"
 },
 "/job/Louisville-KY/Director--Product-Management_R-438144": {
@@ -5596,7 +5654,7 @@
 "Dallas, TX",
 "Fort Lauderdale, FL"
 ],
-"seen": 1798037875,
+"seen": 1798123965,
 "title": "VP, Medicaid Market Development"
 },
 "/job/Metairie-LA/Director--Network-Optimization_R-436675": {
@@ -5716,7 +5774,7 @@
 "checked": 1797891907,
 "id": "R-438478",
 "loc": "Remote Nationwide",
-"seen": 1798048787,
+"seen": 1798124408,
 "title": "Director, Product Management"
 },
 "/job/Remote-Nationwide/EHR-Data-Acquisition-Director_R-425610": {
@@ -5742,7 +5800,7 @@
 "checked": 1797963147,
 "id": "R-425610",
 "loc": "Remote Nationwide",
-"seen": 1798048796,
+"seen": 1798124408,
 "title": "EHR Data Acquisition Director"
 },
 "/job/Remote-New-York/Regional-VP--Health-Services_R-441236": {
@@ -5794,7 +5852,7 @@
 "checked": 1797892224,
 "id": "R-438123",
 "loc": "Remote South Carolina",
-"seen": 1798038191,
+"seen": 1798124408,
 "title": "Director, Health Services"
 },
 "/job/Washington-DC/Director--Care-Pathways_R-438194": {
@@ -5807,7 +5865,7 @@
 "Louisville, KY",
 "Arlington, VA"
 ],
-"seen": 1798048790,
+"seen": 1798124408,
 "title": "Director, Care Pathways"
 }
 },
@@ -5816,12 +5874,12 @@
 "q:analytics": 1798048781,
 "q:data": 1798048784,
 "q:data product": 1798048787,
-"q:director": 1798038191,
+"q:director": 1798124408,
 "q:informatics": 1798048790,
 "q:insights": 1798048793,
 "q:provider data": 1798048796,
 "q:reporting": 1798048857,
-"q:vice president": 1798037875
+"q:vice president": 1798123965
 },
 "total": 448
 },
@@ -6068,7 +6126,7 @@
 "q:insights": 1798048555,
 "q:provider data": 1798048582,
 "q:reporting": 1798048591,
-"q:vice president": 1798038259
+"q:vice president": 1798124688
 },
 "total": 237
 },
@@ -6077,31 +6135,31 @@
 "/job/Madrid-Spain-ES01/Operations---Integration-Lead--Director-_R2603896": {
 "id": "R2603896",
 "loc": "Madrid, Spain (ES01)",
-"seen": 1798038230,
+"seen": 1798124468,
 "title": "Operations & Integration Lead (Director)"
 },
 "/job/Reston-VA/Art-Director--Future-Opportunity-_R2601575": {
 "id": "R2601575",
 "loc": "Reston, VA",
-"seen": 1798048939,
+"seen": 1798124468,
 "title": "Art Director (Future Opportunity)"
 },
 "/job/Reston-VA/Director--Commercial-Energy_R2603036-1": {
 "id": "R2603036",
 "loc": "2 Locations",
-"seen": 1798038230,
+"seen": 1798124468,
 "title": "Director, Commercial Energy"
 },
 "/job/Reston-VA/Director--Senior-Director-Power-Markets_R2603742": {
 "id": "R2603742",
 "loc": "4 Locations",
-"seen": 1798048939,
+"seen": 1798124468,
 "title": "Director, Energy Markets/Senior Director, Energy Markets"
 },
 "/job/Reston-VA/Disaster-Recovery-Director--Housing-and-Community-Development--REMOTE-ROLE-_R2603829": {
 "id": "R2603829",
 "loc": "Reston, VA",
-"seen": 1798038230,
+"seen": 1798124468,
 "title": "Disaster Recovery Director, Housing and Community Development (REMOTE ROLE)"
 },
 "/job/Reston-VA/Partner--Digital-Client-Services_R2603080": {
@@ -6111,13 +6169,13 @@
 "near": [
 "Reston, VA"
 ],
-"seen": 1798048906,
+"seen": 1798124468,
 "title": "Director, Digital Growth"
 },
 "/job/Rockville-MD/Technology-Director---Global-Health--REMOTE-ROLE-_R2603383": {
 "id": "R2603383",
 "loc": "2 Locations",
-"seen": 1798038230,
+"seen": 1798124468,
 "title": "Technology Director \u2014 Global Health (REMOTE ROLE)"
 },
 "/job/San-Juan-PR/Director--Disaster-Management---FEMA-Programs---Hybrid-Puerto-Rico_R2604118": {
@@ -6129,7 +6187,7 @@
 "/job/Washington-DC/Director--Program-Management--Hybrid-_R2603867": {
 "id": "R2603867",
 "loc": "Washington, DC",
-"seen": 1798038230,
+"seen": 1798124468,
 "title": "Director, Program Management (Hybrid)"
 }
 },
@@ -6138,12 +6196,12 @@
 "q:analytics": 1798048911,
 "q:data": 1798048924,
 "q:data product": 1798048930,
-"q:director": 1798038230,
+"q:director": 1798124468,
 "q:informatics": 1798048936,
 "q:insights": 1798048939,
 "q:provider data": 1798048945,
 "q:reporting": 1798048951,
-"q:vice president": 1798037904
+"q:vice president": 1798123970
 },
 "total": 332
 },
@@ -6152,7 +6210,7 @@
 "/job/India---Bengaluru---Manyata/Director--IT--SAP---Enterprise-Applications---Bengaluru_42352-JOB": {
 "id": "42352-JOB",
 "loc": "India - Bengaluru - Manyata",
-"seen": 1798038065,
+"seen": 1798124106,
 "title": "Director, IT, SAP & Enterprise Applications - Bengaluru"
 },
 "/job/US---California---San-Diego/Assoc-Director--Strategic-Sourcing_43967-JOB-1": {
@@ -6162,7 +6220,7 @@
 "near": [
 "US - California - San Diego"
 ],
-"seen": 1798038065,
+"seen": 1798124106,
 "title": "Assoc Director, Strategic Sourcing"
 },
 "/job/US---California---San-Diego/Associate-Director--Corporate-Strategy--San-Diego---Hybrid-_43578-JOB-1": {
@@ -6172,7 +6230,7 @@
 "near": [
 "US - California - San Diego"
 ],
-"seen": 1798050368,
+"seen": 1798124925,
 "title": "Director, Corporate Strategy (San Diego / Hybrid)"
 },
 "/job/US---California---San-Diego/Director--Global-Market-Access-Strategy---Oncology--Remote-_43611-JOB": {
@@ -6198,25 +6256,25 @@
 "checked": 1797952629,
 "id": "43611-JOB",
 "loc": "2 Locations",
-"seen": 1798038065,
+"seen": 1798124106,
 "title": "Director, Global Market Access Strategy \u2013 Oncology (Remote)"
 },
 "/job/US---California---San-Diego/Director--Program-Management--ILS_43933-JOB": {
 "id": "43933-JOB",
 "loc": "US - California - San Diego",
-"seen": 1798038065,
+"seen": 1798124106,
 "title": "Director, Program Management, ILS"
 },
 "/job/US---California---San-Diego/Senior-Director--Embedded-Systems_43843-JOB-1": {
 "id": "43843-JOB",
 "loc": "US - California - San Diego",
-"seen": 1798038065,
+"seen": 1798124106,
 "title": "Senior Director, Embedded Hardware Systems"
 },
 "/job/US---California---San-Diego/Senior-Director--HRBP_43781-JOB": {
 "id": "43781-JOB",
 "loc": "US - California - San Diego",
-"seen": 1798038065,
+"seen": 1798124106,
 "title": "Senior Director, HRBP"
 },
 "/job/US---California---San-Diego/Senior-Director--R-D-Portfolio---Project-Management_42946-JOB-1": {
@@ -6228,13 +6286,13 @@
 "/job/US---Remote/Director--Market-Access---Commercial-Coverage---Reimbursement_43686-JOB": {
 "id": "43686-JOB",
 "loc": "US - Remote",
-"seen": 1798038065,
+"seen": 1798124106,
 "title": "Director, Market Access \u2013 Commercial Coverage & Reimbursement"
 },
 "/job/US---Washington-DC---Remote/Director--Market-Access---CMS-Coverage---Reimbursement-Policy_43687-JOB": {
 "id": "43687-JOB",
 "loc": "US - Washington DC - Remote",
-"seen": 1798038065,
+"seen": 1798124106,
 "title": "Director, Market Access \u2013 CMS Coverage & Reimbursement Policy"
 }
 },
@@ -6243,12 +6301,12 @@
 "q:analytics": 1798050291,
 "q:data": 1798050294,
 "q:data product": 1798050300,
-"q:director": 1798038065,
+"q:director": 1798124106,
 "q:informatics": 1798050303,
 "q:insights": 1798050313,
 "q:provider data": 1798050328,
 "q:reporting": 1798050368,
-"q:vice president": 1798038480
+"q:vice president": 1798124925
 },
 "total": 198
 },
@@ -6257,36 +6315,36 @@
 "/job/Columbus-Air-Base/MedFlight-Ohio-Rotor-Wing-Assistant-Chief-Pilot-Operations_R190680": {
 "id": "R190680",
 "loc": "Columbus Air Base",
-"seen": 1798058365,
+"seen": 1798123839,
 "title": "MedFlight Ohio Rotor Wing Assistant Chief Pilot Operations"
 },
 "/job/Intermountain-Health-Intermountain-Medical-Center/Director-of-Cardiovascular-Research-and-Faculty_R165081-1": {
 "id": "R165081",
 "loc": "Intermountain Health Intermountain Medical Center",
-"seen": 1798058320,
+"seen": 1798123839,
 "title": "Director of Cardiovascular Research and Faculty Team Member"
 },
 "/job/Valley-Center-Tower/Sterile-Processing-Director_R192075": {
 "id": "R192075",
 "loc": "Valley Center Tower",
-"seen": 1798058365,
+"seen": 1798123839,
 "title": "Sterile Processing Director"
 }
 },
 "steps": {
-"all": 1798048230,
-"newest": 1798058329,
+"all": 1798123839,
+"newest": 1798123838,
 "q:analytics": 1798058330,
 "q:data": 1798058330,
 "q:data product": 1798058343,
-"q:director": 1798058320,
+"q:director": 1798123828,
 "q:informatics": 1798058354,
 "q:insights": 1798058354,
 "q:provider data": 1798058355,
 "q:reporting": 1798058365,
-"q:vice president": 1798058326
+"q:vice president": 1798123835
 },
-"total": 1505
+"total": 1483
 },
 "insulet": {
 "posts": {
@@ -6299,7 +6357,7 @@
 "/job/Acton-Massachusetts/Director--Global-Employee---Labor-Relations_REQ-2026-19654": {
 "id": "REQ-2026-19654",
 "loc": "Acton, Massachusetts",
-"seen": 1798058320,
+"seen": 1798124933,
 "title": "Director, Global Employee & Labor Relations"
 },
 "/job/Acton-Massachusetts/Group-Product-Manager--Digital-Customer-Experience---Acton--MA-or-San-Diego--CA--Hybrid-_REQ-2026-18952": {
@@ -6310,13 +6368,13 @@
 "Acton, Massachusetts",
 "San Diego, California"
 ],
-"seen": 1798038493,
+"seen": 1798124893,
 "title": "Group Product Manager, Digital Customer Experience - Acton, MA or San Diego, CA (Hybrid)"
 },
 "/job/Acton-Massachusetts/Senior-Director--Design-Assurance---Hardware---Systems--Hybrid---Acton--MA-_REQ-2026-19145": {
 "id": "REQ-2026-19145",
 "loc": "Acton, Massachusetts",
-"seen": 1798058320,
+"seen": 1798124872,
 "title": "Senior Director, Design Assurance - Hardware & Systems (Hybrid - Acton, MA)"
 },
 "/job/Gelang-Patah-Johor/Director--Quality-Operations_REQ-2026-17995": {
@@ -6326,7 +6384,7 @@
 "near": [
 "Gelang Patah, Johor"
 ],
-"seen": 1798058320,
+"seen": 1798124872,
 "title": "Director, Quality Operations"
 },
 "/job/London-United-Kingdom/Group-Product-Manager--DCX-International_REQ-2026-19664": {
@@ -6336,7 +6394,7 @@
 "near": [
 "London, United Kingdom"
 ],
-"seen": 1798058320,
+"seen": 1798124893,
 "title": "Group Product Manager, DCX International"
 },
 "/job/US---Massachusetts-Acton---Office/Senior-Director--Post-Market-Surveillance--Hybrid---Acton--MA-_REQ-2026-18826": {
@@ -6346,36 +6404,36 @@
 "near": [
 "US - Massachusetts (Acton - Office)"
 ],
-"seen": 1798058320,
+"seen": 1798124954,
 "title": "Senior Director, Post-Market Reporting (Hybrid - Acton, MA)"
 }
 },
 "steps": {
-"newest": 1798038397,
-"q:analytics": 1798038433,
-"q:data": 1798038490,
-"q:data product": 1798038493,
-"q:director": 1798058320,
-"q:informatics": 1798038509,
-"q:insights": 1798038512,
-"q:provider data": 1798038518,
-"q:reporting": 1798038536,
-"q:vice president": 1798037962
+"newest": 1798124885,
+"q:analytics": 1798124887,
+"q:data": 1798124890,
+"q:data product": 1798124893,
+"q:director": 1798124872,
+"q:informatics": 1798124930,
+"q:insights": 1798124933,
+"q:provider data": 1798124945,
+"q:reporting": 1798124954,
+"q:vice president": 1798124016
 },
-"total": 146
+"total": 150
 },
 "integralife": {
 "posts": {
 "/job/CH-xx-Le-Locle-191-Facility/Senior-Director--Plant-Manager_JR-6594": {
 "id": "JR-6594",
 "loc": "CH-xx-Le Locle-191-Facility",
-"seen": 1798038169,
+"seen": 1798124458,
 "title": "Senior Director, Plant Manager"
 },
 "/job/DE-BW-Rietheim-Weilheim-405-Facility/Director--Plant-Manager_JR-6900": {
 "id": "JR-6900",
 "loc": "DE-BW-Rietheim Weilheim-405-Facility",
-"seen": 1798050931,
+"seen": 1798124458,
 "title": "Director, Plant Manager"
 },
 "/job/US-MA-Braintree-220-Facility/Director--Site-Quality_JR-6959": {
@@ -6385,7 +6443,7 @@
 "near": [
 "US-MA-Braintree-220-Facility"
 ],
-"seen": 1798050943,
+"seen": 1798124458,
 "title": "Director, Site Quality"
 },
 "/job/US-NJ-Princeton-100-Headquarters/Director--R-D-Operations--AI---Digital-Enablement_JR-6865": {
@@ -6395,25 +6453,25 @@
 "near": [
 "US-NJ-Princeton-100-Headquarters"
 ],
-"seen": 1798050925,
+"seen": 1798124458,
 "title": "Director, R&D Operations, AI & Digital Enablement"
 },
 "/job/US-NJ-Princeton-100-Headquarters/IT-Director--Integrated-Business-Planning_JR-6937": {
 "id": "JR-6937",
 "loc": "US-NJ-Princeton-100-Headquarters",
-"seen": 1798050931,
+"seen": 1798124458,
 "title": "IT Director, Integrated Business Planning"
 },
 "/job/US-NJ-Princeton-100-Headquarters/Senior-Director--Global-Customer-Care_JR-6982": {
 "id": "JR-6982",
 "loc": "US-NJ-Princeton-100-Headquarters",
-"seen": 1798050940,
+"seen": 1798124458,
 "title": "Senior Director, Global Customer Care"
 },
 "/job/US-NJ-Princeton-100-Headquarters/Senior-Director--R-D-Shared-Services_JR-6862": {
 "id": "JR-6862",
 "loc": "US-NJ-Princeton-100-Headquarters",
-"seen": 1798038169,
+"seen": 1798124458,
 "title": "Senior Director, R&D Shared Services"
 },
 "/job/US-NJ-Princeton-100-Headquarters/Vice-President--R-D-Program-Management_JR-6863": {
@@ -6428,12 +6486,12 @@
 "q:analytics": 1798050925,
 "q:data": 1798050928,
 "q:data product": 1798050931,
-"q:director": 1798038169,
+"q:director": 1798124458,
 "q:informatics": 1798050934,
 "q:insights": 1798050937,
 "q:provider data": 1798050940,
 "q:reporting": 1798050943,
-"q:vice president": 1798038608
+"q:vice president": 1798125038
 },
 "total": 141
 },
@@ -6446,8 +6504,20 @@
 "near": [
 "Beijing, China"
 ],
-"seen": 1798038387,
+"seen": 1798124822,
 "title": "Senior Director, BioAnalytical"
+},
+"/job/Durham-NC/Director-of-Client-Services_R1586154-1": {
+"id": "R1586154",
+"loc": "Durham, NC",
+"seen": 1798123828,
+"title": "Director of Client Services"
+},
+"/job/Durham-North-Carolina-United-States-of-America/Assoc-Clinical-Lead-Director_R1572708": {
+"id": "R1572708",
+"loc": "Durham, North Carolina, United States of America",
+"seen": 1798123828,
+"title": "Assoc Clinical Lead Director"
 },
 "/job/Durham-North-Carolina-United-States-of-America/Director---Senior-Director--Global-Head-of-Strategic-Sourcing_R1585214": {
 "checked": 1797972833,
@@ -6456,26 +6526,76 @@
 "near": [
 "Durham, North Carolina, United States of America"
 ],
-"seen": 1798037852,
+"seen": 1798123828,
 "title": "Director / Senior Director, Global Head of Strategic Sourcing"
+},
+"/job/Durham-North-Carolina-United-States-of-America/Director--IQVIA-Participant-Payments_R1581285": {
+"id": "R1581285",
+"loc": "2 Locations",
+"seen": 1798123828,
+"title": "Director, IQVIA Participant Payments"
+},
+"/job/Frankfurt-Hesse-Germany/Associate-Medical-Writing-Director_R1586281": {
+"id": "R1586281",
+"loc": "13 Locations",
+"seen": 1798123828,
+"title": "Associate Medical Writing Director"
 },
 "/job/London-United-Kingdom/Director---Global-Health_R1578532": {
 "id": "R1578532",
 "loc": "4 Locations",
-"seen": 1798037852,
+"seen": 1798123828,
 "title": "Director - Global Health"
+},
+"/job/Parsippany-New-Jersey-United-States-of-America/Director--Gross-to-Net_R1571873": {
+"id": "R1571873",
+"loc": "2 Locations",
+"seen": 1798123828,
+"title": "Director, Gross-to-Net"
 },
 "/job/Parsippany-New-Jersey-United-States-of-America/Director--Incident-Response_R1579849": {
 "id": "R1579849",
 "loc": "2 Locations",
-"seen": 1798037852,
+"seen": 1798123828,
 "title": "Director, Incident Response"
+},
+"/job/Seoul-Republic-of-Korea/Director--Strategic-Planning---Corporate-Development_R1554415": {
+"checked": 1798123892,
+"id": "R1554415",
+"loc": "Seoul, Republic of Korea",
+"near": [
+"Seoul, Republic of Korea"
+],
+"seen": 1798123828,
+"title": "Director, Strategic Planning & Corporate Development"
+},
+"/job/Shanghai-China/Director--Patient-Service-Solution_R1578136": {
+"id": "R1578136",
+"loc": "Shanghai, China",
+"seen": 1798123828,
+"title": "Director, Patient Service Solution"
 },
 "/job/Singapore/Assoc-Director-Director--Lab-Operations_R1569113": {
 "id": "R1569113",
 "loc": "Singapore",
 "seen": 1798037852,
 "title": "Assoc Director/Director, Lab Operations"
+},
+"/job/Tokyo-Japan/Senior-Director-Quality-Assurance_R1583785": {
+"checked": 1798123996,
+"id": "R1583785",
+"loc": "Tokyo, Japan",
+"near": [
+"Tokyo, Japan"
+],
+"seen": 1798123828,
+"title": "Senior Director Quality Assurance"
+},
+"/job/Warsaw-Poland/Director--MedTech-Safety---Europe_R1567079": {
+"id": "R1567079",
+"loc": "4 Locations",
+"seen": 1798123828,
+"title": "Director, MedTech Safety - Europe"
 }
 },
 "steps": {
@@ -6483,12 +6603,12 @@
 "q:analytics": 1798049225,
 "q:data": 1798049228,
 "q:data product": 1798049231,
-"q:director": 1798037852,
+"q:director": 1798123828,
 "q:informatics": 1798049234,
 "q:insights": 1798049236,
 "q:provider data": 1798049243,
 "q:reporting": 1798049246,
-"q:vice president": 1798038387
+"q:vice president": 1798124822
 },
 "total": 1851
 },
@@ -6517,28 +6637,28 @@
 "checked": 1797951775,
 "id": "JR1774",
 "loc": "Remote - US",
-"seen": 1798037667,
+"seen": 1798123828,
 "title": "Director, AI Platform & Transformation"
 }
 },
 "steps": {
-"newest": 1798038633,
-"q:analytics": 1798038642,
-"q:data": 1798038645,
-"q:data product": 1798038648,
-"q:director": 1798037667,
-"q:informatics": 1798038651,
-"q:insights": 1798038654,
-"q:provider data": 1798038657,
-"q:reporting": 1798038660,
-"q:vice president": 1798037992
+"newest": 1798125087,
+"q:analytics": 1798125096,
+"q:data": 1798125132,
+"q:data product": 1798125151,
+"q:director": 1798123828,
+"q:informatics": 1798125163,
+"q:insights": 1798125211,
+"q:provider data": 1798125214,
+"q:reporting": 1798125233,
+"q:vice president": 1798124073
 },
 "total": 48
 },
 "jefferson": {
 "posts": {},
 "steps": {
-"all": 1798048481,
+"all": 1798124796,
 "newest": 1798048468,
 "q:director": 1798037834,
 "q:vice president": 1798038150
@@ -6550,7 +6670,7 @@
 "/job/Bangalore-Karnataka-India/Sr-Director--Business-Technology-Leader--International--Orthopaedics-_R-097933-1": {
 "id": "R-097933",
 "loc": "Bangalore, Karnataka, India",
-"seen": 1798037740,
+"seen": 1798123837,
 "title": "Sr. Director, Technology BU Interface \u2013 International (Orthopaedics)"
 },
 "/job/Bogot-Distrito-Capital-Colombia/Vice-President--Strategy--NBD---Commercial-Excellence--LATAM_R-112465-1": {
@@ -6560,7 +6680,7 @@
 "near": [
 "Bogot\u00e1, Distrito Capital, Colombia"
 ],
-"seen": 1798038044,
+"seen": 1798124097,
 "title": "Vice President, Strategy, NBD & Commercial Excellence, LATAM"
 },
 "/job/Buenos-Aires-Argentina/Vice-President--Strategy--NBD---Commercial-Excellence--LATAM_R-115543-1": {
@@ -6570,8 +6690,14 @@
 "near": [
 "Buenos Aires, Argentina"
 ],
-"seen": 1798038044,
+"seen": 1798124097,
 "title": "Vice President, Strategy, NBD & Commercial Excellence, LATAM"
+},
+"/job/Danvers-Massachusetts-United-States-of-America/Sr-Mgr-Clinical-Sales--Surgery_R-117090-2": {
+"id": "R-117090",
+"loc": "3 Locations",
+"seen": 1798123837,
+"title": "Region Director"
 },
 "/job/Geel-Antwerp-Belgium/Director--Project-Management_R-116415": {
 "id": "R-116415",
@@ -6586,13 +6712,13 @@
 "near": [
 "Horsham, Pennsylvania, United States of America"
 ],
-"seen": 1798037740,
+"seen": 1798123837,
 "title": "Director, Strategy, Insights, and Innovation"
 },
 "/job/Horsham-Pennsylvania-United-States-of-America/Vice-President--US-Medical-Affairs-Immunology---Gastroenterology-and-Autoantibody_R-117322-1": {
 "id": "R-117322",
 "loc": "Horsham, Pennsylvania, United States of America",
-"seen": 1798038044,
+"seen": 1798124097,
 "title": "Vice President, US Medical Affairs Immunology - Gastroenterology and Autoantibody"
 },
 "/job/Hyderabad-Andhra-Pradesh-India/Director--Data-Management---Central-Monitoring-Methods_R-114417-2": {
@@ -6613,7 +6739,7 @@
 "near": [
 "Mexico City, Mexico"
 ],
-"seen": 1798038044,
+"seen": 1798124097,
 "title": "Vice President, Strategy, NBD & Commercial Excellence, LATAM"
 },
 "/job/Miami-Florida-United-States-of-America/Vice-President--Strategy--NBD---Commercial-Excellence--LATAM_R-115547-1": {
@@ -6623,7 +6749,7 @@
 "near": [
 "Miami, Florida, United States of America"
 ],
-"seen": 1798038044,
+"seen": 1798124097,
 "title": "Vice President, Strategy, NBD & Commercial Excellence, LATAM"
 },
 "/job/Pennsylvania-Any-City/Field-Director--Hematology---Mid-Atlantic_R-116914-2": {
@@ -6635,7 +6761,7 @@
 "/job/Raritan-New-Jersey-United-States-of-America/Vice-President-Global-Medical-Affairs-Hematology_R-113871-1": {
 "id": "R-113871",
 "loc": "Raritan, New Jersey, United States of America",
-"seen": 1798038044,
+"seen": 1798124097,
 "title": "Vice President Global Medical Affairs Hematology"
 },
 "/job/Ringaskiddy-Cork-Ireland/Quality-Assurance-Director_R-116510": {
@@ -6645,7 +6771,7 @@
 "near": [
 "Ringaskiddy, Cork, Ireland"
 ],
-"seen": 1798037740,
+"seen": 1798123837,
 "title": "Quality Assurance Director"
 },
 "/job/So-Paulo-Brazil/Vice-President--Strategy--NBD---Commercial-Excellence--LATAM_R-115545-1": {
@@ -6655,19 +6781,25 @@
 "near": [
 "S\u00e3o Paulo, Brazil"
 ],
-"seen": 1798038044,
+"seen": 1798124097,
 "title": "Vice President, Strategy, NBD & Commercial Excellence, LATAM"
+},
+"/job/Spring-House-Pennsylvania-United-States-of-America/Director--Clinical-Development--Interventional-Oncology_R-117324-2": {
+"id": "R-117324",
+"loc": "4 Locations",
+"seen": 1798123837,
+"title": "Director, Clinical Development, Interventional Oncology"
 },
 "/job/Taguig-National-Capital-Region-Manila-Philippines/Sr-Director---Process-Excellence_R-098224": {
 "id": "R-098224",
 "loc": "3 Locations",
-"seen": 1798038044,
+"seen": 1798124097,
 "title": "Sr Director - Process Excellence"
 },
 "/job/Tampa-Florida-United-States-of-America/Area-Vice-President--Florida----Johnson---Johnson-MedTech--Circulatory-Restoration--Shockwave-IVL-_R-116509-1": {
 "id": "R-116509",
 "loc": "4 Locations",
-"seen": 1798038044,
+"seen": 1798124097,
 "title": "Area Vice President (Florida) - Johnson & Johnson MedTech, Circulatory Restoration (Shockwave IVL)"
 },
 "/job/Titusville-New-Jersey-United-States-of-America/Senior-Director--US-Commercial-Data-Strategy---Operations_R-115897-1": {
@@ -6684,7 +6816,7 @@
 "/job/Titusville-New-Jersey-United-States-of-America/Vice-President--Clinical-Science--Neuroscience-_R-110939-1": {
 "id": "R-110939",
 "loc": "4 Locations",
-"seen": 1798038044,
+"seen": 1798124097,
 "title": "Vice President, Clinical Science (Neuroscience)"
 }
 },
@@ -6693,12 +6825,12 @@
 "q:analytics": 1798038793,
 "q:data": 1798038796,
 "q:data product": 1798038808,
-"q:director": 1798037740,
+"q:director": 1798123837,
 "q:informatics": 1798038814,
 "q:insights": 1798038817,
 "q:provider data": 1798038820,
 "q:reporting": 1798038826,
-"q:vice president": 1798038044
+"q:vice president": 1798124097
 },
 "total": 1561
 },
@@ -6751,6 +6883,12 @@
 },
 "labcorp": {
 "posts": {
+"/job/Burlington-NC/Technical-Director-DNA-Identification_2643242": {
+"id": "2643242",
+"loc": "Burlington NC",
+"seen": 1798124394,
+"title": "Technical Director DNA Identification"
+},
 "/job/Durham-NC/Director--Consumer-Pricing-and-Analytics_2641239": {
 "cand": {
 "board": "labcorp",
@@ -6774,13 +6912,13 @@
 "checked": 1797964795,
 "id": "2641239",
 "loc": "2 Locations",
-"seen": 1798050825,
+"seen": 1798124394,
 "title": "Director, Consumer Pricing and Analytics"
 },
 "/job/Durham-NC/Director--Medical-Affairs---Oncology-and-Hematologic-Malignancies_2631304": {
 "id": "2631304",
 "loc": "2 Locations",
-"seen": 1798038147,
+"seen": 1798124394,
 "title": "Director, Medical Affairs - Oncology and Hematologic Malignancies"
 },
 "/job/Durham-NC/VP--Data-and-AI-Readiness-Platforms_2632570": {
@@ -6790,7 +6928,7 @@
 "near": [
 "Durham NC"
 ],
-"seen": 1798050804,
+"seen": 1798124986,
 "title": "VP, Data and AI Readiness Platforms"
 },
 "/job/IND---Bangalore---MSR-Vaishnavi-No-29-Union-Street---Off-Cubbon-Road/Director--Customers---Market-Insights_2532837": {
@@ -6806,7 +6944,7 @@
 "/job/Muenster-Germany/Director--Animal-Welfare-and-Veterinary-Services--m-w-d-_2642835": {
 "id": "2642835",
 "loc": "Muenster Germany",
-"seen": 1798038147,
+"seen": 1798124394,
 "title": "Director, Animal Welfare and Veterinary Services (m/w/d)"
 }
 },
@@ -6815,12 +6953,12 @@
 "q:analytics": 1798050804,
 "q:data": 1798050807,
 "q:data product": 1798050810,
-"q:director": 1798038147,
+"q:director": 1798124394,
 "q:informatics": 1798050813,
 "q:insights": 1798050816,
 "q:provider data": 1798050822,
 "q:reporting": 1798050825,
-"q:vice president": 1798038592
+"q:vice president": 1798124986
 },
 "total": 1674
 },
@@ -6829,37 +6967,43 @@
 "/job/6314-RemoteTeleworker-US/Deputy-Director-of-Proposals---Commercial-Energy_R-00196703": {
 "id": "R-00196703",
 "loc": "6314 Remote/Teleworker US",
-"seen": 1798037852,
+"seen": 1798123961,
 "title": "Deputy Director of Proposals - Commercial Energy"
 },
 "/job/Colorado-Springs-CO/Space-Force-Technical-Director_R-00194262": {
 "id": "R-00194262",
 "loc": "2 Locations",
-"seen": 1798037852,
+"seen": 1798123961,
 "title": "Space Force Technical Director"
 },
 "/job/Gaithersburg-MD/Principal-Test-Director_R-00192428-1": {
 "id": "R-00192428",
 "loc": "Gaithersburg, MD",
-"seen": 1798037852,
+"seen": 1798123961,
 "title": "Principal Test Director"
 },
 "/job/Huntsville-AL/Director--Hypersonics-Growth---Defense-Sector_R-00194958": {
 "id": "R-00194958",
 "loc": "3 Locations",
-"seen": 1798037852,
+"seen": 1798123961,
 "title": "Director, Hypersonics Growth - Defense Sector"
 },
 "/job/Huntsville-AL/Senior-Director--Plant-Manager---Missile-Integration---Electronics_R-00195944": {
 "id": "R-00195944",
 "loc": "Huntsville, AL",
-"seen": 1797952106,
+"seen": 1798123961,
 "title": "Senior Director, Plant Manager \u2013 Missile Integration & Electronics"
+},
+"/job/Huntsville-AL/Senior-Director--Plant-Manager---Prototyping---System-Integration_R-00195949": {
+"id": "R-00195949",
+"loc": "Huntsville, AL",
+"seen": 1798123961,
+"title": "Senior Director, Plant Manager - Prototyping & System Integration"
 },
 "/job/Reston-VA/Capture-Director---Capture-Operations-and-Excellence_R-00196639-1": {
 "id": "R-00196639",
 "loc": "Reston, VA",
-"seen": 1798037852,
+"seen": 1798123961,
 "title": "Capture Director - Capture Operations and Excellence"
 },
 "/job/Reston-VA/Director--AI-and-Automation-for-Growth_R-00197137": {
@@ -6869,31 +7013,31 @@
 "near": [
 "Reston, VA"
 ],
-"seen": 1798037852,
+"seen": 1798123961,
 "title": "Director, AI and Automation for Growth"
 },
 "/job/Reston-VA/Director--Silicon---Embedded-Systems_R-00196995-1": {
 "id": "R-00196995",
 "loc": "3 Locations",
-"seen": 1798037852,
+"seen": 1798123961,
 "title": "Director, Silicon & Embedded Systems"
 },
 "/job/Reston-VA/Vice-President--Capture-Excellence---Defense-Sector_R-00195385-1": {
 "id": "R-00195385",
 "loc": "Reston, VA",
-"seen": 1798038162,
+"seen": 1798124355,
 "title": "Vice President, Capture Excellence - Defense Sector"
 },
 "/job/Reston-VA/Vice-President--Capture-Executive_R-00194740": {
 "id": "R-00194740",
 "loc": "Reston, VA",
-"seen": 1798038162,
+"seen": 1798124355,
 "title": "Vice President, Capture Executive"
 },
 "/job/The-Hague-Netherlands/Senior-Program-Director_R-00196344": {
 "id": "R-00196344",
 "loc": "2 Locations",
-"seen": 1798037852,
+"seen": 1798123961,
 "title": "Senior Program Director"
 }
 },
@@ -6902,12 +7046,12 @@
 "q:analytics": 1798048715,
 "q:data": 1798048718,
 "q:data product": 1798048721,
-"q:director": 1798037852,
+"q:director": 1798123961,
 "q:informatics": 1798048724,
 "q:insights": 1798048733,
 "q:provider data": 1798048767,
 "q:reporting": 1798048773,
-"q:vice president": 1798038162
+"q:vice president": 1798124355
 },
 "total": 2000
 },
@@ -6987,29 +7131,29 @@
 "/job/AK-Remote/Director-Operations---Alaska_JR107166": {
 "id": "JR107166",
 "loc": "AK-Remote",
-"seen": 1798058321,
+"seen": 1798123941,
 "title": "Director Operations - Alaska"
 },
 "/job/PA-Claysburg/Lab-Director---Claysburg---Altoona--PA_JR105621": {
 "id": "JR105621",
 "loc": "2 Locations",
-"seen": 1798058321,
+"seen": 1798124135,
 "title": "Lab Director - Claysburg & Altoona, PA"
 }
 },
 "steps": {
-"newest": 1798048339,
-"q:analytics": 1798048342,
-"q:data": 1798048345,
-"q:data product": 1798048348,
-"q:director": 1798058321,
-"q:informatics": 1798048351,
-"q:insights": 1798048354,
-"q:provider data": 1798048357,
-"q:reporting": 1798048360,
-"q:vice president": 1798058320
+"newest": 1798123953,
+"q:analytics": 1798123956,
+"q:data": 1798123959,
+"q:data product": 1798123962,
+"q:director": 1798123941,
+"q:informatics": 1798123965,
+"q:insights": 1798123968,
+"q:provider data": 1798124132,
+"q:reporting": 1798124135,
+"q:vice president": 1798123828
 },
-"total": 520
+"total": 517
 },
 "massgeneralbrigham": {
 "posts": {
@@ -7020,7 +7164,7 @@
 "near": [
 "Boston-MA"
 ],
-"seen": 1798049830,
+"seen": 1798124908,
 "title": "Administrative Director, Division of Experimental and Analytical Genetics and Genomics"
 },
 "/job/Boston-MA/Director-Research-Operations--Rare-Diseases-Genetic-Medicine---CGM-Musolino-Lab-_RQ4089301-1": {
@@ -7048,37 +7192,37 @@
 "/job/Charlestown-MA/Research-Faculty-Co-Director--HealthSpan-Lab_RQ4089395": {
 "id": "RQ4089395",
 "loc": "Charlestown-MA",
-"seen": 1798037986,
+"seen": 1798124018,
 "title": "Research Faculty Co-Director, HealthSpan Lab"
 },
 "/job/Northampton-MA/Director--Advanced-Practice_RQ4090671": {
 "id": "RQ4090671",
 "loc": "Northampton-MA",
-"seen": 1798037986,
+"seen": 1798124018,
 "title": "Director, Advanced Practice"
 },
 "/job/Somerville-MA/Administrative-Director--Division-of-Therapeutic-Development--Intervention--and-Evaluation_RQ4083185": {
 "id": "RQ4083185",
 "loc": "2 Locations",
-"seen": 1798049830,
+"seen": 1798124908,
 "title": "Research Administrative Director"
 },
 "/job/Somerville-MA/Director--Philanthropic-Relations--MGB-Cancer-Institute_RQ4086231": {
 "id": "RQ4086231",
 "loc": "Somerville-MA",
-"seen": 1798037986,
+"seen": 1798124018,
 "title": "Director, Philanthropic Relations, MGB Cancer Institute"
 },
 "/job/Somerville-MA/Director--Philanthropic-Relations--Neurosciences_RQ4088358-1": {
 "id": "RQ4088358",
 "loc": "2 Locations",
-"seen": 1798037986,
+"seen": 1798124018,
 "title": "Director, Philanthropic Relations, Neurosciences"
 },
 "/job/Somerville-MA/Executive-Director--Employee-Services_RQ4089220": {
 "id": "RQ4089220",
 "loc": "Somerville-MA",
-"seen": 1798038441,
+"seen": 1798124908,
 "title": "Executive Director, Employee Services"
 },
 "/job/Somerville-MA/Senior-Director--Clinical-Analytics_RQ4090139-1": {
@@ -7088,13 +7232,13 @@
 "near": [
 "Somerville-MA"
 ],
-"seen": 1798049838,
+"seen": 1798124018,
 "title": "Senior Director, Clinical Analytics"
 },
 "/job/Somerville-MA/Senior-Director-of-Development--Faulkner-Hospital_RQ4087660": {
 "id": "RQ4087660",
 "loc": "Somerville-MA",
-"seen": 1798037986,
+"seen": 1798124018,
 "title": "Senior Director of Development, Faulkner Hospital"
 }
 },
@@ -7103,12 +7247,12 @@
 "q:analytics": 1798049830,
 "q:data": 1798049835,
 "q:data product": 1798049838,
-"q:director": 1798037986,
+"q:director": 1798124018,
 "q:informatics": 1798049841,
 "q:insights": 1798049844,
 "q:provider data": 1798049850,
 "q:reporting": 1798049854,
-"q:vice president": 1798038441
+"q:vice president": 1798124908
 },
 "total": 2000
 },
@@ -7117,25 +7261,25 @@
 "/job/CAN-ON-Milton/Director--Distribution-Center-Operations_JR0155726-1": {
 "id": "JR0155726",
 "loc": "CAN, ON, Milton",
-"seen": 1798058324,
+"seen": 1798124121,
 "title": "Director, Distribution Center Operations"
 },
 "/job/CAN-ON-Mississauga/Director-Workforce-Readiness_JR0156641-1": {
 "id": "JR0156641",
 "loc": "CAN, ON, Mississauga",
-"seen": 1798058324,
+"seen": 1798124121,
 "title": "Director Workforce Readiness"
 },
 "/job/CAN-ON-Mississauga/Director-of-Transportation--Ontario_JR0158541": {
 "id": "JR0158541",
 "loc": "2 Locations",
-"seen": 1798058324,
+"seen": 1798124121,
 "title": "Director of Transportation, Ontario"
 },
 "/job/CAN-ON-Mississauga/Senior-Director--Database---Operations_JR0149680": {
 "id": "JR0149680",
 "loc": "CAN, ON, Mississauga",
-"seen": 1798058324,
+"seen": 1798124121,
 "title": "Senior Director, Database & Operations"
 },
 "/job/CAN-ON-Mississauga/Sr-Director--Network-Operations_JR0148139": {
@@ -7145,7 +7289,7 @@
 "near": [
 "CAN, ON, Mississauga"
 ],
-"seen": 1798058324,
+"seen": 1798124121,
 "title": "Sr. Director, Network Operations"
 },
 "/job/Cork/Director--Business-Intelligence---HRBR_JR0157169": {
@@ -7155,13 +7299,13 @@
 "near": [
 "Cork"
 ],
-"seen": 1798058324,
+"seen": 1798124252,
 "title": "Director, Business Intelligence"
 },
 "/job/Cork/Director--Information-Protection_JR0152924": {
 "id": "JR0152924",
 "loc": "Cork",
-"seen": 1798058324,
+"seen": 1798124121,
 "title": "Director, Information Protection"
 },
 "/job/Cork/Director--Master-Data--Delivery-_JR0156576": {
@@ -7171,13 +7315,13 @@
 "near": [
 "Cork"
 ],
-"seen": 1798038408,
+"seen": 1798124274,
 "title": "Director, Master Data (Delivery)"
 },
 "/job/Irving-TX-USA---6555-North-State-Highway-161-P001/Sr-Director--Market-Research_JR0159561": {
 "id": "JR0159561",
 "loc": "4 Locations",
-"seen": 1798058324,
+"seen": 1798124270,
 "title": "Sr. Director, Market Research"
 },
 "/job/Irving-TX-USA---6555-North-State-Highway-161-P001/Sr-Director--Strategic-Operations---Innovation_JR0157637": {
@@ -7207,13 +7351,13 @@
 "checked": 1797892638,
 "id": "JR0157637",
 "loc": "4 Locations",
-"seen": 1798037992,
+"seen": 1798124007,
 "title": "Sr. Director, Strategic Operations & Innovation"
 },
 "/job/London/Director--Sourcing---Supplier-Relations_JR0156577": {
 "id": "JR0156577",
 "loc": "London",
-"seen": 1798058324,
+"seen": 1798124121,
 "title": "Director, Sourcing & Supplier Relations"
 },
 "/job/Richmond-VA-USA---9954-Mayland-Drive-G100/Director-Quality-Assurance_JR0158433": {
@@ -7224,7 +7368,7 @@
 "Richmond, VA, USA - 9954 Mayland Drive (G100)",
 "USA, GA, Alpharetta"
 ],
-"seen": 1798058324,
+"seen": 1798124121,
 "title": "Director Quality Assurance"
 },
 "/job/Sr-Director--Precision-Medicine-Group-Integration-Strategy---Value-Capture_JR0158895-1": {
@@ -7249,7 +7393,7 @@
 "checked": 1797892697,
 "id": "JR0158895",
 "loc": "",
-"seen": 1798037992,
+"seen": 1798124007,
 "title": "Sr. Director, Precision Medicine Group Integration Strategy & Value Capture"
 },
 "/job/USA-IL-Remote/Director--Product-Implementation---Development--RetinaOS_JR0157978": {
@@ -7275,13 +7419,13 @@
 "checked": 1797951998,
 "id": "JR0157978",
 "loc": "2 Locations",
-"seen": 1798038388,
+"seen": 1798124264,
 "title": "Director, Product Implementation & Development, RetinaOS"
 },
 "/job/USA-NC-Cary/Director--Rare-Disease-Operations_JR0147676": {
 "id": "JR0147676",
 "loc": "3 Locations",
-"seen": 1798058324,
+"seen": 1798124121,
 "title": "Director, Rare Disease Operations"
 },
 "/job/USA-NC-Cary/Sr-Director---Market-Readiness-and-Insights_JR0156166-1": {
@@ -7307,13 +7451,19 @@
 "checked": 1797891963,
 "id": "JR0156166",
 "loc": "2 Locations",
-"seen": 1798038394,
+"seen": 1798124270,
 "title": "Sr. Director | Market Readiness and Insights"
+},
+"/job/USA-PA-Remote/Director-of-Enterprise-Accounts--East-Coast-_JR0154301": {
+"id": "JR0154301",
+"loc": "13 Locations",
+"seen": 1798124245,
+"title": "Director of Enterprise Accounts (East Coast)"
 },
 "/job/USA-TX-Irving/Director--CP-H-Economic-Model_JR0157297-1": {
 "id": "JR0157297",
 "loc": "USA, TX, Irving",
-"seen": 1798038394,
+"seen": 1798124270,
 "title": "Director, CP&H Economic Model"
 },
 "/job/USA-TX-Irving/Director--Segment-Strategy--Pharmaceutical-_JR0151164": {
@@ -7341,7 +7491,7 @@
 "checked": 1797891969,
 "id": "JR0151164",
 "loc": "4 Locations",
-"seen": 1798058324,
+"seen": 1798124270,
 "title": "Director, Corporate Strategy"
 },
 "/job/USA-TX-Irving/Director-of-Product--Inventory---Fulfillment-Management_JR0152943": {
@@ -7351,7 +7501,7 @@
 "near": [
 "USA, TX, Irving"
 ],
-"seen": 1798038381,
+"seen": 1798124261,
 "title": "Director of Product, Inventory & Fulfillment Management"
 },
 "/job/USA-TX-Irving/Senior-Director--Data-Governance_JR0158473": {
@@ -7361,7 +7511,7 @@
 "near": [
 "USA, TX, Irving"
 ],
-"seen": 1798058324,
+"seen": 1798124264,
 "title": "Senior Director, Data Governance"
 },
 "/job/USA-TX-Irving/Sr-Director--Strategy---Oncology---Multispecialty_JR0150938-1": {
@@ -7393,7 +7543,7 @@
 "/job/USA-TX-Irving/VP--Medically-Integrated-Dispensing_JR0158518-1": {
 "id": "JR0158518",
 "loc": "USA, TX, Irving",
-"seen": 1798037992,
+"seen": 1798124007,
 "title": "VP, Medically Integrated Dispensing"
 },
 "/job/USA-TX-Remote/Director--RCM-Vendor---Quality-Management_JR0157457": {
@@ -7405,13 +7555,13 @@
 "/job/USA-VA-Richmond/Senior-Director--Risk-Management_JR0158254": {
 "id": "JR0158254",
 "loc": "USA, VA, Richmond",
-"seen": 1798058324,
+"seen": 1798124121,
 "title": "Senior Director, Risk Management"
 },
 "/job/USA-VA-Richmond/Senior-Director-Business-Systems_JR0154628": {
 "id": "JR0154628",
 "loc": "2 Locations",
-"seen": 1798058324,
+"seen": 1798124121,
 "title": "Senior Director Business Systems"
 },
 "/job/USA-VA-Richmond/Sr-Director--Warehouse-Management-Technologies_JR0149391": {
@@ -7423,36 +7573,36 @@
 "/job/VP--Client-Relations--Intrafusion-_JR0158441": {
 "id": "JR0158441",
 "loc": "",
-"seen": 1798037992,
+"seen": 1798124007,
 "title": "VP, Client Relations (Intrafusion)"
 }
 },
 "steps": {
-"newest": 1798038316,
-"q:analytics": 1798038333,
-"q:data": 1798038364,
-"q:data product": 1798038381,
-"q:director": 1798058324,
-"q:informatics": 1798038388,
-"q:insights": 1798038394,
-"q:provider data": 1798038408,
-"q:reporting": 1798038425,
-"q:vice president": 1798037992
+"newest": 1798124245,
+"q:analytics": 1798124252,
+"q:data": 1798124254,
+"q:data product": 1798124261,
+"q:director": 1798124121,
+"q:informatics": 1798124264,
+"q:insights": 1798124270,
+"q:provider data": 1798124274,
+"q:reporting": 1798124277,
+"q:vice president": 1798124007
 },
-"total": 718
+"total": 716
 },
 "medtronic": {
 "posts": {
 "/job/Boston-Massachusetts-United-States-of-America/Director-IT-Clinical---Medical_R82658-1": {
 "id": "R82658",
 "loc": "2 Locations",
-"seen": 1798049872,
+"seen": 1798124054,
 "title": "Director IT-Clinical & Medical"
 },
 "/job/Herzliya-Tel-Aviv-Israel/Director-Enterprise-Accounts---Integrated-Health-Solutions--Israel_R66249-1": {
 "id": "R66249",
 "loc": "Herzliya, Tel Aviv, Israel",
-"seen": 1798037989,
+"seen": 1798124054,
 "title": "Israel Country Director EA & IHS Leader"
 },
 "/job/Minneapolis-Minnesota-United-States-of-America/Sr-Strategic-Planning-Program-Director---Digital-Strategy---Innovation_R81622-1": {
@@ -7478,7 +7628,7 @@
 "checked": 1798049862,
 "id": "R81622",
 "loc": "2 Locations",
-"seen": 1798049857,
+"seen": 1798124054,
 "title": "Sr. Strategic Planning Program Director - Digital Strategy & Innovation"
 },
 "/job/Minneapolis-Minnesota-United-States-of-America/Sr-Strategic-Planning-Program-Director---Enterprise-Tech-Strategy_R81619-1": {
@@ -7504,7 +7654,7 @@
 "checked": 1798049872,
 "id": "R81619",
 "loc": "2 Locations",
-"seen": 1798049857,
+"seen": 1798124054,
 "title": "Sr. Strategic Planning Program Director - Enterprise Tech Strategy"
 },
 "/job/Mounds-View-Minnesota-United-States-of-America/Sr-Strategic-Director--ICT-Integration-Lead_R78833-1": {
@@ -7515,25 +7665,25 @@
 "Mounds View, Minnesota, United States of America",
 "Santa Ana, California, United States of America"
 ],
-"seen": 1798037989,
+"seen": 1798124054,
 "title": "Sr. Strategic Director, ICT Integration Lead"
 },
 "/job/Seoul-Seoul-Korea/Medical-Affairs-Director--MD-_R73437-1": {
 "id": "R73437",
 "loc": "Seoul, Seoul, Korea",
-"seen": 1798049900,
+"seen": 1798124054,
 "title": "Clinical Research and Medical Science Director"
 },
 "/job/Singapore-Singapore-Singapore/Commercial-Development-Director--MedSurgical_R80305-1": {
 "id": "R80305",
 "loc": "Singapore, Singapore, Singapore",
-"seen": 1798037989,
+"seen": 1798124054,
 "title": "Commercial Development Director, MedSurgical"
 },
 "/job/State-of-Texas-United-States-of-America/Enterprise-Account-Sr-Director-HCA_R84122-1": {
 "id": "R84122",
 "loc": "State of Texas, United States of America",
-"seen": 1798037989,
+"seen": 1798124054,
 "title": "Enterprise Account Sr. Director HCA"
 }
 },
@@ -7542,12 +7692,12 @@
 "q:analytics": 1798049872,
 "q:data": 1798049881,
 "q:data product": 1798049885,
-"q:director": 1798037989,
+"q:director": 1798124054,
 "q:informatics": 1798049897,
 "q:insights": 1798049900,
 "q:provider data": 1798049912,
 "q:reporting": 1798049921,
-"q:vice president": 1798038444
+"q:vice president": 1798124911
 },
 "total": 679
 },
@@ -7556,7 +7706,7 @@
 "/job/DNU---System-Services-Building-West/Program-Director--Trauma-Service-Line--Hybrid-_100179753-1": {
 "id": "100179753",
 "loc": "DNU - System Services Building West",
-"seen": 1798038120,
+"seen": 1798124337,
 "title": "Program Director, Trauma Service Line (Hybrid)"
 },
 "/job/Medical-Plaza-North/VP--Enterprise-Experience-Technology_100190178": {
@@ -7572,7 +7722,7 @@
 "near": [
 "Medical Plaza North"
 ],
-"seen": 1798048383,
+"seen": 1798124337,
 "title": "VP, Innovation and AI"
 },
 "/job/Memorial-City-Hospital/Director--EST-Financial-Management_100185685": {
@@ -7594,25 +7744,25 @@
 "/job/Pearland-Hospital/Imaging-Director--Pearland-Hospital_100187445": {
 "id": "100187445",
 "loc": "Pearland Hospital",
-"seen": 1798037825,
+"seen": 1798123919,
 "title": "Imaging Director, Pearland Hospital"
 },
 "/job/Southeast-Hospital/Director-of-Cardiovascular-Services_100187296": {
 "id": "100187296",
 "loc": "2 Locations",
-"seen": 1798037825,
+"seen": 1798123919,
 "title": "RN, Director of Cardiovascular Services (Southeast & Pearland)"
 },
 "/job/Southeast-Hospital/RN---Director-of-Surgical-Services_100190001": {
 "id": "100190001",
 "loc": "Southeast Hospital",
-"seen": 1798037825,
+"seen": 1798123919,
 "title": "RN - Director of Surgical Services"
 },
 "/job/TMCChildrens-Hospital/Director--Clinical-Education----Professional-Development---TMC_100182036": {
 "id": "100182036",
 "loc": "TMC/Children's Hospital",
-"seen": 1798037825,
+"seen": 1798123919,
 "title": "Director, Clinical Education &  Professional Development - TMC"
 },
 "/job/TMCChildrens-Hospital/Director--Transplant-Financial-Services--Onsite-_100188725": {
@@ -7627,36 +7777,63 @@
 "q:analytics": 1798048314,
 "q:data": 1798048350,
 "q:data product": 1798048353,
-"q:director": 1798037825,
+"q:director": 1798123919,
 "q:informatics": 1798048356,
 "q:insights": 1798048359,
 "q:provider data": 1798048383,
 "q:reporting": 1798048401,
-"q:vice president": 1798038120
+"q:vice president": 1798124337
 },
 "total": 731
 },
 "merative": {
-"posts": {},
+"posts": {
+"/job/Remote--United-States/Portfolio-Manager--Technology-Product-Management_JR01771": {
+"cand": {
+"board": "merative",
+"company": "Merative",
+"eligibility": [],
+"excerpt": "Merge medical imaging solutions, offered by Merative, combine intelligent, scalable imaging workflow tools with deep and broad expertise to help healthcare organizations improve their confidence in patient outcomes and optimize care delivery\nMerge is one of the most widely deployed medical imaging platforms in the world. Health systems, cardiology practices, and reading centers rely on us to store, move, and read imaging across the enterprise. Cardiology is one of our strongest franchises \u2014 anchored by a market-leading position in hemodynamics \u2014 and we are extending it across the full cardiology suite and onto the cloud. This role owns where that portfolio goes next. \nThe opportunity \nCardiology is one of Merge\u2019s clearest opportunities to lead a market. This role owns the cardiology portfolio as a business: the strategy to grow it, the roadmap to modernize it, and the commercial tactics \u2014 adoption, cloud migration, pricing, and packaging \u2014 that turn a strong market position into revenue and reference customers. You will report directly to the VP, Product, and lead a cross-functional effort spanning product, engineering, design, marketing, and sales. \nThis is a market-leader role. We are looking for someone who thinks like a general manager \u2014 equally comfortable setting product direction, shaping a pricing model, and standing in front of a cardiology customer. \n Product Portfoli",
+"id": "wd-merative-JR01771",
+"locations": [
+"Remote \u2013 United States",
+"Mississauga, Ontario"
+],
+"pay": [
+"$164,800.00 - $247,200"
+],
+"posted": "2026-12-23",
+"source": "workday-merative",
+"title": "Director, Technology Product Management",
+"url": "https://merative.wd12.myworkdayjobs.com/External_Career_Site/job/Remote--United-States/Portfolio-Manager--Technology-Product-Management_JR01771",
+"workplace": "Remote"
+},
+"checked": 1798123836,
+"id": "JR01771",
+"loc": "2 Locations",
+"seen": 1798123835,
+"title": "Director, Technology Product Management"
+}
+},
 "steps": {
-"all": 1798058328,
+"all": 1798123835,
 "q:director": 1797891850,
 "q:vice president": 1797891857
 },
-"total": 28
+"total": 26
 },
 "mercy": {
 "posts": {
 "/job/Mercy-Clinics-of-Springfield-and-Communities/Exec-Director---Foundation_JR279032": {
 "id": "JR279032",
 "loc": "Mercy Clinics of Springfield and Communities",
-"seen": 1798038653,
+"seen": 1798125114,
 "title": "Exec Director - Foundation"
 },
 "/job/Mercy-Hospital-Ardmore/Director---Laboratory-Services_JR280454": {
 "id": "JR280454",
 "loc": "Mercy Hospital Ardmore",
-"seen": 1798038187,
+"seen": 1798124519,
 "title": "Director - Laboratory Services"
 },
 "/job/Mercy-Hospital-Oklahoma-City/Vice-President---Operations_JR281556": {
@@ -7674,7 +7851,7 @@
 "/job/Mercy-Hospital-St-Louis/Executive-Director-Surgical-Service_JR253740": {
 "id": "JR253740",
 "loc": "Mercy Hospital St Louis",
-"seen": 1798051031,
+"seen": 1798125114,
 "title": "Executive Director Surgical Service"
 },
 "/job/Mercy-Joplin/Executive-Director---Quality---Safety--Mercy-Joplin-Community-_JR274805": {
@@ -7693,12 +7870,12 @@
 "q:analytics": 1798051022,
 "q:data": 1798051027,
 "q:data product": 1798051031,
-"q:director": 1798038187,
+"q:director": 1798124519,
 "q:informatics": 1798051034,
 "q:insights": 1798051037,
 "q:provider data": 1798051040,
 "q:reporting": 1798051043,
-"q:vice president": 1798038653
+"q:vice president": 1798125114
 },
 "total": 2000
 },
@@ -7707,24 +7884,24 @@
 "/job/Remote---USA/Director--Shared-Services_JR118040": {
 "id": "JR118040",
 "loc": "Remote - USA",
-"seen": 1798048324,
+"seen": 1798124202,
 "title": "Director, Shared Services"
 }
 },
 "steps": {
 "all": 1798048225,
-"newest": 1798048307,
-"q:analytics": 1798048310,
-"q:data": 1798048312,
-"q:data product": 1798048315,
-"q:director": 1798048224,
-"q:informatics": 1798048318,
-"q:insights": 1798048321,
-"q:provider data": 1798048324,
-"q:reporting": 1798048327,
-"q:vice president": 1798048224
+"newest": 1798124066,
+"q:analytics": 1798124069,
+"q:data": 1798124072,
+"q:data product": 1798124075,
+"q:director": 1798123857,
+"q:informatics": 1798124078,
+"q:insights": 1798124199,
+"q:provider data": 1798124202,
+"q:reporting": 1798124205,
+"q:vice president": 1798123860
 },
-"total": 87
+"total": 89
 },
 "modmed": {
 "posts": {
@@ -7735,7 +7912,7 @@
 "near": [
 "Hyderabad, India"
 ],
-"seen": 1798058322,
+"seen": 1798124352,
 "title": "Director, RCM Digital Innovation"
 },
 "/job/Hyderabad-India/Director--RCM-Performance---Enablement_R5332": {
@@ -7745,7 +7922,7 @@
 "near": [
 "Hyderabad, India"
 ],
-"seen": 1798058322,
+"seen": 1798124352,
 "title": "Director, RCM Performance & Enablement"
 },
 "/job/Remote---USA/Senior-Director--Demand-Generation_R5333": {
@@ -7769,30 +7946,30 @@
 "checked": 1797891860,
 "id": "R5333",
 "loc": "2 Locations",
-"seen": 1798058322,
+"seen": 1798124204,
 "title": "Senior Director, Demand Generation"
 }
 },
 "steps": {
-"newest": 1798048363,
-"q:analytics": 1798048366,
-"q:data": 1798048369,
-"q:data product": 1798048372,
-"q:director": 1798058322,
-"q:informatics": 1798048375,
-"q:insights": 1798048378,
-"q:provider data": 1798048381,
-"q:reporting": 1798048399,
-"q:vice president": 1798058323
+"newest": 1798124195,
+"q:analytics": 1798124198,
+"q:data": 1798124201,
+"q:data product": 1798124204,
+"q:director": 1798123947,
+"q:informatics": 1798124207,
+"q:insights": 1798124210,
+"q:provider data": 1798124349,
+"q:reporting": 1798124352,
+"q:vice president": 1798123950
 },
-"total": 98
+"total": 100
 },
 "multicare": {
 "posts": {
 "/job/Remote-USA/Director-Labor-Relations_JR87797-1": {
 "id": "Remote, USA",
 "loc": "",
-"seen": 1798051015,
+"seen": 1798124504,
 "title": "Director Labor Relations"
 }
 },
@@ -7801,12 +7978,12 @@
 "q:analytics": 1798050998,
 "q:data": 1798051001,
 "q:data product": 1798051004,
-"q:director": 1798038183,
+"q:director": 1798124504,
 "q:informatics": 1798051007,
 "q:insights": 1798051009,
 "q:provider data": 1798051013,
 "q:reporting": 1798051015,
-"q:vice president": 1798038647
+"q:vice president": 1798125099
 },
 "total": 1438
 },
@@ -7832,7 +8009,7 @@
 "checked": 1797951911,
 "id": "R-101857",
 "loc": "Remote GA",
-"seen": 1798038760,
+"seen": 1798124648,
 "title": "Director, Revenue Cycle Management Operations"
 },
 "/job/Remote-GA/Director--Product-Management-Data---Analytics_R-101835": {
@@ -7855,7 +8032,7 @@
 "checked": 1797951951,
 "id": "R-101835",
 "loc": "Remote GA",
-"seen": 1798038760,
+"seen": 1798124648,
 "title": "Director, Product Management Data & Analytics"
 },
 "/job/Remote-GA/VP--Clinical-Affairs---Patient-Safety_R-101820": {
@@ -7878,7 +8055,7 @@
 "checked": 1797952186,
 "id": "R-101820",
 "loc": "Remote GA",
-"seen": 1798038760,
+"seen": 1798124648,
 "title": "VP, Clinical Affairs & Patient Safety"
 },
 "/job/Remote-GA/VP--RCM-Implementation---Integration_R-101833": {
@@ -7901,7 +8078,7 @@
 "checked": 1797952243,
 "id": "R-101833",
 "loc": "Remote GA",
-"seen": 1798038760,
+"seen": 1798124648,
 "title": "Vice President, Revenue Cycle Management Implementation & Integration"
 },
 "/job/Remote-GA/Vice-President--Client-Management_R-101825": {
@@ -7912,12 +8089,12 @@
 }
 },
 "steps": {
-"all": 1798038760,
+"all": 1798124648,
 "newest": 1798038751,
 "q:director": 1798037737,
 "q:vice president": 1798038038
 },
-"total": 35
+"total": 34
 },
 "ntst": {
 "posts": {},
@@ -7926,12 +8103,12 @@
 "q:analytics": 1798049551,
 "q:data": 1798049554,
 "q:data product": 1798049557,
-"q:director": 1798037922,
+"q:director": 1798123892,
 "q:informatics": 1798049561,
 "q:insights": 1798049563,
 "q:provider data": 1798049566,
 "q:reporting": 1798049569,
-"q:vice president": 1798038410
+"q:vice president": 1798124852
 },
 "total": 55
 },
@@ -7940,7 +8117,7 @@
 "/job/New-Orleans---New-Orleans-Region---Louisiana/Surgical-Director-of-Cardiothoracic-Transplant_REQ_00251873": {
 "id": "REQ_00251873",
 "loc": "New Orleans - New Orleans Region - Louisiana",
-"seen": 1798038180,
+"seen": 1798124476,
 "title": "Surgical Director of Cardiothoracic Transplant"
 }
 },
@@ -7949,12 +8126,12 @@
 "q:analytics": 1798050974,
 "q:data": 1798050977,
 "q:data product": 1798050980,
-"q:director": 1798038180,
+"q:director": 1798124476,
 "q:informatics": 1798050983,
 "q:insights": 1798050986,
 "q:provider data": 1798050989,
 "q:reporting": 1798050992,
-"q:vice president": 1798038644
+"q:vice president": 1798125086
 },
 "total": 1763
 },
@@ -7967,13 +8144,19 @@
 "near": [
 "Nashville, TN"
 ],
-"seen": 1798050709,
+"seen": 1798124240,
 "title": "Sr. Director, Enterprise AI"
+},
+"/job/United-States/Director--Imaging-Services_R-0000028092-1": {
+"id": "R-0000028092",
+"loc": "United States",
+"seen": 1798124240,
+"title": "Director, Imaging Services"
 },
 "/job/United-States/Director--Phase-I-Program-Development_R-0000025753": {
 "id": "R-0000025753",
 "loc": "United States",
-"seen": 1798050700,
+"seen": 1798124240,
 "title": "Director, Phase I Program Development"
 },
 "/job/United-States/Director--RCM-Products_R-0000026941": {
@@ -7996,7 +8179,7 @@
 "checked": 1797952720,
 "id": "R-0000026941",
 "loc": "United States",
-"seen": 1798050709,
+"seen": 1798124240,
 "title": "Director, RCM Products"
 },
 "/job/United-States/Sr-Director--Clinical-Products_R-0000027689": {
@@ -8019,7 +8202,7 @@
 "checked": 1797952763,
 "id": "R-0000027689",
 "loc": "United States",
-"seen": 1798050679,
+"seen": 1798124240,
 "title": "Sr. Director, Clinical Products"
 }
 },
@@ -8028,12 +8211,12 @@
 "q:analytics": 1798050661,
 "q:data": 1798050664,
 "q:data product": 1798050673,
-"q:director": 1798038110,
+"q:director": 1798124240,
 "q:informatics": 1798050679,
 "q:insights": 1798050693,
 "q:provider data": 1798050700,
 "q:reporting": 1798050709,
-"q:vice president": 1798038565
+"q:vice president": 1798124974
 },
 "total": 50
 },
@@ -8042,13 +8225,13 @@
 "/job/DRC-Kinshasa-Country-Program-Office/Project-Director--Project-Lead-and-Senior-Technical-Assistance-Advisor-to-the-CCSR--Project-Delivery-Unit_JR2979": {
 "id": "JR2979",
 "loc": "DRC, Kinshasa Country Program Office",
-"seen": 1798050484,
+"seen": 1798124161,
 "title": "Project Director, Project Lead and Senior Technical Assistance Advisor to the CCSR, Delivery Unit"
 },
 "/job/Nigeria-Abuja-Project-Office/Regional-HUB---Country-Director--West-Central-Africa_JR2636": {
 "id": "JR2636",
 "loc": "Nigeria, Abuja Project Office",
-"seen": 1798050484,
+"seen": 1798124161,
 "title": "Regional HUB & Country Director, West-Central Africa"
 }
 },
@@ -8057,12 +8240,12 @@
 "q:analytics": 1798050432,
 "q:data": 1798050456,
 "q:data product": 1798050459,
-"q:director": 1798038074,
+"q:director": 1798124161,
 "q:informatics": 1798050462,
 "q:insights": 1798050468,
 "q:provider data": 1798050477,
 "q:reporting": 1798050484,
-"q:vice president": 1798038513
+"q:vice president": 1798124935
 },
 "total": 52
 },
@@ -8104,14 +8287,14 @@
 "q:insights": 1798048445,
 "q:provider data": 1798048454,
 "q:reporting": 1798048466,
-"q:vice president": 1798038238
+"q:vice president": 1798124655
 },
 "total": 71
 },
 "pewtrusts": {
 "posts": {},
 "steps": {
-"all": 1798048668,
+"all": 1798124799,
 "newest": 1798048666,
 "q:director": 1798037844,
 "q:vice president": 1798038160
@@ -8136,7 +8319,7 @@
 "Bothell, Washington, United States",
 "Cambridge (US), Massachusetts, United States"
 ],
-"seen": 1798049745,
+"seen": 1798124097,
 "title": "Director, Program Management- Ultrasound New Product Development (Bothell, WA or Cambridge, MA)"
 },
 "/job/Bothell-Washington-United-States/Head-of-Clinical-Affairs--Ultrasound_595264": {
@@ -8148,31 +8331,31 @@
 "/job/Cambridge-US-Massachusetts-United-States/Director--Risk-Management--Cambridge--MA-_594702": {
 "id": "594702",
 "loc": "Cambridge (US), Massachusetts, United States",
-"seen": 1798049745,
+"seen": 1798124097,
 "title": "Director, Insurance Risk Management (Cambridge, MA)"
 },
 "/job/Cambridge-US-Massachusetts-United-States/Head-of-IT---Connected-Care_588915": {
 "id": "588915",
 "loc": "Cambridge (US), Massachusetts, United States",
-"seen": 1798037958,
+"seen": 1798123994,
 "title": "Head of IT \u2014 Connected Care"
 },
 "/job/Cambridge-US-Massachusetts-United-States/Senior-Director--HPM-Commercial-Offerings_593049-1": {
 "id": "593049",
 "loc": "Cambridge (US), Massachusetts, United States",
-"seen": 1798049745,
+"seen": 1798124097,
 "title": "Senior Director, HPM Commercial Offerings"
 },
 "/job/Murrysville-Pennsylvania-United-States/Director--Global-Hospital-Ventilation-Management_594268": {
 "id": "594268",
 "loc": "Murrysville, Pennsylvania, United States",
-"seen": 1798049745,
+"seen": 1798124097,
 "title": "Director, Global Hospital Ventilation Management"
 },
 "/job/Nashville-Tennessee-United-States/Head-of-Rewards-Services-North-America_596855": {
 "id": "596855",
 "loc": "2 Locations",
-"seen": 1798038120,
+"seen": 1798124148,
 "title": "Head of Rewards Services North America, Cambridge / Nashville"
 },
 "/job/Shanghai/Head-of-AI-Philips-China_590631": {
@@ -8182,29 +8365,29 @@
 "near": [
 "Shanghai"
 ],
-"seen": 1798038054,
+"seen": 1798124135,
 "title": "Head of AI Philips China"
 },
 "/job/United-States-of-America---Home-Based-United-States/Director--Corporate-Dental-Accounts_596542-1": {
 "id": "596542",
 "loc": "United States of America - Home Based, United States",
-"seen": 1798049745,
+"seen": 1798124097,
 "title": "Director, Corporate Dental Accounts"
 }
 },
 "steps": {
-"newest": 1798048754,
-"q:analytics": 1798048765,
-"q:data": 1798038040,
-"q:data product": 1798038054,
-"q:director": 1798049745,
-"q:informatics": 1798038086,
-"q:insights": 1798038120,
-"q:provider data": 1798038130,
-"q:reporting": 1798038134,
-"q:vice president": 1798037958
+"newest": 1798124575,
+"q:analytics": 1798124590,
+"q:data": 1798124128,
+"q:data product": 1798124135,
+"q:director": 1798124097,
+"q:informatics": 1798124138,
+"q:insights": 1798124148,
+"q:provider data": 1798124151,
+"q:reporting": 1798124158,
+"q:vice president": 1798123994
 },
-"total": 716
+"total": 725
 },
 "phreesia": {
 "posts": {},
@@ -8225,7 +8408,7 @@
 "near": [
 "Boston, MA"
 ],
-"seen": 1798038360,
+"seen": 1798124556,
 "title": "Director, Research Computing, Data & Technology"
 },
 "/job/Canton-MA/Director--Affordability_R9597": {
@@ -8235,7 +8418,7 @@
 "near": [
 "Canton, MA"
 ],
-"seen": 1798038360,
+"seen": 1798124556,
 "title": "Director, Affordability"
 },
 "/job/Canton-MA/Director-Medicare-Stars-Strategy_R9501": {
@@ -8261,27 +8444,38 @@
 "checked": 1797893073,
 "id": "R9501",
 "loc": "Canton, MA",
-"seen": 1798038360,
+"seen": 1798124556,
 "title": "Director Medicare Stars Strategy"
 }
 },
 "steps": {
-"all": 1798038360,
+"all": 1798124556,
 "newest": 1797964612,
 "q:director": 1797962022,
 "q:vice president": 1797952267
 },
-"total": 39
+"total": 40
 },
 "premera": {
-"posts": {},
+"posts": {
+"/job/Mountlake-Terrace-WA/Director--Claims-Operations_R29331": {
+"checked": 1798124611,
+"id": "R29331",
+"loc": "Mountlake Terrace WA",
+"near": [
+"Mountlake Terrace WA"
+],
+"seen": 1798124553,
+"title": "Director, Claims Operations"
+}
+},
 "steps": {
-"all": 1798038354,
+"all": 1798124553,
 "newest": 1797964606,
 "q:director": 1797962014,
 "q:vice president": 1797952246
 },
-"total": 20
+"total": 19
 },
 "premierinc": {
 "posts": {
@@ -8514,12 +8708,12 @@
 "near": [
 "New York, New York"
 ],
-"seen": 1798038368,
+"seen": 1798124574,
 "title": "Senior Director, Product & Member Journey Analytics"
 }
 },
 "steps": {
-"all": 1798038368,
+"all": 1798124574,
 "newest": 1797964882,
 "q:director": 1797962087,
 "q:vice president": 1797952334
@@ -8563,7 +8757,7 @@
 "q:insights": 1798049139,
 "q:provider data": 1798049142,
 "q:reporting": 1798049146,
-"q:vice president": 1798038374
+"q:vice president": 1798124779
 },
 "total": 448
 },
@@ -8572,12 +8766,12 @@
 "/job/Washington-DC-DC-Metro-Area/Director--China-Research-Center--and-Distinguished-Chair-in-China-Research_R3568": {
 "id": "Regular",
 "loc": "3 Locations",
-"seen": 1798038314,
+"seen": 1798124543,
 "title": "Director, China Research Center, and Distinguished Tang Chair in China Research"
 }
 },
 "steps": {
-"all": 1798038314,
+"all": 1798124543,
 "newest": 1797964442,
 "q:director": 1797961946,
 "q:vice president": 1797952186
@@ -8589,21 +8783,21 @@
 "/job/US-Field-Non-Sales-Remote-Workforce/Director--Delivery---Deployment-Excellence_JR_054639-1": {
 "id": "JR_054639",
 "loc": "US Field Non-Sales (Remote Workforce)",
-"seen": 1798058320,
+"seen": 1798124119,
 "title": "Director, Delivery & Deployment Excellence"
 }
 },
 "steps": {
-"newest": 1798038140,
-"q:analytics": 1798038199,
-"q:data": 1798038202,
-"q:data product": 1798038208,
-"q:director": 1798058320,
-"q:informatics": 1798038265,
-"q:insights": 1798038275,
-"q:provider data": 1798038285,
-"q:reporting": 1798038299,
-"q:vice president": 1798037990
+"newest": 1798124161,
+"q:analytics": 1798124163,
+"q:data": 1798124170,
+"q:data product": 1798124173,
+"q:director": 1798124119,
+"q:informatics": 1798124179,
+"q:insights": 1798124196,
+"q:provider data": 1798124200,
+"q:reporting": 1798124213,
+"q:vice president": 1798124005
 },
 "total": 225
 },
@@ -8617,7 +8811,7 @@
 "Basel",
 "Madrid"
 ],
-"seen": 1798038488,
+"seen": 1798124365,
 "title": "Head of Content Product Suite"
 },
 "/job/Basel/Head-of-Customer-Engagement-Products--Pharma-Commercial_202612-131645": {
@@ -8628,7 +8822,7 @@
 "Basel",
 "Madrid"
 ],
-"seen": 1798038488,
+"seen": 1798124365,
 "title": "Head of Customer Engagement Products, Pharma Commercial"
 },
 "/job/Basel/Head-of-EvGen--Access--Pricing---Portfolio-Insights-Product-Suite_202612-131423": {
@@ -8639,7 +8833,7 @@
 "Basel",
 "Madrid"
 ],
-"seen": 1798038488,
+"seen": 1798124365,
 "title": "Head of EvGen, Access, Pricing & Portfolio Insights Product Suite"
 },
 "/job/Basel/Head-of-Insights---Analytics-Products--Pharma-Commercial_202612-131656": {
@@ -8650,7 +8844,7 @@
 "Basel",
 "Madrid"
 ],
-"seen": 1798038468,
+"seen": 1798124365,
 "title": "Head of Insights & Analytics Products, Pharma Commercial"
 },
 "/job/Ho-Chi-Minh/Head-of-Commercial-Excellence_202612-132967": {
@@ -8659,32 +8853,54 @@
 "seen": 1797952071,
 "title": "Head of Commercial Excellence"
 },
+"/job/Indianapolis/Director--Strategic-Customer-Solutions_202612-131201-1": {
+"checked": 1798123984,
+"id": "202612-131201",
+"loc": "Indianapolis",
+"near": [
+"Indianapolis"
+],
+"seen": 1798124326,
+"title": "Director, Strategic Customer Solutions"
+},
+"/job/Penzberg/Head-of-Bioprocess-Research--w-m-d-_202612-130994-1": {
+"id": "202612-130994",
+"loc": "Penzberg",
+"seen": 1798124286,
+"title": "Head of Bioprocess Research (f/m/d)"
+},
 "/job/Sao-Paulo/Commercial-Director_202612-131988": {
 "id": "202612-131988",
 "loc": "Sao Paulo",
-"seen": 1798037822,
+"seen": 1798123828,
 "title": "Commercial Director"
 },
 "/job/Shanghai/Vice-President---Medical-Affairs_202610-127689": {
 "id": "202610-127689",
 "loc": "Shanghai",
-"seen": 1798038013,
+"seen": 1798124017,
 "title": "Vice President - Medical Affairs"
+},
+"/job/Tucson/PHCS-Partnering-Director_202612-131713-1": {
+"id": "202612-131713",
+"loc": "5 Locations",
+"seen": 1798123828,
+"title": "PHCS Partnering Director"
 }
 },
 "steps": {
-"newest": 1798038453,
-"q:analytics": 1798038455,
-"q:data": 1798038458,
-"q:data product": 1798038461,
-"q:director": 1798037822,
-"q:informatics": 1798038468,
-"q:insights": 1798038474,
-"q:provider data": 1798038488,
-"q:reporting": 1798038501,
-"q:vice president": 1798038013
+"newest": 1798124279,
+"q:analytics": 1798124286,
+"q:data": 1798124289,
+"q:data product": 1798124299,
+"q:director": 1798123828,
+"q:informatics": 1798124302,
+"q:insights": 1798124326,
+"q:provider data": 1798124365,
+"q:reporting": 1798124375,
+"q:vice president": 1798124017
 },
-"total": 1268
+"total": 1274
 },
 "rwjf": {
 "posts": {},
@@ -8705,7 +8921,7 @@
 "near": [
 "Home Office - California"
 ],
-"seen": 1798058428,
+"seen": 1798123950,
 "title": "Vice President, Engagement & Loyalty CXO"
 },
 "/job/Long-Beach-CA/Director--Value-Based-Care-Network---Operations-Strategy_JR3666": {
@@ -8715,7 +8931,7 @@
 "near": [
 "Long Beach, CA"
 ],
-"seen": 1798058428,
+"seen": 1798123950,
 "title": "Director, Value Based Care Network & Operations Strategy"
 },
 "/job/Long-Beach-CA/Director--Value-Based-Care-Partner-Success_JR3664": {
@@ -8725,7 +8941,7 @@
 "near": [
 "Long Beach, CA"
 ],
-"seen": 1798058428,
+"seen": 1798123950,
 "title": "Director, Value Based Care Partner Success"
 },
 "/job/Long-Beach-CA/Director-Market-Performance_JR3624": {
@@ -8735,7 +8951,7 @@
 "near": [
 "Long Beach, CA"
 ],
-"seen": 1798058428,
+"seen": 1798123950,
 "title": "Director Market Performance"
 },
 "/job/Long-Beach-Office-3800/Director--Forward-Deployed-AI-Transformation_JR3220": {
@@ -8745,7 +8961,7 @@
 "near": [
 "Long Beach Office 3800"
 ],
-"seen": 1798058428,
+"seen": 1798123950,
 "title": "Director, Forward-Deployed AI Transformation"
 },
 "/job/Long-Beach-Office-3800/Senior-Director--Vendor-Management_JR3865": {
@@ -8755,23 +8971,23 @@
 "near": [
 "Long Beach Office 3800"
 ],
-"seen": 1798058428,
+"seen": 1798123950,
 "title": "Senior Director, Vendor Management"
 }
 },
 "steps": {
-"all": 1798058428,
-"q:director": 1798058327,
-"q:vice president": 1798058329
+"all": 1798123950,
+"q:director": 1798123836,
+"q:vice president": 1798123838
 },
-"total": 99
+"total": 101
 },
 "sentara": {
 "posts": {
 "/job/Norfolk-VA/Chief-Financial-Officer---Norfolk-General-Hospital_JR-109259-1": {
 "id": "JR-109259",
 "loc": "Norfolk, VA",
-"seen": 1798038101,
+"seen": 1798124209,
 "title": "Chief Financial Officer - Norfolk General Hospital"
 },
 "/job/Norfolk-VA/Director-of-Quality-and-Patient-Safety_JR-109137": {
@@ -8781,7 +8997,7 @@
 "near": [
 "Norfolk, VA"
 ],
-"seen": 1798038101,
+"seen": 1798124209,
 "title": "Director of Quality and Patient Safety"
 },
 "/job/Norfolk-VA/Director-of-Quality-and-Patient-Safety_JR-109145": {
@@ -8791,7 +9007,7 @@
 "near": [
 "Norfolk, VA"
 ],
-"seen": 1798038101,
+"seen": 1798124209,
 "title": "Director of Quality and Patient Safety"
 }
 },
@@ -8800,12 +9016,12 @@
 "q:analytics": 1798050540,
 "q:data": 1798050545,
 "q:data product": 1798050552,
-"q:director": 1798038101,
+"q:director": 1798124209,
 "q:informatics": 1798050554,
 "q:insights": 1798050561,
 "q:provider data": 1798050564,
 "q:reporting": 1798050573,
-"q:vice president": 1798038541
+"q:vice president": 1798124940
 },
 "total": 2000
 },
@@ -8818,7 +9034,7 @@
 "near": [
 "Andover, MA"
 ],
-"seen": 1798038851,
+"seen": 1798124131,
 "title": "Head of Product AI"
 },
 "/job/Andover-MA/IT-Director--BRM-Customer-Care_R92674": {
@@ -8835,31 +9051,31 @@
 "POL - Wroclaw",
 "UK - Watford"
 ],
-"seen": 1798038839,
+"seen": 1798123848,
 "title": "Enterprise AI  Product Management Director"
 },
 "/job/UAE---DUBAI/Key-Accounts-Director--Emerging-Markets_R93168": {
 "id": "R93168",
 "loc": "UAE - DUBAI",
-"seen": 1798037743,
+"seen": 1798123848,
 "title": "Key Accounts Director, Emerging Markets"
 },
 "/job/US---Columbia-MD/Senior-Director--Biologics-R-D_R93227-1": {
 "id": "R93227",
 "loc": "US - Columbia MD",
-"seen": 1798037743,
+"seen": 1798123848,
 "title": "Senior Director, Biologics R&D"
 },
 "/job/US---Field/Area-Vice-President--Advanced-Wound-Biologics---East_R93096": {
 "id": "R93096",
 "loc": "US - Field",
-"seen": 1798038053,
+"seen": 1798124131,
 "title": "Area Vice President, Advanced Wound Biologics - East"
 },
 "/job/US---Field/Director--AWM-Clinical-Resources_R93507": {
 "id": "R93507",
 "loc": "US - Field",
-"seen": 1798038851,
+"seen": 1798124131,
 "title": "Director, AWM Clinical Resources"
 }
 },
@@ -8868,12 +9084,12 @@
 "q:analytics": 1798038839,
 "q:data": 1798038842,
 "q:data product": 1798038845,
-"q:director": 1798037743,
+"q:director": 1798123848,
 "q:informatics": 1798038848,
 "q:insights": 1798038851,
 "q:provider data": 1798038854,
 "q:reporting": 1798038857,
-"q:vice president": 1798038053
+"q:vice president": 1798124131
 },
 "total": 399
 },
@@ -8882,43 +9098,43 @@
 "/job/Amsterdam-Netherlands/Executive-Assistant-to-PV-EMEA-Senior-Business-Unit-Director_R578848": {
 "id": "R578848",
 "loc": "Amsterdam, Netherlands",
-"seen": 1798049982,
+"seen": 1798124073,
 "title": "Executive Assistant to PV EMEA Senior Business Unit Director"
 },
 "/job/Duisburg-Germany/Assistenz--m-w-d--Senior-Business-Unit-Director-T-E-GSA_R580324": {
 "id": "R580324",
 "loc": "Duisburg, Germany",
-"seen": 1798038002,
+"seen": 1798124073,
 "title": "Assistenz (m/w/d) Senior Business Unit Director DACH"
 },
 "/job/Freiburg-Germany/Director-Operations--m-f-d----Freiburg---Stetten_R569127": {
 "id": "R569127",
 "loc": "Freiburg, Germany",
-"seen": 1798038002,
+"seen": 1798124073,
 "title": "Director Operations (m/f/d) \u2013 Freiburg / Stetten"
 },
 "/job/Hamilton-Canada/Director--Integrated-Business-Planning_R578297": {
 "id": "R578297",
 "loc": "Hamilton, Canada",
-"seen": 1798038002,
+"seen": 1798124073,
 "title": "Director, Integrated Business Planning"
 },
 "/job/Lansing-Michigan/Director--Global-Facility-Management_R576829": {
 "id": "R576829",
 "loc": "Lansing, Michigan",
-"seen": 1798038460,
+"seen": 1798124914,
 "title": "Director, Global Facility Management"
 },
 "/job/Portage-Michigan/Director--Sourcing_R574750": {
 "id": "R574750",
 "loc": "Portage, Michigan",
-"seen": 1798038002,
+"seen": 1798124073,
 "title": "Director, Sourcing"
 },
 "/job/Taipei-Taiwan/Commercial-Director--Taiwan_R576183-1": {
 "id": "R576183",
 "loc": "Taipei, Taiwan",
-"seen": 1798038002,
+"seen": 1798124073,
 "title": "Commercial Director, Taiwan"
 }
 },
@@ -8927,12 +9143,12 @@
 "q:analytics": 1798049942,
 "q:data": 1798049951,
 "q:data product": 1798049954,
-"q:director": 1798038002,
+"q:director": 1798124073,
 "q:informatics": 1798049966,
 "q:insights": 1798049972,
 "q:provider data": 1798049982,
 "q:reporting": 1798049988,
-"q:vice president": 1798038460
+"q:vice president": 1798124914
 },
 "total": 1377
 },
@@ -8960,7 +9176,7 @@
 "checked": 1797891901,
 "id": "REQ3292",
 "loc": "United States",
-"seen": 1798058320,
+"seen": 1798123863,
 "title": "Director Product Innovation, Interoperability"
 },
 "/job/United-States/VP-Business-Technology-Solutions-and-Customer-Operations_REQ3290-1": {
@@ -8985,12 +9201,12 @@
 "checked": 1797891907,
 "id": "REQ3290",
 "loc": "United States",
-"seen": 1798058320,
+"seen": 1798123863,
 "title": "VP Business Technology Solutions and Customer Operations"
 }
 },
 "steps": {
-"all": 1798058320,
+"all": 1798123863,
 "newest": 1797891939,
 "q:director": 1797891844,
 "q:vice president": 1797891920
@@ -9002,12 +9218,12 @@
 "/job/California---High-Bluff/Director--Enterprise-Continuous-Improvement_JR101773": {
 "id": "JR101773",
 "loc": "California - High Bluff",
-"seen": 1798058330,
+"seen": 1798123837,
 "title": "Director, Enterprise Continuous Improvement"
 }
 },
 "steps": {
-"all": 1798058330,
+"all": 1798123837,
 "q:director": 1797891851,
 "q:vice president": 1797891858
 },
@@ -9022,7 +9238,7 @@
 "near": [
 "California"
 ],
-"seen": 1798058333,
+"seen": 1798123839,
 "title": "Director, Payer"
 },
 "/job/Director--EHR--Epic--Excellence_JR1535": {
@@ -9047,7 +9263,7 @@
 "checked": 1797891855,
 "id": "JR1535",
 "loc": "",
-"seen": 1798058333,
+"seen": 1798123839,
 "title": "Director, EHR (Epic) Excellence"
 },
 "/job/Implementation-Managing-Director_JR1579-1": {
@@ -9070,7 +9286,7 @@
 "checked": 1798058335,
 "id": "JR1579",
 "loc": "",
-"seen": 1798058333,
+"seen": 1798123839,
 "title": "Managing Director, Implementation Strategy & Leadership"
 },
 "/job/Managed-Services-Managing-Director_JR1580": {
@@ -9093,12 +9309,12 @@
 "checked": 1798058335,
 "id": "JR1580",
 "loc": "",
-"seen": 1798058333,
+"seen": 1798123839,
 "title": "Managing Director, Application Managed Services"
 }
 },
 "steps": {
-"all": 1798058333,
+"all": 1798123839,
 "q:director": 1797891854,
 "q:vice president": 1797891862
 },
@@ -9108,18 +9324,18 @@
 "posts": {},
 "steps": {
 "all": 1798049745,
-"newest": 1798048241,
-"q:analytics": 1798048263,
-"q:data": 1798048288,
-"q:data product": 1798048291,
-"q:director": 1798048222,
-"q:informatics": 1798048294,
-"q:insights": 1798048297,
-"q:provider data": 1798048300,
-"q:reporting": 1798048303,
-"q:vice president": 1798048223
+"newest": 1798123872,
+"q:analytics": 1798123927,
+"q:data": 1798123930,
+"q:data product": 1798123933,
+"q:director": 1798123828,
+"q:informatics": 1798123936,
+"q:insights": 1798123939,
+"q:provider data": 1798124060,
+"q:reporting": 1798124063,
+"q:vice president": 1798123854
 },
-"total": 64
+"total": 65
 },
 "tempus": {
 "posts": {
@@ -9130,13 +9346,13 @@
 "near": [
 "Chicago"
 ],
-"seen": 1798049108,
+"seen": 1798124532,
 "title": "Director, Business Systems, Data & AI"
 },
 "/job/Chicago/Director--Customer-Operations_JR202600904-1": {
 "id": "JR202600904",
 "loc": "Chicago",
-"seen": 1798049066,
+"seen": 1798124532,
 "title": "Director, Customer Operations"
 },
 "/job/Chicago/Director--Product--Agentic-R-D_JR202601374": {
@@ -9149,7 +9365,7 @@
 "Redwood City",
 "New York City"
 ],
-"seen": 1798049084,
+"seen": 1798124532,
 "title": "Director, Product, Agentic R&D"
 },
 "/job/Chicago/Director-of-Forecasting---Predictive-Analytics_JR202601386": {
@@ -9159,7 +9375,7 @@
 "near": [
 "Chicago"
 ],
-"seen": 1798049069,
+"seen": 1798124532,
 "title": "Director of Forecasting & Predictive Analytics"
 },
 "/job/Chicago/Head-of-Data---Apps-Tradeshow---Conference-Strategy--Manager_JR202601288": {
@@ -9197,7 +9413,7 @@
 "/job/Redwood-City/Director--Data-Solutions_JR202601122-1": {
 "id": "JR202601122",
 "loc": "Redwood City",
-"seen": 1798049084,
+"seen": 1798124532,
 "title": "Director, Translational Research"
 },
 "/job/Remote---California/Director--Strategy---Operations---Life-Sciences-AI-Products_JR202601135": {
@@ -9233,19 +9449,19 @@
 "/job/Remote---Illinois/Area-Vice-President--Biotech_JR202600352": {
 "id": "JR202600352",
 "loc": "4 Locations",
-"seen": 1798049108,
+"seen": 1798123982,
 "title": "Account Vice President"
 },
 "/job/Remote---Illinois/Enterprise-Solutions-Director--Veteran-Affairs_JR202600983": {
 "id": "JR202600983",
 "loc": "3 Locations",
-"seen": 1798038293,
+"seen": 1798124532,
 "title": "Enterprise Solutions Director, Veteran Affairs"
 },
 "/job/Remote---New-York/Senior-Vice-President--Medical-Affairs_JR202600673": {
 "id": "JR202600673",
 "loc": "Remote - New York",
-"seen": 1798037919,
+"seen": 1798123982,
 "title": "Senior Vice President, Medical Affairs"
 }
 },
@@ -9254,12 +9470,12 @@
 "q:analytics": 1798049069,
 "q:data": 1798049072,
 "q:data product": 1798049078,
-"q:director": 1798038293,
+"q:director": 1798124532,
 "q:informatics": 1798049081,
 "q:insights": 1798049084,
 "q:provider data": 1798049090,
 "q:reporting": 1798049108,
-"q:vice president": 1798037919
+"q:vice president": 1798123982
 },
 "total": 200
 },
@@ -9268,23 +9484,23 @@
 "/job/Bangkok/Commercial-Operations-Director_R00000689": {
 "id": "R00000689",
 "loc": "Bangkok",
-"seen": 1798038037,
+"seen": 1798124031,
 "title": "Commercial Operations Director"
 }
 },
 "steps": {
-"newest": 1798048248,
-"q:analytics": 1798048254,
-"q:data": 1798048257,
-"q:data product": 1798048260,
-"q:director": 1798038037,
-"q:informatics": 1798048277,
-"q:insights": 1798048287,
-"q:provider data": 1798048300,
-"q:reporting": 1798048314,
-"q:vice president": 1798037885
+"newest": 1798124381,
+"q:analytics": 1798124388,
+"q:data": 1798124391,
+"q:data product": 1798124394,
+"q:director": 1798124031,
+"q:informatics": 1798124397,
+"q:insights": 1798124404,
+"q:provider data": 1798124414,
+"q:reporting": 1798124445,
+"q:vice president": 1798123953
 },
-"total": 105
+"total": 106
 },
 "trinityhealth": {
 "posts": {
@@ -9331,19 +9547,19 @@
 "/job/Loyola-Medicine---Loyola-University-Medical-Center/Director--Clinical-Research-Operations_00709314": {
 "id": "00709314",
 "loc": "Loyola Medicine - Loyola University Medical Center",
-"seen": 1798037968,
+"seen": 1798123996,
 "title": "Director, Clinical Research Operations"
 },
 "/job/MMCIA---MercyOne-Des-Moines-Medical-Center-Central-IA/Director-of-Development-and-Events_00688202-1": {
 "id": "00688202",
 "loc": "MMCIA - MercyOne Des Moines Medical Center Central IA",
-"seen": 1798037968,
+"seen": 1798123996,
 "title": "Director of Development and Events"
 },
 "/job/Mishawaka-Medical-Center---Mishawaka-Indiana/Director---Oncology_00710693": {
 "id": "00710693",
 "loc": "Mishawaka Medical Center - Mishawaka, Indiana",
-"seen": 1798037968,
+"seen": 1798123996,
 "title": "Director - Oncology"
 },
 "/job/Mount-Carmel-East/Director---Critical-Care_00689593-1": {
@@ -9351,6 +9567,12 @@
 "loc": "Mount Carmel East",
 "seen": 1797952374,
 "title": "Director - Critical Care"
+},
+"/job/Saint-Agnes-Medical-Center---Fresno-California/Director-Public-Safety_00714955": {
+"id": "00714955",
+"loc": "Saint Agnes Medical Center - Fresno, California",
+"seen": 1798123996,
+"title": "Director Public Safety"
 },
 "/job/Saint-Francis-Hospital---Hartford-CT/Director-of-Quality---Patient-Safety-RN_00697086": {
 "checked": 1798049745,
@@ -9365,19 +9587,19 @@
 "/job/Saint-Francis-Hospital---Hartford-CT/Executive-Service-Line-Director---Oncology_00680607": {
 "id": "00680607",
 "loc": "Saint Francis Hospital - Hartford, CT",
-"seen": 1798037968,
+"seen": 1798123996,
 "title": "Executive Service Line Director - Oncology"
 },
 "/job/Southern-Pines-North-Carolina/Director-of-Foundation---Philanthropy_00708316": {
 "id": "00708316",
 "loc": "2 Locations",
-"seen": 1798037968,
+"seen": 1798123996,
 "title": "Director of Foundation & Philanthropy"
 },
 "/job/St-Peters-Hospital---Albany-New-York/Director-Lab-Services_00675182-1": {
 "id": "00675182",
 "loc": "St. Peter's Hospital - Albany, New York",
-"seen": 1798037968,
+"seen": 1798123996,
 "title": "Director Lab Services"
 }
 },
@@ -9386,12 +9608,12 @@
 "q:analytics": 1798049655,
 "q:data": 1798049760,
 "q:data product": 1798049766,
-"q:director": 1798037968,
+"q:director": 1798123996,
 "q:informatics": 1798049771,
 "q:insights": 1798049780,
 "q:provider data": 1798049786,
 "q:reporting": 1798049814,
-"q:vice president": 1798038419
+"q:vice president": 1798124904
 },
 "total": 2000
 },
@@ -9420,12 +9642,12 @@
 "checked": 1797891949,
 "id": "R-801661",
 "loc": "The Urban Institute (DC)",
-"seen": 1798058321,
+"seen": 1798123830,
 "title": "Senior Director, AI Studio"
 }
 },
 "steps": {
-"all": 1798058321,
+"all": 1798123830,
 "newest": 1797892028,
 "q:director": 1797891909,
 "q:vice president": 1797891955
@@ -9452,7 +9674,7 @@
 "near": [
 "Raleigh, NC"
 ],
-"seen": 1798058395,
+"seen": 1798123885,
 "title": "Director, Enterprise Data Management"
 },
 "/job/Raleigh-NC/Director-Product-Management---Care-Coordination_JR10760": {
@@ -9462,7 +9684,7 @@
 "near": [
 "Raleigh, NC"
 ],
-"seen": 1798058395,
+"seen": 1798123885,
 "title": "Director Product Management - Care Coordination"
 },
 "/job/Remote---US/Director--RCS-Solutions_JR11157": {
@@ -9487,16 +9709,16 @@
 "checked": 1797891854,
 "id": "JR11157",
 "loc": "Remote - US",
-"seen": 1798058395,
+"seen": 1798123885,
 "title": "Director, RCS Solutions"
 }
 },
 "steps": {
-"all": 1798058395,
-"q:director": 1798058328,
-"q:vice president": 1798058330
+"all": 1798123885,
+"q:director": 1798123836,
+"q:vice president": 1798123838
 },
-"total": 94
+"total": 91
 },
 "vizient": {
 "posts": {
@@ -9507,7 +9729,7 @@
 "near": [
 "Chicago, IL 60607"
 ],
-"seen": 1798048646,
+"seen": 1798124716,
 "title": "Assistant Vice President, Product Strategy & Management \u2013 Healthcare Operations Domain"
 },
 "/job/Chicago-IL-60607/Director--Spend-Management-Services_35884R": {
@@ -9599,7 +9821,7 @@
 "checked": 1797953066,
 "id": "35006R",
 "loc": "4 Locations",
-"seen": 1798048670,
+"seen": 1798124716,
 "title": "Senior Vice President, Enterprise Master Data Management"
 },
 "/job/Chicago-IL-60607/Venture-Program-Management-Sr-Director_36421R-1": {
@@ -9954,7 +10176,7 @@
 "checked": 1797953078,
 "id": "35685R",
 "loc": "Virtual Office",
-"seen": 1798048661,
+"seen": 1798124716,
 "title": "Assistant Vice President, Healthcare Insights"
 },
 "/job/Virtual-Office/Consulting-Director--Indirect-Spend_35723R": {
@@ -10003,13 +10225,13 @@
 "/job/Virtual-Office/Vice-President--Region-Lead----ICM---West-Coast_36716R": {
 "id": "36716R",
 "loc": "Virtual Office",
-"seen": 1798048636,
+"seen": 1798124716,
 "title": "Vice President, Region Lead -  ICM - West Coast"
 },
 "/job/Virtual-Office/Vice-President--Region-Lead---ICM---East-Coast_36721R": {
 "id": "36721R",
 "loc": "Virtual Office",
-"seen": 1798048636,
+"seen": 1798124716,
 "title": "Vice President, Region Lead - ICM - East Coast"
 }
 },
@@ -10023,7 +10245,7 @@
 "q:insights": 1798048661,
 "q:provider data": 1798048670,
 "q:reporting": 1798048682,
-"q:vice president": 1798038286
+"q:vice president": 1798124716
 },
 "total": 268
 },
@@ -10041,12 +10263,12 @@
 "q:analytics": 1798050950,
 "q:data": 1798050953,
 "q:data product": 1798050956,
-"q:director": 1798038177,
+"q:director": 1798124473,
 "q:informatics": 1798050959,
 "q:insights": 1798050962,
 "q:provider data": 1798050965,
 "q:reporting": 1798050968,
-"q:vice president": 1798038638
+"q:vice president": 1798125050
 },
 "total": 1021
 },
@@ -10099,7 +10321,7 @@
 "/job/1800-Parkway-Place/Director---Construction_JR-80538": {
 "id": "JR-80538",
 "loc": "1800 Parkway Place",
-"seen": 1798038189,
+"seen": 1798124522,
 "title": "Director,  Construction"
 },
 "/job/1800-Parkway-Place/Director--Credentials-Verification-Organization_JR-75361-1": {
@@ -10115,55 +10337,55 @@
 "near": [
 "1800 Parkway Place"
 ],
-"seen": 1798051055,
+"seen": 1798124522,
 "title": "Director, Labor Management & Productivity"
 },
 "/job/1800-Parkway-Place/System-Director--Radiation-Oncology_JR-84080": {
 "id": "JR-84080",
 "loc": "1800 Parkway Place",
-"seen": 1798038671,
+"seen": 1798125132,
 "title": "System Director, Radiation Oncology"
 },
 "/job/55-Whitcher-Street/Director--Specialty-Operations---Cardiovascular-Services_JR-77162": {
 "id": "JR-77162",
 "loc": "55 Whitcher Street",
-"seen": 1798038671,
+"seen": 1798125132,
 "title": "Director, Cardiovascular Specialty Operations"
 },
 "/job/AU-Medical-Center-Inc/Director-Patient-Experience-WMCG_JR-80153": {
 "id": "JR-80153",
 "loc": "AU Medical Center, Inc.",
-"seen": 1798051060,
+"seen": 1798124522,
 "title": "Director Patient Experience WMCG"
 },
 "/job/Cobb-Hospital/Director-Financial-Operations_JR-80305": {
 "id": "JR-80305",
 "loc": "Cobb Hospital",
-"seen": 1798038189,
+"seen": 1798124522,
 "title": "Director Financial Operations"
 },
 "/job/Kennestone-Hospital/Director--Construction---Kennestone-Market_JR-80316-1": {
 "id": "JR-80316",
 "loc": "Kennestone Hospital",
-"seen": 1798038189,
+"seen": 1798124522,
 "title": "Director, Construction - Kennestone Market"
 },
 "/job/Kennestone-Hospital/Director--Respiratory-Care_JR-81913": {
 "id": "JR-81913",
 "loc": "Kennestone Hospital",
-"seen": 1798038189,
+"seen": 1798124522,
 "title": "Director, Respiratory Care"
 },
 "/job/VIRTUAL-GA/Director---Clinical---Rev-Cycle-Apps_JR-79547": {
 "id": "JR-79547",
 "loc": "VIRTUAL-GA",
-"seen": 1798051064,
+"seen": 1798124522,
 "title": "Director,  Clinical & Rev Cycle Apps"
 },
 "/job/WellStar-Research-Institute---Georgia-CORE/Director--Clinical-Research-Operations_JR-79634": {
 "id": "JR-79634",
 "loc": "WellStar Research Institute - Georgia CORE",
-"seen": 1798038189,
+"seen": 1798124522,
 "title": "Director, Clinical Research Operations"
 }
 },
@@ -10172,12 +10394,12 @@
 "q:analytics": 1798051049,
 "q:data": 1798051051,
 "q:data product": 1798051055,
-"q:director": 1798038189,
+"q:director": 1798124522,
 "q:informatics": 1798051058,
 "q:insights": 1798051060,
 "q:provider data": 1798051064,
 "q:reporting": 1798051067,
-"q:vice president": 1798038671
+"q:vice president": 1798125132
 },
 "total": 1189
 },
@@ -10186,19 +10408,19 @@
 "/job/Chelmsford-MA/Director--Corporate-Events_R21038": {
 "id": "R21038",
 "loc": "Chelmsford, MA",
-"seen": 1798038958,
+"seen": 1798123870,
 "title": "Director, Corporate Events"
 },
 "/job/Chelmsford-MA/Director--Global-Planning-and-SIOP_R20635": {
 "id": "R20635",
 "loc": "Chelmsford, MA",
-"seen": 1798037774,
+"seen": 1798123870,
 "title": "Director, Global Planning and SIOP"
 },
 "/job/Phoenix-AZ/Professional-Relations-Director---West-Coast_R20131": {
 "id": "R20131",
 "loc": "10 Locations",
-"seen": 1798038943,
+"seen": 1798123870,
 "title": "Professional Relations Director - West Coast"
 },
 "/job/US-CO-Remote/Director--Product-Management--EMS-Patient-Charting-Solutions_R19646": {
@@ -10226,13 +10448,13 @@
 "checked": 1797951984,
 "id": "R19646",
 "loc": "4 Locations",
-"seen": 1798038955,
+"seen": 1798123870,
 "title": "Director, Product Management, EMS Patient Charting Solutions"
 },
 "/job/US-MA-Wilmington/Director--North-America-Distribution-and-Logistics_R20830": {
 "id": "R20830",
 "loc": "US MA Wilmington",
-"seen": 1798038081,
+"seen": 1798124174,
 "title": "Director, North America Distribution and Logistics"
 }
 },
@@ -10241,12 +10463,12 @@
 "q:analytics": 1798038928,
 "q:data": 1798038931,
 "q:data product": 1798038937,
-"q:director": 1798037774,
+"q:director": 1798123870,
 "q:informatics": 1798038940,
 "q:insights": 1798038943,
 "q:provider data": 1798038955,
 "q:reporting": 1798038958,
-"q:vice president": 1798038081
+"q:vice president": 1798124174
 },
 "total": 243
 }
