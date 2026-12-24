@@ -1192,9 +1192,9 @@
 "title": "Director, Clinical Services",
 "why": "function",
 "locations": [
-"01957 - North Star Division Office"
+"7 Locations"
 ],
-"url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/01957---North-Star-Division-Office/Director--Clinical-Services_R0489981"
+"url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/00388---Richmond-Community-Dialysis/Director--Clinical-Services_R0486642"
 },
 {
 "company": "DaVita",
@@ -1210,18 +1210,18 @@
 "title": "Director, Clinical Services",
 "why": "function",
 "locations": [
-"2 Locations"
+"01957 - North Star Division Office"
 ],
-"url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/19504---South-Carolina-Remote/Director--Clinical-Services_R0489604"
+"url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/01957---North-Star-Division-Office/Director--Clinical-Services_R0489981"
 },
 {
 "company": "DaVita",
 "title": "Director, Clinical Services",
 "why": "function",
 "locations": [
-"7 Locations"
+"2 Locations"
 ],
-"url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/00388---Richmond-Community-Dialysis/Director--Clinical-Services_R0486642"
+"url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/19504---South-Carolina-Remote/Director--Clinical-Services_R0489604"
 },
 {
 "company": "DaVita",
@@ -1264,9 +1264,9 @@
 "title": "Regional Operations Director (ROD)",
 "why": "function",
 "locations": [
-"02870 - Keystone Region 02 Office"
+"02489 - Pennsauken Dialysis Center"
 ],
-"url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/02870---Keystone-Region-02-Office/Regional-Operations-Director--ROD-_R0484552"
+"url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/02489---Pennsauken-Dialysis-Center/Regional-Operations-Director--ROD-_R0486534"
 },
 {
 "company": "DaVita",
@@ -1282,9 +1282,9 @@
 "title": "Regional Operations Director (ROD)",
 "why": "function",
 "locations": [
-"02489 - Pennsauken Dialysis Center"
+"02870 - Keystone Region 02 Office"
 ],
-"url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/02489---Pennsauken-Dialysis-Center/Regional-Operations-Director--ROD-_R0486534"
+"url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/02870---Keystone-Region-02-Office/Regional-Operations-Director--ROD-_R0484552"
 },
 {
 "company": "DaVita",
@@ -3351,6 +3351,15 @@
 "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Hospital---Hartford-CT/Executive-Service-Line-Director---Oncology_00680607"
 },
 {
+"company": "Trinity Health",
+"title": "Service Line Executive Director - Orthopedic",
+"why": "function",
+"locations": [
+"Saint Francis Hospital - Hartford, CT"
+],
+"url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Hospital---Hartford-CT/Service-Line-Executive-Director---Orthopedic_00715044"
+},
+{
 "company": "Vanderbilt University Medical Center",
 "title": "Director, Perioperative Services Vanderbilt University Hospital",
 "why": "function",
@@ -4612,6 +4621,17 @@
 "OH-MASON, 4241 IRWIN SIMPSON RD"
 ],
 "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Cost-of-Care-Director_JR215616"
+},
+{
+"company": "Elevance Health",
+"title": "Director Whole Health",
+"why": "location",
+"locations": [
+"OH-COLUMBUS, 8940 LYRA DR, STE 300",
+"OH-SEVEN HILLS, 6000 LOMBARDO CENTER, STE 200",
+"OH-MASON, 4361 IRWIN SIMPSON RD"
+],
+"url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/OH-COLUMBUS-8940-LYRA-DR-STE-300/Director-Whole-Health_JR207577"
 },
 {
 "company": "Elevance Health",
