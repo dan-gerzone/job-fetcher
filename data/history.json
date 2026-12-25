@@ -4196,7 +4196,7 @@
 "wd-caresource-R13752": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Director--Enrollment-Operations-Duals-Special-Needs-Enrollment-Experience-Required-_R13752",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-23",
+"lastListed": "2026-12-25",
 "source": "workday-turns"
 },
 "wd-caresource-R13977": {
@@ -4238,7 +4238,7 @@
 "wd-caresource-R14591": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/SVP--Customer-Experience-and-Service-Operations_R14591",
 "firstSeen": "2026-11-13",
-"lastListed": "2026-12-24",
+"lastListed": "2026-12-25",
 "source": "workday-turns"
 },
 "wd-caresource-R14593": {
@@ -4498,7 +4498,7 @@
 "wd-cvs-R1033773": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Rhode-Island/Lead-Director--Payer-Relations_R1033773",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-22",
+"lastListed": "2026-12-25",
 "source": "workday-turns"
 },
 "wd-cvs-R1036348": {
@@ -4816,14 +4816,15 @@
 "wd-cvs-R1131170": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Chicago-525-West-Monroe/Executive-Director---Product-Management_R1131170",
 "firstSeen": "2026-12-22",
-"lastListed": "2026-12-22",
+"lastListed": "2026-12-25",
 "source": "workday-turns"
 },
 "wd-cvs-R1135012": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Lead-Director---Program-Project-Management_R1135012-1",
 "firstSeen": "2026-12-22",
 "lastListed": "2026-12-23",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-25"
 },
 "wd-cvs-R1135983": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Cumberland/Lead-Director---Solution-Design--SAP-S-4HANA_R1135983",
@@ -4834,13 +4835,13 @@
 "wd-danaher-R1319769": {
 "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/USA---Remote/Director-Americas-Benefits-Strategy---Enterprise-Initiatives_R1319769",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-22",
+"lastListed": "2026-12-25",
 "source": "workday-turns"
 },
 "wd-danaher-R1322721": {
 "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/USA---Remote/Government-Programs-Director_R1322721",
 "firstSeen": "2026-11-18",
-"lastListed": "2026-12-22",
+"lastListed": "2026-12-25",
 "source": "workday-turns"
 },
 "wd-danaher-R1323378": {
@@ -4852,7 +4853,7 @@
 "wd-davita-R0465041": {
 "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Director--Corporate-Strategy_R0465041",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-22",
+"lastListed": "2026-12-25",
 "source": "workday-turns"
 },
 "wd-davita-R0469240": {
@@ -4864,7 +4865,7 @@
 "wd-davita-R0472493": {
 "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/09567---Denver-HQ-Non-CA-or-CO-Remote/Director--Learning-Technology_R0472493",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-22",
+"lastListed": "2026-12-25",
 "source": "workday-turns"
 },
 "wd-davita-R0475418": {
@@ -4876,7 +4877,7 @@
 "wd-davita-R0481125": {
 "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/09567---Denver-HQ-Non-CA-or-CO-Remote/Vice-President--Clinical-Quality---Safety_R0481125",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-22",
+"lastListed": "2026-12-25",
 "source": "workday-turns"
 },
 "wd-davita-R0481688": {
@@ -5014,7 +5015,7 @@
 "wd-elv-JR212350": {
 "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/TN-NASHVILLE-22-CENTURY-BLVD-STE-310/Business-Strategy-Plan-Director---CareBridge-Corporate-Strategy-and-Growth_JR212350",
 "firstSeen": "2026-12-22",
-"lastListed": "2026-12-23",
+"lastListed": "2026-12-25",
 "source": "workday-turns"
 },
 "wd-elv-JR212606": {
@@ -5333,7 +5334,8 @@
 "url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Montreal-Canada/Digital-Consulting-Director-Oracle-EPM-Planning--Bilingual-French-and-English-_JR-0015516",
 "firstSeen": "2026-11-11",
 "lastListed": "2026-12-23",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-25"
 },
 "wd-huron-JR-0015749": {
 "url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/New-York---1166-Ave-of-Americas/Consulting-Director---Innosight-Healthcare-Provider-Strategy---Innovation_JR-0015749",
@@ -5856,7 +5858,7 @@
 "wd-trinityhealth-00674073": {
 "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Livonia-Michigan/Director--Enterprise-IT-Strategy-and-Planning--Service-Area-4_00674073-1",
 "firstSeen": "2026-12-23",
-"lastListed": "2026-12-24",
+"lastListed": "2026-12-25",
 "source": "workday-turns"
 },
 "wd-urban-R-801661": {
