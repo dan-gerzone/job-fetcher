@@ -30,7 +30,7 @@
 "/job/Advocate-Christ-Hospital--Medical-Center---4440-W-95th-St/Director-Design---Construction_R295029": {
 "id": "R295029",
 "loc": "Advocate Christ Hospital & Medical Center - 4440 W 95th St",
-"seen": 1798392141,
+"seen": 1798393815,
 "title": "Director Design & Construction"
 },
 "/job/Advocate-Lutheran-General-Hospital---1775-Dempster-St/Director-Ambulatory-Services--Heart-and-Vascular_R280895": {
@@ -48,7 +48,7 @@
 "/job/Atrium-Health-Navicent-The-Medical-Center---777-Hemlock-St-Macon-GA/Chief-Operating-Officer_R290933": {
 "id": "R290933",
 "loc": "Atrium Health Navicent The Medical Center - 777 Hemlock St, Macon, GA",
-"seen": 1798382114,
+"seen": 1798393815,
 "title": "Chief Operating Officer"
 },
 "/job/Atrium-Health-Navicent-The-Medical-Center---777-Hemlock-St-Macon-GA/Director--Service-Line-Operations---Neurosciences-and-Behavioral-Health--Navicent-_R292467": {
@@ -70,7 +70,7 @@
 "near": [
 "Atrium Health Wake Forest Baptist - Medical Center Blvd, Winston Salem, NC"
 ],
-"seen": 1798392141,
+"seen": 1798393817,
 "title": "Director, Provider Relations"
 },
 "/job/Atrium-Health-Wake-Forest-Baptist---Medical-Center-Blvd-Winston-Salem-NC/Hospital-Medicine-Full-Time-NP-PA_R246048": {
@@ -100,13 +100,13 @@
 "/job/Carolinas-Medical-Center---1000-Blythe-Blvd-Charlotte-NC/Vice-President-Service-Line-Clinical-Administration-Division_R249176": {
 "id": "R249176",
 "loc": "Carolinas Medical Center - 1000 Blythe Blvd, Charlotte, NC",
-"seen": 1798382114,
+"seen": 1798393815,
 "title": "Vice President Service Line Clinical Administration Division - North Carolina"
 },
 "/job/Charlotte-NC---1001-Blythe-Blvd/Area-Vice-President--Anesthesia_R241976-1": {
 "id": "R241976",
 "loc": "Charlotte, NC - 1001 Blythe Blvd",
-"seen": 1798382114,
+"seen": 1798393815,
 "title": "Area Vice President, Anesthesia"
 },
 "/job/Charlotte-NC---1001-Blythe-Blvd/Director-Service-Line-Operations--Children-s-Specialty-GA_R286305": {
@@ -220,9 +220,9 @@
 "q:director": 1798392141,
 "q:informatics": 1798382154,
 "q:insights": 1798382167,
-"q:provider data": 1798382124,
+"q:provider data": 1798393817,
 "q:reporting": 1798382127,
-"q:vice president": 1798382114
+"q:vice president": 1798393815
 },
 "total": 2000
 },
@@ -812,7 +812,7 @@
 "near": [
 "Chicago"
 ],
-"seen": 1798382062,
+"seen": 1798393815,
 "title": "Director, AONL Member Engagement"
 },
 "/job/Chicago/Director--Workday-Platforms_": {
@@ -822,12 +822,12 @@
 "near": [
 "Chicago"
 ],
-"seen": 1798382062,
+"seen": 1798393815,
 "title": "Director, Workday Platforms"
 }
 },
 "steps": {
-"all": 1798382062,
+"all": 1798393815,
 "newest": 1797891973,
 "q:director": 1797891860,
 "q:vice president": 1797891937
@@ -1791,7 +1791,7 @@
 "Renton, WA",
 "Portland, OR"
 ],
-"seen": 1798392169,
+"seen": 1798393815,
 "title": "Program Director - New APM Development"
 },
 "/job/Salt-Lake-City-UT/Vice-President-Stars-Performance_R-7139": {
@@ -1804,12 +1804,12 @@
 "Renton, WA",
 "Lewiston, ID"
 ],
-"seen": 1798392208,
+"seen": 1798393815,
 "title": "Vice President Stars Performance"
 }
 },
 "steps": {
-"all": 1798382060,
+"all": 1798393815,
 "newest": 1798392169,
 "q:analytics": 1798392172,
 "q:data": 1798392184,
@@ -1819,7 +1819,7 @@
 "q:insights": 1798392205,
 "q:provider data": 1798392208,
 "q:reporting": 1798392211,
-"q:vice president": 1798382060
+"q:vice president": 1798393815
 },
 "total": 71
 },
@@ -2394,13 +2394,13 @@
 "/job/Christiana-Hospital/Neurology-Residency-Program-Director_JR87826": {
 "id": "JR87826",
 "loc": "Christiana Hospital",
-"seen": 1798382066,
+"seen": 1798393815,
 "title": "Neurology Residency Program Director"
 },
 "/job/Newark-DE/Director--Laboratory-Operations---Newark_JR93801": {
 "id": "JR93801",
 "loc": "Newark, DE",
-"seen": 1798383159,
+"seen": 1798393815,
 "title": "Director, Laboratory Operations MT/MLS ASCP"
 },
 "/job/Wilmington-DE/Director--Provider-Compensation_JR94550": {
@@ -2428,7 +2428,7 @@
 "checked": 1798220702,
 "id": "JR94550",
 "loc": "Wilmington, DE",
-"seen": 1798383171,
+"seen": 1798393815,
 "title": "Director, Provider Compensation"
 }
 },
@@ -2437,7 +2437,7 @@
 "q:analytics": 1798383147,
 "q:data": 1798383150,
 "q:data product": 1798383153,
-"q:director": 1798382066,
+"q:director": 1798393815,
 "q:informatics": 1798383159,
 "q:insights": 1798383162,
 "q:provider data": 1798383165,
@@ -2912,7 +2912,7 @@
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Work-from-home/Lead-Director---Artificial-Intelligence--AI--Operations-and-Excellence_R1130774",
 "workplace": "Remote"
 },
-"checked": 1798134197,
+"checked": 1798393819,
 "id": "R1130774",
 "loc": "CT - Work from home",
 "seen": 1798382891,
@@ -3476,7 +3476,7 @@
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Cumberland/Lead-Director---Solution-Design--SAP-S-4HANA_R1135983",
 "workplace": "Remote"
 },
-"checked": 1798134645,
+"checked": 1798393892,
 "id": "R1135983",
 "loc": "17 Locations",
 "seen": 1798382855,
@@ -4156,7 +4156,7 @@
 "url": "https://devoted.wd1.myworkdayjobs.com/Devoted/job/Fully-Remote---New-York/Executive-Assistant-to-the-Chief-Financial-Officer-and-Chief-Executive-Officer_R4088",
 "workplace": ""
 },
-"checked": 1798134463,
+"checked": 1798393868,
 "id": "R4088",
 "loc": "Fully Remote - New York",
 "seen": 1798383257,
@@ -4588,7 +4588,7 @@
 "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/OH-SEVEN-HILLS-6000-LOMBARDO-CENTER-STE-200/Director-Network-Management-Western-Region_JR212960",
 "workplace": ""
 },
-"checked": 1798134317,
+"checked": 1798393846,
 "id": "JR212960",
 "loc": "4 Locations",
 "seen": 1798382498,
@@ -7326,13 +7326,13 @@
 "/job/AK-Remote/Director-Operations---Alaska_JR107166": {
 "id": "JR107166",
 "loc": "AK-Remote",
-"seen": 1798382062,
+"seen": 1798393815,
 "title": "Director Operations - Alaska"
 },
 "/job/PA-Claysburg/Lab-Director---Claysburg---Altoona--PA_JR105621": {
 "id": "JR105621",
 "loc": "2 Locations",
-"seen": 1798382130,
+"seen": 1798393815,
 "title": "Lab Director - Claysburg & Altoona, PA"
 }
 },
@@ -7341,7 +7341,7 @@
 "q:analytics": 1798382081,
 "q:data": 1798382092,
 "q:data product": 1798382103,
-"q:director": 1798382062,
+"q:director": 1798393815,
 "q:informatics": 1798382114,
 "q:insights": 1798382125,
 "q:provider data": 1798382127,
@@ -8079,22 +8079,22 @@
 "/job/Remote---USA/Director--Shared-Services_JR118040": {
 "id": "JR118040",
 "loc": "Remote - USA",
-"seen": 1798382149,
+"seen": 1798393817,
 "title": "Director, Shared Services"
 }
 },
 "steps": {
-"all": 1798307419,
+"all": 1798393817,
 "newest": 1798382131,
 "q:analytics": 1798382134,
 "q:data": 1798382137,
 "q:data product": 1798382140,
-"q:director": 1798382060,
+"q:director": 1798393815,
 "q:informatics": 1798382144,
 "q:insights": 1798382146,
 "q:provider data": 1798382149,
 "q:reporting": 1798382152,
-"q:vice president": 1798382061
+"q:vice president": 1798393816
 },
 "total": 89
 },
@@ -9055,7 +9055,7 @@
 "near": [
 "Indianapolis"
 ],
-"seen": 1798382649,
+"seen": 1798393815,
 "title": "Director, Strategic Customer Solutions"
 },
 "/job/Indianapolis/Director--Strategy---Business-Operations_202611-129643": {
@@ -9077,7 +9077,7 @@
 "/job/Sao-Paulo/Commercial-Director_202612-131988": {
 "id": "202612-131988",
 "loc": "Sao Paulo",
-"seen": 1798382133,
+"seen": 1798393815,
 "title": "Commercial Director"
 },
 "/job/Shanghai/Senior-Director--Translational-Medicine-China_202604-110698": {
@@ -9104,7 +9104,7 @@
 "q:analytics": 1798382573,
 "q:data": 1798382590,
 "q:data product": 1798382610,
-"q:director": 1798382133,
+"q:director": 1798393815,
 "q:informatics": 1798382636,
 "q:insights": 1798382649,
 "q:provider data": 1798382663,
@@ -9539,12 +9539,12 @@
 "q:analytics": 1798382082,
 "q:data": 1798382085,
 "q:data product": 1798382094,
-"q:director": 1798382059,
+"q:director": 1798393815,
 "q:informatics": 1798382113,
 "q:insights": 1798382122,
 "q:provider data": 1798382125,
 "q:reporting": 1798382128,
-"q:vice president": 1798382061
+"q:vice president": 1798393816
 },
 "total": 64
 },
@@ -9854,12 +9854,12 @@
 "checked": 1798210004,
 "id": "R-801661",
 "loc": "The Urban Institute (DC)",
-"seen": 1798382112,
+"seen": 1798393815,
 "title": "Senior Director, AI Studio"
 }
 },
 "steps": {
-"all": 1798382112,
+"all": 1798393815,
 "newest": 1797892028,
 "q:director": 1797891909,
 "q:vice president": 1797891955
