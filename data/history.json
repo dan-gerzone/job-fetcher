@@ -3991,7 +3991,7 @@
 "wd-abbott-31170526": {
 "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States-of-America--Remote/Global-Director--Digital-Health-Solutions-Enterprise-Accounts_31170526-1",
 "firstSeen": "2026-12-23",
-"lastListed": "2026-12-26",
+"lastListed": "2026-12-27",
 "source": "workday-turns"
 },
 "wd-agilent-4040127": {
@@ -4167,7 +4167,7 @@
 "wd-bdx-R-562574": {
 "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-IL---Vernon-Hills/Director--Commercial-Data---AI-Enablement_R-562574",
 "firstSeen": "2026-12-23",
-"lastListed": "2026-12-26",
+"lastListed": "2026-12-27",
 "source": "workday-turns"
 },
 "wd-cardinalhealth-20190859": {
@@ -4439,6 +4439,18 @@
 "wd-corrohealth-JR106842": {
 "url": "https://corrohealth.wd1.myworkdayjobs.com/Corro/job/US---Remote/Director--Denials-Management_JR106842",
 "firstSeen": "2026-11-23",
+"lastListed": "2026-12-27",
+"source": "workday-turns"
+},
+"wd-corrohealth-JR107181": {
+"url": "https://corrohealth.wd1.myworkdayjobs.com/Corro/job/US---Remote/Vice-President--Strategic-Advisory-Services_JR107181",
+"firstSeen": "2026-12-27",
+"lastListed": "2026-12-27",
+"source": "workday-turns"
+},
+"wd-corrohealth-JR107182": {
+"url": "https://corrohealth.wd1.myworkdayjobs.com/Corro/job/US---Remote/Vice-President--Management-Consulting_JR107182",
+"firstSeen": "2026-12-27",
 "lastListed": "2026-12-27",
 "source": "workday-turns"
 },
@@ -4794,7 +4806,8 @@
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Work-from-home/Vice-President--Product-Management---Enablement_R1113598",
 "firstSeen": "2026-11-30",
 "lastListed": "2026-12-24",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-27"
 },
 "wd-cvs-R1114005": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MA---Wellesley/VP--Chief-Financial-Officer---Health100_R1114005-1",
@@ -5859,7 +5872,7 @@
 "wd-trinityhealth-00674073": {
 "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Livonia-Michigan/Director--Enterprise-IT-Strategy-and-Planning--Service-Area-4_00674073-1",
 "firstSeen": "2026-12-23",
-"lastListed": "2026-12-26",
+"lastListed": "2026-12-27",
 "source": "workday-turns"
 },
 "wd-urban-R-801661": {
