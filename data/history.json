@@ -4011,7 +4011,8 @@
 "url": "https://aah.wd115.myworkdayjobs.com/External/job/Remote/Clinical-Transformation-Director_R294448",
 "firstSeen": "2026-12-23",
 "lastListed": "2026-12-27",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-29"
 },
 "wd-aamc-10009429": {
 "url": "https://aamc.wd5.myworkdayjobs.com/AAMC/job/Washington-DC/Sr-Director--Science-Policy-and-Regulatory-Counsel_10009429",
@@ -4394,6 +4395,12 @@
 "source": "workday-turns",
 "closed": "2026-12-25"
 },
+"wd-cen-1680813": {
+"url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Senior-Director--Strategic-Initiatives_1680813-1",
+"firstSeen": "2026-12-29",
+"lastListed": "2026-12-29",
+"source": "workday-turns"
+},
 "wd-cen-1680938": {
 "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Senior-Director--Specialty-Distribution_1680938",
 "firstSeen": "2026-12-29",
@@ -4628,7 +4635,7 @@
 "wd-cvs-R1066551": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Work-from-home/Executive-Director--Enterprise-Strategy_R1066551",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-12-26",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-cvs-R1067294": {
@@ -4912,7 +4919,7 @@
 "wd-cvs-R1135983": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Cumberland/Lead-Director---Solution-Design--SAP-S-4HANA_R1135983",
 "firstSeen": "2026-12-24",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-danaher-R1319769": {
@@ -5002,7 +5009,7 @@
 "wd-davita-R0487746": {
 "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/09507---Colorado-Remote/Director--Clinical-Device-Evaluation-and-Innovation_R0487746",
 "firstSeen": "2026-12-23",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-davita-R0487970": {
@@ -5026,7 +5033,7 @@
 "wd-davita-R0489495": {
 "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Director--Technology-Change---Transformation_R0489495",
 "firstSeen": "2026-12-22",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-denverhealth-R18174": {
@@ -5104,7 +5111,7 @@
 "wd-elv-JR212606": {
 "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/TN-NASHVILLE-22-CENTURY-BLVD-STE-310/Business-Strategy-Plan-Director---CareBridge-Operations-Strategy---Transformation_JR212606-1",
 "firstSeen": "2026-12-19",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-elv-JR212726": {
@@ -5403,7 +5410,7 @@
 "wd-hum-R-441236": {
 "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-New-York/Regional-VP--Health-Services_R-441236",
 "firstSeen": "2026-12-23",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-huron-JR-0014024": {
@@ -6046,7 +6053,7 @@
 "wd-vizient-35715R": {
 "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/Senior-Product-Strategy---Management-Director---Procure-to-Pay_35715R",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-26",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-vizient-35723R": {
@@ -6070,7 +6077,7 @@
 "wd-vizient-35966R": {
 "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/Senior-Product-Strategy---Management-Dir--Data-Management-Solutions_35966R",
 "firstSeen": "2026-12-23",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-vizient-35981R": {
@@ -6116,7 +6123,7 @@
 "wd-vizient-36527R": {
 "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/Category-Management-Director_36527R",
 "firstSeen": "2026-12-23",
-"lastListed": "2026-12-26",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-waystar-R3424": {
