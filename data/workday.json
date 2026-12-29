@@ -24,13 +24,13 @@
 "near": [
 "AAO Oak Brook - 2025 Windsor Dr"
 ],
-"seen": 1798566618,
+"seen": 1798570135,
 "title": "Director Managed Health Clinically Integrated Performance Program"
 },
 "/job/Advocate-Christ-Hospital--Medical-Center---4440-W-95th-St/Director-Design---Construction_R295029": {
 "id": "R295029",
 "loc": "Advocate Christ Hospital & Medical Center - 4440 W 95th St",
-"seen": 1798566618,
+"seen": 1798570133,
 "title": "Director Design & Construction"
 },
 "/job/Advocate-Lutheran-General-Hospital---1775-Dempster-St/Director-Ambulatory-Services--Heart-and-Vascular_R280895": {
@@ -48,7 +48,7 @@
 "/job/Atrium-Health-Navicent-The-Medical-Center---777-Hemlock-St-Macon-GA/Chief-Operating-Officer_R290933": {
 "id": "R290933",
 "loc": "Atrium Health Navicent The Medical Center - 777 Hemlock St, Macon, GA",
-"seen": 1798559220,
+"seen": 1798570133,
 "title": "Chief Operating Officer"
 },
 "/job/Atrium-Health-Navicent-The-Medical-Center---777-Hemlock-St-Macon-GA/Director--Service-Line-Operations---Neurosciences-and-Behavioral-Health--Navicent-_R292467": {
@@ -70,7 +70,7 @@
 "near": [
 "Atrium Health Wake Forest Baptist - Medical Center Blvd, Winston Salem, NC"
 ],
-"seen": 1798566618,
+"seen": 1798570135,
 "title": "Director, Provider Relations"
 },
 "/job/Atrium-Health-Wake-Forest-Baptist---Medical-Center-Blvd-Winston-Salem-NC/Hospital-Medicine-Full-Time-NP-PA_R246048": {
@@ -106,13 +106,13 @@
 "/job/Carolinas-Medical-Center---1000-Blythe-Blvd-Charlotte-NC/Vice-President-Service-Line-Clinical-Administration-Division_R249176": {
 "id": "R249176",
 "loc": "Carolinas Medical Center - 1000 Blythe Blvd, Charlotte, NC",
-"seen": 1798559220,
+"seen": 1798570133,
 "title": "Vice President Service Line Clinical Administration Division - North Carolina"
 },
 "/job/Charlotte-NC---1001-Blythe-Blvd/Area-Vice-President--Anesthesia_R241976-1": {
 "id": "R241976",
 "loc": "Charlotte, NC - 1001 Blythe Blvd",
-"seen": 1798559220,
+"seen": 1798570133,
 "title": "Area Vice President, Anesthesia"
 },
 "/job/Charlotte-NC---1001-Blythe-Blvd/Director-Service-Line-Operations--Children-s-Specialty-GA_R286305": {
@@ -185,7 +185,7 @@
 "/job/Winston-Salem-NC---100-Lockland-Ave/Director--Clinical-Research-Services_R290344": {
 "id": "R290344",
 "loc": "Winston Salem, NC - 100 Lockland Ave",
-"seen": 1798566618,
+"seen": 1798570135,
 "title": "Director, Clinical Research Services"
 },
 "/job/Winston-Salem-NC---1920-W-1st-St/Director--Alumni-Philanthropy---Reunion-Giving_R285134": {
@@ -222,8 +222,8 @@
 "q:informatics": 1798559493,
 "q:insights": 1798559496,
 "q:provider data": 1798559557,
-"q:reporting": 1798559333,
-"q:vice president": 1798559220
+"q:reporting": 1798570135,
+"q:vice president": 1798570133
 },
 "total": 2000
 },
@@ -1553,13 +1553,13 @@
 "/job/USA-AZ---Tempe-Headquarters/Pharma-COE-QMS-Director_R-556577-1": {
 "id": "R-556577",
 "loc": "4 Locations",
-"seen": 1798559646,
+"seen": 1798570134,
 "title": "Pharma COE QMS Director"
 },
 "/job/USA-AZ---Tempe-Headquarters/R-D-Director_R-556601-1": {
 "id": "R-556601",
 "loc": "USA AZ - Tempe Headquarters",
-"seen": 1798559230,
+"seen": 1798570134,
 "title": "R&D Director"
 },
 "/job/USA-AZ---Tempe-Headquarters/Vice-President---General-Manager--Vascular_R-558960": {
@@ -1571,7 +1571,7 @@
 "/job/USA-DC---Washington-DC/Senior-Director--Healthcare-Policy-and-Market-Access_R-558943-1": {
 "id": "R-558943",
 "loc": "2 Locations",
-"seen": 1798559646,
+"seen": 1798570134,
 "title": "Senior Director, Healthcare Policy and Market Access"
 },
 "/job/USA-DC---Washington-DC/Vice-President--Head-of-Market-Access_R-558553": {
@@ -1580,22 +1580,28 @@
 "seen": 1798559646,
 "title": "Vice President, Head of Market Access"
 },
+"/job/USA-GA---Covington-BMD/Senior-Director--Home-Healthcare-Product-Innovation_R-559501": {
+"id": "R-559501",
+"loc": "USA GA - Covington BMD",
+"seen": 1798570134,
+"title": "Senior Director R&D - Home Care"
+},
 "/job/USA-GA---Covington-BMD/Senior-Director-R-D_R-557066-1": {
 "id": "R-557066",
 "loc": "USA GA - Covington BMD",
-"seen": 1798559230,
+"seen": 1798570134,
 "title": "Senior Director R&D"
 },
 "/job/USA-GA---Covington-BMD/Sr-Director--Platform-Leader_R-557145": {
 "id": "R-557145",
 "loc": "USA GA - Covington BMD",
-"seen": 1798559230,
+"seen": 1798570134,
 "title": "Sr. Director, Platform Leader"
 },
 "/job/USA-GA---Covington-Global-Dist-Center/Director-Distribution-GDC_R-557788": {
 "id": "R-557788",
 "loc": "USA GA - Covington Global Dist Center",
-"seen": 1798559230,
+"seen": 1798570134,
 "title": "Director Distribution GDC"
 },
 "/job/USA-IL---Vernon-Hills/Director--Commercial-Data---AI-Enablement_R-562574": {
@@ -1621,19 +1627,19 @@
 "checked": 1798313089,
 "id": "R-562574",
 "loc": "USA IL - Vernon Hills",
-"seen": 1798494508,
+"seen": 1798570134,
 "title": "Director, Commercial Data & AI Enablement"
 },
 "/job/USA-NC---Durham---Davis-Drive/Senior-Director--Corporate-Preclinical-Development-and-Toxicology_R-558849-1": {
 "id": "R-558849",
 "loc": "USA NC - Durham - Davis Drive",
-"seen": 1798494499,
+"seen": 1798570134,
 "title": "Senior Director, Corporate Preclinical Development and Toxicology"
 },
 "/job/USA-NC---Durham---Roche-Drive/Associate-Program-Director_R-559580-1": {
 "id": "R-559580",
 "loc": "USA NC - Durham - Roche Drive",
-"seen": 1798559230,
+"seen": 1798570134,
 "title": "Associate Program Director"
 },
 "/job/USA-NC---Durham---Roche-Drive/Senior-Director--Strategy-Operations_R-556266-1": {
@@ -1643,7 +1649,7 @@
 "near": [
 "USA NC - Durham - Roche Drive"
 ],
-"seen": 1798559646,
+"seen": 1798570134,
 "title": "Senior Director, Strategy Operations"
 },
 "/job/USA-NJ---Franklin-Lakes/Director--BD-Excellence-Innovation_R-559587": {
@@ -1653,13 +1659,13 @@
 "near": [
 "USA NJ - Franklin Lakes"
 ],
-"seen": 1798559646,
+"seen": 1798570134,
 "title": "Director, BD Excellence Innovation"
 },
 "/job/USA-NJ---Franklin-Lakes/Director--Emerging-Care-Settings-Commercialization_R-561132": {
 "id": "R-561132",
 "loc": "USA NJ - Franklin Lakes",
-"seen": 1798494505,
+"seen": 1798570134,
 "title": "Director, Emerging Care Settings Commercialization"
 },
 "/job/USA-NJ---Franklin-Lakes/Director--Global-Planning-Strategy---Operations_R-563266": {
@@ -1685,14 +1691,40 @@
 "checked": 1798494447,
 "id": "R-563266",
 "loc": "USA NJ - Franklin Lakes",
-"seen": 1798494426,
+"seen": 1798570134,
 "title": "Director, Global Planning Strategy & Operations"
+},
+"/job/USA-NJ---Franklin-Lakes/Director--Product-Development-Excellence-R-D-EPMO_R-563105": {
+"checked": 1798570388,
+"id": "R-563105",
+"loc": "USA NJ - Franklin Lakes",
+"near": [
+"USA NJ - Franklin Lakes"
+],
+"seen": 1798570134,
+"title": "Director, Product Development Excellence R&D EPMO"
 },
 "/job/USA-NJ---Franklin-Lakes/Senior-Director--Transfer-Pricing_R-558661": {
 "id": "R-558661",
 "loc": "2 Locations",
-"seen": 1798559230,
+"seen": 1798570134,
 "title": "Senior Director, Transfer Pricing"
+},
+"/job/USA-NJ---Franklin-Lakes/Sr-Director--Principal--Inventory---Costing--PIC--COE_R-558621": {
+"id": "R-558621",
+"loc": "USA NJ - Franklin Lakes",
+"seen": 1798570134,
+"title": "Sr Director, Principal, Inventory & Costing (PIC) COE"
+},
+"/job/USA-TX---El-Paso---Northwestern-Dr/Director--Operations-Quality-Management_R-562440": {
+"checked": 1798570391,
+"id": "R-562440",
+"loc": "USA TX - El Paso - Northwestern Dr.",
+"near": [
+"USA TX - El Paso - Northwestern Dr."
+],
+"seen": 1798570134,
+"title": "Director, Operations Quality Management"
 },
 "/job/USA-UT---Sandy/Director--Quality-Technical-Operations_R-562436": {
 "checked": 1797964493,
@@ -1702,7 +1734,7 @@
 "USA UT - Sandy",
 "USA TX - El Paso - Northwestern Dr."
 ],
-"seen": 1798559646,
+"seen": 1798570134,
 "title": "Director, Quality Technical Operations"
 }
 },
@@ -1711,7 +1743,7 @@
 "q:analytics": 1798494447,
 "q:data": 1798494466,
 "q:data product": 1798494490,
-"q:director": 1798559230,
+"q:director": 1798570134,
 "q:informatics": 1798494499,
 "q:insights": 1798494505,
 "q:provider data": 1798494508,
@@ -2020,7 +2052,7 @@
 "checked": 1798480888,
 "id": "R14626",
 "loc": "Remote",
-"seen": 1798560599,
+"seen": 1798571026,
 "title": "Director, LTSS Provider Engagement & Performance (Must be able to commute to Massachusetts)"
 },
 "/job/Remote/SVP--Customer-Experience-and-Service-Operations_R14591": {
@@ -2045,23 +2077,23 @@
 "checked": 1798482318,
 "id": "R14591",
 "loc": "Remote",
-"seen": 1798493532,
+"seen": 1798571026,
 "title": "SVP, Customer Experience and Service Operations(Preferred Experience In AI Transformation, Member Experience & Managed Care)"
 }
 },
 "steps": {
-"newest": 1798483097,
-"q:analytics": 1798493457,
-"q:data": 1798493487,
-"q:data product": 1798493502,
+"newest": 1798570391,
+"q:analytics": 1798570394,
+"q:data": 1798570397,
+"q:data product": 1798570530,
 "q:director": 1798560599,
-"q:informatics": 1798493505,
-"q:insights": 1798493532,
-"q:provider data": 1798493572,
-"q:reporting": 1798493630,
+"q:informatics": 1798570778,
+"q:insights": 1798571026,
+"q:provider data": 1798571029,
+"q:reporting": 1798571089,
 "q:vice president": 1798559500
 },
-"total": 130
+"total": 125
 },
 "ccf": {
 "posts": {
@@ -2219,9 +2251,75 @@
 "title": "Director, Quality Improvement"
 },
 "/job/Remote-MO/Director--Medical-Economics_1680999": {
+"cand": {
+"board": "centene",
+"company": "Centene",
+"eligibility": [],
+"excerpt": "Position Purpose: \nProvides timely, accurate, actionable data and analysis supporting the plan. Initiates, leads and manages direct reports and regional financial analysis to meet the key initiatives of the company, with a primary focus on Care Management (CM) and additional support of Utilization Management (UM) initiatives. Develops initiatives to increase profitability and decrease medical expenses. Proactively initiates and develops analytics for strategic and operating decisions and provide recommendations to senior management on both tactical and strategic nature. Participates as a key strategic member of Senior Management. Develops and maintains relationships, and act as primary point of contact with appropriate external financial institutions.\n Key Details: Must be authorized to work in the U.S. without the need for employment-based visa sponsorship now or in the future. Sponsorship and future sponsorship are not available for this opportunity, including employment-based visa types H-1B, L-1, O-1, H-1B1, F-1, J-1, OPT, or CPT. \n Financial modeling, forecasting, financial trend analysis and evaluation of medical cost and utilization drivers strongly preferred.\n Medical Economics and healthcare financial management experience, complemented by strong clinical program knowledge, strongly preferred.\n Experience supporting Care Management (CM) and/or Utilization Management (U",
+"id": "wd-cen-1680999",
+"locations": [
+"Remote-MO",
+"Remote-TN",
+"Remote-NE",
+"Remote-KS",
+"Remote-AZ",
+"Remote-SD",
+"Remote-ND",
+"Remote-IN",
+"Remote-AR",
+"Remote-SC",
+"Remote-NC",
+"Remote-IL",
+"Remote-AL",
+"Remote-RI",
+"Remote-MT",
+"Remote-ID",
+"Remote-PA",
+"Remote-MS",
+"Remote-IA",
+"Remote-WY",
+"Remote-OR",
+"Remote-WV",
+"Remote-OK",
+"Remote-GA",
+"Remote-WI",
+"Remote-OH",
+"Remote-MI",
+"Remote-FL",
+"Remote-WA State",
+"Remote-NY",
+"Remote-ME",
+"Remote-DE",
+"Remote-VT",
+"Remote-NV",
+"Remote-MD",
+"Remote-DC",
+"Remote-VA",
+"Remote-NM",
+"Remote-MA",
+"Remote-CT",
+"Remote-UT",
+"Remote-NJ",
+"Remote-LA",
+"Remote-CO",
+"Remote-TX",
+"Remote-NH",
+"Remote-KY",
+"Remote-CA"
+],
+"pay": [
+"Pay Range: $134,600.00 - $249,000"
+],
+"posted": "2026-12-29",
+"source": "workday-cen",
+"title": "Director, Medical Economics",
+"url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Director--Medical-Economics_1680999",
+"workplace": ""
+},
+"checked": 1798570291,
 "id": "1680999",
 "loc": "48 Locations",
-"seen": 1798568090,
+"seen": 1798570430,
 "title": "Director, Medical Economics"
 },
 "/job/Remote-MO/Director--Payment-Integrity---Appeals---Disputes_1677291": {
@@ -2279,7 +2377,7 @@
 "checked": 1798480564,
 "id": "1676702",
 "loc": "8 Locations",
-"seen": 1798559449,
+"seen": 1798570418,
 "title": "Director, Strategic Product Enablement"
 },
 "/job/Remote-MO/Senior-Director--Business-Operations_1679421": {
@@ -2337,7 +2435,7 @@
 "checked": 1798568090,
 "id": "1680813",
 "loc": "Remote-MO",
-"seen": 1798567958,
+"seen": 1798570427,
 "title": "Senior Director, Strategic Initiatives"
 },
 "/job/Remote-MO/Senior-Director--Third-Party-Risk-Management_1680363": {
@@ -2454,13 +2552,13 @@
 "steps": {
 "newest": 1798567958,
 "q:analytics": 1798568090,
-"q:data": 1798481187,
-"q:data product": 1798481190,
+"q:data": 1798570291,
+"q:data product": 1798570418,
 "q:director": 1798559449,
-"q:informatics": 1798481193,
-"q:insights": 1798481199,
-"q:provider data": 1798481202,
-"q:reporting": 1798481205,
+"q:informatics": 1798570421,
+"q:insights": 1798570424,
+"q:provider data": 1798570427,
+"q:reporting": 1798570430,
 "q:vice president": 1798566619
 },
 "total": 354
@@ -2657,7 +2755,7 @@
 "near": [
 "HKGN 348 Kwun Tong Road"
 ],
-"seen": 1798481250,
+"seen": 1798570829,
 "title": "Head of Product"
 },
 "/job/MO-St-Louis-One-Express-Way/Managing-Director--Head-of-Philippines_25009574": {
@@ -2709,7 +2807,7 @@
 "checked": 1798480588,
 "id": "26010573",
 "loc": "2 Locations",
-"seen": 1798481281,
+"seen": 1798570838,
 "title": "Global Head of Network"
 },
 "/job/Madrid-Spain/Head-of-Customer-Operations---Experience_26014957-3": {
@@ -2746,6 +2844,30 @@
 "loc": "3 Locations",
 "seen": 1798383358,
 "title": "Client Account Support Director - Express Scripts - Remote"
+},
+"/job/Missouri-Work-at-Home/Director--Analytic-Services---Forsyth-Health---Remote_26014612": {
+"cand": {
+"board": "cigna",
+"company": "Cigna / Evernorth",
+"eligibility": [],
+"excerpt": "How you'll make a difference: \n The Business Analytics Director is a key role to the enterprise. This role will be supporting a highly complex and growing area within the health care space. The primary responsibility will be to lead a team of analysts that will be creating analytic products for pharmaceutical clients and internal Forsyth needs. Responsibilities include ad hoc analytics, model development, report development, product development, product support and general analytic support for all stakeholders. This role will also need to support the Business Development and Client Enablement teams. This person will need to be able to understand the needs within the customer marketplace and translate those into actionable insights. \n What you'll do: \n \u00b7 Grow, lead, and develop a team of analytic professionals to develop best in class/innovative products and services for Forsyth Health. \n \u00b7 Consult and communicate effectively with internal/external stakeholders to help understand complex issues and inquiries, while prescribing action or solutions. \n \u00b7 Tell us what needs to be done, don\u2019t wait to be told what to do. \n \u00b7 Assist in developing the data strategy for the enterprise. \n \u00b7 Act as liaison for Business with Data and Technology. \n \u00b7 Research and deploy new tools, applications and data frameworks that will be an enabler for the team. \n \u00b7 Develop standardized reporting to ide",
+"id": "wd-cigna-26014612",
+"locations": [
+"Missouri Work at Home",
+"United States Work at Home"
+],
+"pay": [],
+"posted": "2026-12-29",
+"source": "workday-cigna",
+"title": "Director, Analytic Services - Forsyth Health - Remote",
+"url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Missouri-Work-at-Home/Director--Analytic-Services---Forsyth-Health---Remote_26014612",
+"workplace": "Remote"
+},
+"checked": 1798570696,
+"id": "26014612",
+"loc": "2 Locations",
+"seen": 1798570832,
+"title": "Director, Analytic Services - Forsyth Health - Remote"
 },
 "/job/Plano-TX/Vice-President-of-Existing-Business--U500--Plano--TX--Hybrid_26014392": {
 "checked": 1797952464,
@@ -2787,7 +2909,7 @@
 "checked": 1798480756,
 "id": "26014865",
 "loc": "United States Work at Home",
-"seen": 1798559455,
+"seen": 1798570829,
 "title": "AI Decision Intelligence Product Director"
 },
 "/job/United-States-Work-at-Home/Director--Evernorth-Wholesale-Distribution---Manufacturer-Relations---Remote_26015271": {
@@ -2846,18 +2968,18 @@
 }
 },
 "steps": {
-"newest": 1798481235,
-"q:analytics": 1798481241,
-"q:data": 1798481244,
-"q:data product": 1798481250,
+"newest": 1798570633,
+"q:analytics": 1798570696,
+"q:data": 1798570826,
+"q:data product": 1798570829,
 "q:director": 1798559455,
-"q:informatics": 1798481262,
-"q:insights": 1798481278,
-"q:provider data": 1798481281,
-"q:reporting": 1798481284,
+"q:informatics": 1798570832,
+"q:insights": 1798570835,
+"q:provider data": 1798570838,
+"q:reporting": 1798570841,
 "q:vice president": 1798566621
 },
-"total": 444
+"total": 445
 },
 "cityblockhealth": {
 "posts": {
@@ -4890,7 +5012,7 @@
 "/job/Remote---Nationwide/Director--Coding_R051908": {
 "id": "R051908",
 "loc": "Remote - Nationwide",
-"seen": 1798559497,
+"seen": 1798571104,
 "title": "Director, Coding"
 },
 "/job/Remote---Nationwide/Director--Coding_R051951-1": {
@@ -4898,6 +5020,32 @@
 "loc": "Remote - Nationwide",
 "seen": 1798559497,
 "title": "Director, Coding"
+},
+"/job/Remote---Nationwide/Director--Virtual-Utililzation-Review_R053550": {
+"cand": {
+"board": "ensemblehp",
+"company": "Ensemble Health Partners",
+"eligibility": [],
+"excerpt": "Thank you for considering a career at Ensemble! \n Ensemble is a leading provider of technology-enabled revenue cycle management solutions for health systems, including hospitals and affiliated physician groups. They offer end-to-end revenue cycle solutions as well as a comprehensive suite of point solutions to clients across the country.\n Ensemble keeps communities healthy by keeping hospitals healthy. We recognize that healthcare requires a human touch, and we believe that every touch should be meaningful. This is why our people are the most important part of who we are. By empowering them to challenge the status quo, we know they will be the difference!\n O.N.E Purpose:\n Customer Obsession: Consistently provide exceptional experiences for our clients, patients, and colleagues by understanding their needs and exceeding their expectations.\n Embracing New Ideas: Continuously innovate by embracing emerging technology and fostering a culture of creativity and experimentation.\n Striving for Excellence: Execute at a high level by demonstrating our \u201cBest in KLAS\u201d Ensemble Difference Principles and consistently delivering outstanding results.\n Total Base Pay Range: \n$115,000.00-$172,500.00 \n The Opportunity: \n By embodying our core purpose of customer obsession, driving innovation, and delivering excellence, you will help ensure that every touchpoint is meaningful and contributes to ou",
+"id": "wd-ensemblehp-R053550",
+"locations": [
+"Remote - Nationwide"
+],
+"pay": [
+"$115,000.00-$172,500",
+"**This position pays between $101,600 - $142,000 based on experience, and is eligible for annual incentives"
+],
+"posted": "2026-12-29",
+"source": "workday-ensemblehp",
+"title": "Director, Virtual Utilization Review (Pediatrics-focused)",
+"url": "https://ensemblehp.wd5.myworkdayjobs.com/EnsembleHealthPartnersCareers/job/Remote---Nationwide/Director--Virtual-Utililzation-Review_R053550",
+"workplace": ""
+},
+"checked": 1798571110,
+"id": "R053550",
+"loc": "Remote - Nationwide",
+"seen": 1798571104,
+"title": "Director, Virtual Utilization Review (Pediatrics-focused)"
 },
 "/job/Remote---Nationwide/Director--Virtual-Utilization-Review--Pediatric-focused-_R055846": {
 "cand": {
@@ -4922,7 +5070,7 @@
 "checked": 1798494044,
 "id": "R055846",
 "loc": "Remote - Nationwide",
-"seen": 1798481305,
+"seen": 1798571104,
 "title": "Director, Virtual Utilization Review (Pediatric-focused)"
 },
 "/job/Remote---Nationwide/Director--Virtual-Utilization-Review_R054406-1": {
@@ -4954,7 +5102,7 @@
 "checked": 1798480656,
 "id": "R055209",
 "loc": "Remote - Nationwide",
-"seen": 1798481305,
+"seen": 1798571104,
 "title": "Director, Virtual Utilization Review"
 },
 "/job/Remote---Nationwide/Director-Accounts-Receivable_R046514": {
@@ -4966,7 +5114,7 @@
 "/job/Remote---Nationwide/Director-Accounts-Receivable_R052028": {
 "id": "R052028",
 "loc": "Remote - Nationwide",
-"seen": 1798559497,
+"seen": 1798571104,
 "title": "Director Accounts Receivable"
 },
 "/job/Remote---Nationwide/Director-Accounts-Receivable_R053759": {
@@ -4984,7 +5132,7 @@
 "/job/Remote---Nationwide/Senior-Director--Operational-Assessment_R053658": {
 "id": "R053658",
 "loc": "Remote - Nationwide",
-"seen": 1798559497,
+"seen": 1798571104,
 "title": "Senior Director, Operational Assessment"
 },
 "/job/Remote---Nationwide/VP--Strategy_R056214": {
@@ -5009,13 +5157,13 @@
 "checked": 1798480668,
 "id": "R056214",
 "loc": "Remote - Nationwide",
-"seen": 1798566622,
+"seen": 1798571104,
 "title": "VP, Strategy"
 },
 "/job/Remote---Nationwide/VP-Clinical-Documentation-Integrity_R047886": {
 "id": "R047886",
 "loc": "Remote - Nationwide",
-"seen": 1798566622,
+"seen": 1798571104,
 "title": "VP Clinical Documentation Integrity"
 },
 "/job/SVP--Implementation-Services_R054506": {
@@ -5039,13 +5187,13 @@
 "/job/Work-at-Home---Arizona---Other/Director--Client-Coding-Integration_R048853-1": {
 "id": "R048853",
 "loc": "Work at Home - Arizona - Other",
-"seen": 1798559497,
+"seen": 1798571104,
 "title": "Director, Client Coding Integration"
 }
 },
 "steps": {
-"newest": 1798481287,
-"q:analytics": 1798481290,
+"newest": 1798570965,
+"q:analytics": 1798571104,
 "q:data": 1798481296,
 "q:data product": 1798481299,
 "q:director": 1798559497,
@@ -5055,7 +5203,7 @@
 "q:reporting": 1798481311,
 "q:vice president": 1798566622
 },
-"total": 505
+"total": 499
 },
 "evo": {
 "posts": {
@@ -5705,7 +5853,7 @@
 "New York, NY",
 "Lake Mary, FL"
 ],
-"seen": 1798566683,
+"seen": 1798571180,
 "title": "Director, Appeals and Grievances Operations"
 },
 "/job/New-York-NY/VP-Operations-Innovation-and-Implementation_R022875": {
@@ -5715,20 +5863,20 @@
 "near": [
 "New York, NY"
 ],
-"seen": 1798559503,
+"seen": 1798571177,
 "title": "Vice President, Operations Innovation and Implementation"
 }
 },
 "steps": {
-"newest": 1798493633,
-"q:analytics": 1798493657,
-"q:data": 1798493688,
-"q:data product": 1798493694,
+"newest": 1798571092,
+"q:analytics": 1798571095,
+"q:data": 1798571098,
+"q:data product": 1798571101,
 "q:director": 1798566683,
-"q:informatics": 1798493697,
-"q:insights": 1798493700,
-"q:provider data": 1798493709,
-"q:reporting": 1798493721,
+"q:informatics": 1798571104,
+"q:insights": 1798571165,
+"q:provider data": 1798571177,
+"q:reporting": 1798571180,
 "q:vice president": 1798559503
 },
 "total": 72
@@ -6403,7 +6551,7 @@
 "/job/Reston-VA/Art-Director--Future-Opportunity-_R2601575": {
 "id": "R2601575",
 "loc": "Reston, VA",
-"seen": 1798559452,
+"seen": 1798570448,
 "title": "Art Director (Future Opportunity)"
 },
 "/job/Reston-VA/Director--Commercial-Energy_R2603036-1": {
@@ -6415,7 +6563,7 @@
 "/job/Reston-VA/Director--Senior-Director-Power-Markets_R2603742": {
 "id": "R2603742",
 "loc": "4 Locations",
-"seen": 1798559452,
+"seen": 1798570448,
 "title": "Director, Energy Markets/Senior Director, Energy Markets"
 },
 "/job/Reston-VA/Disaster-Recovery-Director--Housing-and-Community-Development--REMOTE-ROLE-_R2603829": {
@@ -6454,18 +6602,18 @@
 }
 },
 "steps": {
-"newest": 1798481208,
-"q:analytics": 1798481211,
-"q:data": 1798481214,
-"q:data product": 1798481220,
+"newest": 1798570433,
+"q:analytics": 1798570436,
+"q:data": 1798570439,
+"q:data product": 1798570442,
 "q:director": 1798559452,
-"q:informatics": 1798481223,
-"q:insights": 1798481226,
-"q:provider data": 1798481229,
-"q:reporting": 1798481232,
+"q:informatics": 1798570445,
+"q:insights": 1798570448,
+"q:provider data": 1798570491,
+"q:reporting": 1798570512,
 "q:vice president": 1798566620
 },
-"total": 337
+"total": 332
 },
 "illumina": {
 "posts": {
@@ -9154,7 +9302,7 @@
 }
 },
 "steps": {
-"newest": 1798493739,
+"newest": 1798571229,
 "q:analytics": 1798493743,
 "q:data": 1798493746,
 "q:data product": 1798493752,
@@ -9165,7 +9313,7 @@
 "q:reporting": 1798493770,
 "q:vice president": 1798559509
 },
-"total": 453
+"total": 449
 },
 "rand": {
 "posts": {
@@ -9300,7 +9448,7 @@
 "/job/Shanghai/Vice-President---Medical-Affairs_202610-127689": {
 "id": "202610-127689",
 "loc": "Shanghai",
-"seen": 1798559273,
+"seen": 1798570133,
 "title": "Vice President - Medical Affairs"
 },
 "/job/Tucson/PHCS-Partnering-Director_202612-131713-1": {
@@ -9320,7 +9468,7 @@
 "q:insights": 1798560099,
 "q:provider data": 1798560106,
 "q:reporting": 1798560109,
-"q:vice president": 1798559273
+"q:vice president": 1798570133
 },
 "total": 1228
 },
@@ -9526,43 +9674,43 @@
 "/job/Amsterdam-Netherlands/Executive-Assistant-to-PV-EMEA-Senior-Business-Unit-Director_R578848": {
 "id": "R578848",
 "loc": "Amsterdam, Netherlands",
-"seen": 1798559220,
+"seen": 1798570133,
 "title": "Executive Assistant to PV EMEA Senior Business Unit Director"
 },
 "/job/Duisburg-Germany/Assistenz--m-w-d--Senior-Business-Unit-Director-T-E-GSA_R580324": {
 "id": "R580324",
 "loc": "Duisburg, Germany",
-"seen": 1798559220,
+"seen": 1798570133,
 "title": "Assistenz (m/w/d) Senior Business Unit Director DACH"
 },
 "/job/Freiburg-Germany/Director-Operations--m-f-d----Freiburg---Stetten_R569127": {
 "id": "R569127",
 "loc": "Freiburg, Germany",
-"seen": 1798559220,
+"seen": 1798570133,
 "title": "Director Operations (m/f/d) \u2013 Freiburg / Stetten"
 },
 "/job/Hamilton-Canada/Director--Integrated-Business-Planning_R578297": {
 "id": "R578297",
 "loc": "Hamilton, Canada",
-"seen": 1798559220,
+"seen": 1798570133,
 "title": "Director, Integrated Business Planning"
 },
 "/job/Lansing-Michigan/Director--Global-Facility-Management_R576829": {
 "id": "R576829",
 "loc": "Lansing, Michigan",
-"seen": 1798559635,
+"seen": 1798570133,
 "title": "Director, Global Facility Management"
 },
 "/job/Portage-Michigan/Director--Sourcing_R574750": {
 "id": "R574750",
 "loc": "Portage, Michigan",
-"seen": 1798559220,
+"seen": 1798570133,
 "title": "Director, Sourcing"
 },
 "/job/Taipei-Taiwan/Commercial-Director--Taiwan_R576183-1": {
 "id": "R576183",
 "loc": "Taipei, Taiwan",
-"seen": 1798559220,
+"seen": 1798570133,
 "title": "Commercial Director, Taiwan"
 }
 },
@@ -9571,7 +9719,7 @@
 "q:analytics": 1798494369,
 "q:data": 1798494371,
 "q:data product": 1798494380,
-"q:director": 1798559220,
+"q:director": 1798570133,
 "q:informatics": 1798494405,
 "q:insights": 1798494411,
 "q:provider data": 1798494417,
@@ -9751,7 +9899,7 @@
 "teladoc": {
 "posts": {},
 "steps": {
-"all": 1798559223,
+"all": 1798570133,
 "newest": 1798559338,
 "q:analytics": 1798559341,
 "q:data": 1798559344,
@@ -9763,7 +9911,7 @@
 "q:reporting": 1798559359,
 "q:vice president": 1798566620
 },
-"total": 67
+"total": 66
 },
 "tempus": {
 "posts": {
@@ -10071,12 +10219,12 @@
 "checked": 1798480170,
 "id": "R-801661",
 "loc": "The Urban Institute (DC)",
-"seen": 1798503044,
+"seen": 1798570133,
 "title": "Senior Director, AI Studio"
 }
 },
 "steps": {
-"all": 1798503044,
+"all": 1798570133,
 "newest": 1797892028,
 "q:director": 1797891909,
 "q:vice president": 1797891955

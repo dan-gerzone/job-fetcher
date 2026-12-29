@@ -4211,13 +4211,13 @@
 "wd-bdx-R-562574": {
 "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-IL---Vernon-Hills/Director--Commercial-Data---AI-Enablement_R-562574",
 "firstSeen": "2026-12-23",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-bdx-R-563266": {
 "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NJ---Franklin-Lakes/Director--Global-Planning-Strategy---Operations_R-563266",
 "firstSeen": "2026-12-28",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-cardinalhealth-20190859": {
@@ -4289,7 +4289,7 @@
 "wd-caresource-R14591": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/SVP--Customer-Experience-and-Service-Operations_R14591",
 "firstSeen": "2026-11-13",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-caresource-R14593": {
@@ -4407,6 +4407,12 @@
 "lastListed": "2026-12-29",
 "source": "workday-turns"
 },
+"wd-cen-1680999": {
+"url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Director--Medical-Economics_1680999",
+"firstSeen": "2026-12-29",
+"lastListed": "2026-12-29",
+"source": "workday-turns"
+},
 "wd-christianacare-JR94550": {
 "url": "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Wilmington-DE/Director--Provider-Compensation_JR94550",
 "firstSeen": "2026-11-11",
@@ -4422,7 +4428,7 @@
 "wd-cigna-26010573": {
 "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Madrid-Spain/Global-Head-of-Network--Chief-Network-Officer-_26010573",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-cigna-26011859": {
@@ -4460,6 +4466,12 @@
 "firstSeen": "2026-12-01",
 "lastListed": "2026-12-01",
 "closed": "2026-12-04"
+},
+"wd-cigna-26014612": {
+"url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Missouri-Work-at-Home/Director--Analytic-Services---Forsyth-Health---Remote_26014612",
+"firstSeen": "2026-12-29",
+"lastListed": "2026-12-29",
+"source": "workday-turns"
 },
 "wd-cigna-26014865": {
 "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/AI-Decision-Intelligence-Product-Director_26014865",
@@ -5153,6 +5165,12 @@
 "source": "workday-turns",
 "closed": "2026-12-28"
 },
+"wd-ensemblehp-R053550": {
+"url": "https://ensemblehp.wd5.myworkdayjobs.com/EnsembleHealthPartnersCareers/job/Remote---Nationwide/Director--Virtual-Utililzation-Review_R053550",
+"firstSeen": "2026-12-29",
+"lastListed": "2026-12-29",
+"source": "workday-turns"
+},
 "wd-ensemblehp-R054406": {
 "url": "https://ensemblehp.wd5.myworkdayjobs.com/EnsembleHealthPartnersCareers/job/Remote---Nationwide/Director--Virtual-Utilization-Review_R054406-1",
 "firstSeen": "2026-11-12",
@@ -5162,13 +5180,13 @@
 "wd-ensemblehp-R055209": {
 "url": "https://ensemblehp.wd5.myworkdayjobs.com/EnsembleHealthPartnersCareers/job/Remote---Nationwide/Director--Virtual-Utilization-Review_R055209",
 "firstSeen": "2026-12-16",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-ensemblehp-R055846": {
 "url": "https://ensemblehp.wd5.myworkdayjobs.com/EnsembleHealthPartnersCareers/job/Remote---Nationwide/Director--Virtual-Utilization-Review--Pediatric-focused-_R055846",
 "firstSeen": "2026-12-22",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-29",
 "source": "workday-turns"
 },
 "wd-ensemblehp-R056214": {
