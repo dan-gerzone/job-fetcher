@@ -1545,7 +1545,8 @@
 "hm-alignment-health--sr-director-provider-data-management-credentialing": {
 "url": "https://himalayas.app/companies/alignment-health/jobs/sr-director-provider-data-management-credentialing",
 "firstSeen": "2026-12-02",
-"lastListed": "2026-12-04"
+"lastListed": "2026-12-30",
+"source": "remoteboards"
 },
 "hm-amgen--oncology-strategy-director": {
 "url": "https://himalayas.app/companies/amgen/jobs/oncology-strategy-director",
@@ -3884,7 +3885,8 @@
 "url": "https://careers.unitedhealthgroup.com/job/minnetonka/vice-president-formulary-strategy-and-medical-drug-mgmt-remote/34088/104906141696",
 "firstSeen": "2026-12-22",
 "lastListed": "2026-12-30",
-"source": "uhg"
+"source": "uhg",
+"closed": "2026-12-30"
 },
 "uhg-104906142016": {
 "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/senior-director-medical-management-policy-and-standards-remote-in-us/34088/104906142016",
@@ -4141,7 +4143,8 @@
 "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/ahc_external/job/Anywhere-in-the-US/Sr-Director--Provider-Data-Management---Credentialing_R2774",
 "firstSeen": "2026-11-11",
 "lastListed": "2026-12-30",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-30"
 },
 "wd-alignmenthealthcare-R2789": {
 "url": "https://alignmenthealthcare.wd12.myworkdayjobs.com/ahc_external/job/Orange-CA/Director--Claims-OpEx_R2789",
