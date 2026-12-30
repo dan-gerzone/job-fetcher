@@ -4043,7 +4043,7 @@
 "wd-abbott-31170526": {
 "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States-of-America--Remote/Global-Director--Digital-Health-Solutions-Enterprise-Accounts_31170526-1",
 "firstSeen": "2026-12-23",
-"lastListed": "2026-12-29",
+"lastListed": "2026-12-30",
 "source": "workday-turns"
 },
 "wd-adventhealth-R-0423267": {
@@ -4933,7 +4933,8 @@
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Work-from-home/Lead-Director---Artificial-Intelligence--AI--Operations-and-Excellence_R1130774",
 "firstSeen": "2026-12-24",
 "lastListed": "2026-12-27",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-30"
 },
 "wd-cvs-R1131170": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Chicago-525-West-Monroe/Executive-Director---Product-Management_R1131170",
@@ -4958,7 +4959,8 @@
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Cumberland/Lead-Director---Solution-Design--SAP-S-4HANA_R1135983",
 "firstSeen": "2026-12-24",
 "lastListed": "2026-12-29",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-30"
 },
 "wd-cvs-R1138867": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Executive-Director--Product-Management---Medicaid-Maternal-and-Infant-Health_R1138867",
@@ -5162,13 +5164,15 @@
 "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/OH-SEVEN-HILLS-6000-LOMBARDO-CENTER-STE-200/Director-Network-Management-Western-Region_JR212726-1",
 "firstSeen": "2026-12-24",
 "lastListed": "2026-12-28",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-30"
 },
 "wd-elv-JR212960": {
 "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/OH-SEVEN-HILLS-6000-LOMBARDO-CENTER-STE-200/Director-Network-Management-Western-Region_JR212960",
 "firstSeen": "2026-12-24",
 "lastListed": "2026-12-28",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-30"
 },
 "wd-elv-JR212973": {
 "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/WA-SEATTLE-705-5TH-AVE-S-STE-300/Provider-Network-Management-Director_JR212973-1",
@@ -5319,7 +5323,7 @@
 "wd-geisinger-R-97307": {
 "url": "https://geisinger.wd5.myworkdayjobs.com/GeisingerExternal/job/Work-from-Home/Director-Strategy---Clinical-Enterprise_R-97307",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-29",
+"lastListed": "2026-12-30",
 "source": "workday-turns"
 },
 "wd-guidehouse-45751": {
