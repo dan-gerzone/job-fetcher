@@ -478,6 +478,15 @@
 },
 {
 "company": "Advocate Health",
+"title": "Director Radiology",
+"why": "function",
+"locations": [
+"Atrium Health University City - 8800 N Tryon St, Charlotte, NC"
+],
+"url": "https://aah.wd115.myworkdayjobs.com/External/job/Atrium-Health-University-City---8800-N-Tryon-St-Charlotte-NC/Director-Radiology_R297702"
+},
+{
+"company": "Advocate Health",
 "title": "Director Radiology, Atrium Health Pineville",
 "why": "function",
 "locations": [
@@ -2711,7 +2720,7 @@
 "title": "Director, Advanced Practice",
 "why": "function",
 "locations": [
-"Northampton-MA"
+"2 Locations"
 ],
 "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal/job/Northampton-MA/Director--Advanced-Practice_RQ4090671"
 },
@@ -2720,7 +2729,7 @@
 "title": "Director, Philanthropic Relations, MGB Cancer Institute",
 "why": "function",
 "locations": [
-"Somerville-MA"
+"2 Locations"
 ],
 "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal/job/Somerville-MA/Director--Philanthropic-Relations--MGB-Cancer-Institute_RQ4086231"
 },
@@ -2765,7 +2774,7 @@
 "title": "Research Faculty Co-Director, HealthSpan Lab",
 "why": "function",
 "locations": [
-"Charlestown-MA"
+"2 Locations"
 ],
 "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal/job/Charlestown-MA/Research-Faculty-Co-Director--HealthSpan-Lab_RQ4089395"
 },
@@ -2774,7 +2783,7 @@
 "title": "Senior Director of Development, Faulkner Hospital",
 "why": "function",
 "locations": [
-"Somerville-MA"
+"2 Locations"
 ],
 "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal/job/Somerville-MA/Senior-Director-of-Development--Faulkner-Hospital_RQ4087660"
 },
@@ -3915,6 +3924,15 @@
 "locations": [
 "5 Locations"
 ],
+"url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/Value-Analysis-Director_36739R"
+},
+{
+"company": "Vizient",
+"title": "Value Analysis Director",
+"why": "function",
+"locations": [
+"5 Locations"
+],
 "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/Value-Analysis-Director_36232R"
 },
 {
@@ -3934,15 +3952,6 @@
 "6 Locations"
 ],
 "url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Jonesboro-AR-72401/Value-Analysis-Director_36705R"
-},
-{
-"company": "Vizient",
-"title": "Value Analysis Director",
-"why": "function",
-"locations": [
-"5 Locations"
-],
-"url": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/Value-Analysis-Director_36739R"
 },
 {
 "company": "Vizient",
@@ -5659,6 +5668,18 @@
 },
 {
 "company": "Labcorp",
+"title": "Executive Director, Performance Solutions",
+"why": "location",
+"locations": [
+"Indianapolis IN",
+"Itasca IL",
+"Detroit MI",
+"Milwaukee WI"
+],
+"url": "https://labcorp.wd1.myworkdayjobs.com/External/job/Indianapolis-IN/Executive-Director--Performance-Solutions_2644846"
+},
+{
+"company": "Labcorp",
 "title": "Senior Director, Strategic Growth Analytics",
 "why": "location",
 "locations": [
@@ -6065,15 +6086,6 @@
 },
 {
 "company": "SCAN Health Plan",
-"title": "Senior Director, Vendor Management",
-"why": "location",
-"locations": [
-"Long Beach Office 3800"
-],
-"url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-Office-3800/Senior-Director--Vendor-Management_JR3865"
-},
-{
-"company": "SCAN Health Plan",
 "title": "Vice President, Engagement & Loyalty CXO",
 "why": "location",
 "locations": [
@@ -6156,15 +6168,6 @@
 "New York City"
 ],
 "url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Director--Product--Agentic-R-D_JR202601374"
-},
-{
-"company": "The Joint Commission",
-"title": "Director, Product Delivery",
-"why": "location",
-"locations": [
-"Oakbrook Terrace"
-],
-"url": "https://jointcommission.wd1.myworkdayjobs.com/JC/job/Oakbrook-Terrace/Director--Product-Delivery_JR100043"
 },
 {
 "company": "Trinity Health",
