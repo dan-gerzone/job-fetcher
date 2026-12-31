@@ -4058,7 +4058,7 @@
 "wd-abbott-31170526": {
 "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States-of-America--Remote/Global-Director--Digital-Health-Solutions-Enterprise-Accounts_31170526-1",
 "firstSeen": "2026-12-23",
-"lastListed": "2026-12-30",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-adventhealth-R-0423267": {
@@ -4290,7 +4290,7 @@
 "wd-caresource-R13752": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/Director--Enrollment-Operations-Duals-Special-Needs-Enrollment-Experience-Required-_R13752",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-caresource-R13977": {
@@ -4332,7 +4332,7 @@
 "wd-caresource-R14591": {
 "url": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/SVP--Customer-Experience-and-Service-Operations_R14591",
 "firstSeen": "2026-11-13",
-"lastListed": "2026-12-30",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-caresource-R14593": {
@@ -4454,7 +4454,7 @@
 "wd-cen-1680941": {
 "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Senior-Director--Pharma-Relations_1680941",
 "firstSeen": "2026-12-30",
-"lastListed": "2026-12-30",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-cen-1680999": {
@@ -4522,7 +4522,7 @@
 "wd-cigna-26014612": {
 "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Missouri-Work-at-Home/Director--Analytic-Services---Forsyth-Health---Remote_26014612",
 "firstSeen": "2026-12-29",
-"lastListed": "2026-12-30",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-cigna-26014865": {
@@ -4572,7 +4572,8 @@
 "url": "https://corrohealth.wd1.myworkdayjobs.com/Corro/job/US---Remote/Director--Denials-Management_JR106842",
 "firstSeen": "2026-11-23",
 "lastListed": "2026-12-29",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-31"
 },
 "wd-corrohealth-JR107181": {
 "url": "https://corrohealth.wd1.myworkdayjobs.com/Corro/job/US---Remote/Vice-President--Strategic-Advisory-Services_JR107181",
@@ -4638,14 +4639,15 @@
 "wd-cvs-R1028604": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---Work-from-hom/Executive-Director--Growth-Strategy---Health100_R1028604",
 "firstSeen": "2026-11-17",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-cvs-R1033773": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Rhode-Island/Lead-Director--Payer-Relations_R1033773",
 "firstSeen": "2026-11-11",
 "lastListed": "2026-12-28",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-31"
 },
 "wd-cvs-R1036348": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Work-from-home/Lead-Director--State-Strategy-and-Growth_R1036348-1",
@@ -4712,7 +4714,8 @@
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MA---Wellesley/Director-of-Audience-and-Offsite-Products---CVS-Media-Exchange--CMX-_R1067677",
 "firstSeen": "2026-11-09",
 "lastListed": "2026-12-28",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-31"
 },
 "wd-cvs-R1071115": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Work-from-home/Lead-Director---Digital-Product--Causal-Analytics-_R1071115",
@@ -4753,7 +4756,7 @@
 "wd-cvs-R1080649": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Lead-Director--Digital-Product_R1080649-1",
 "firstSeen": "2026-11-23",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-cvs-R1080763": {
@@ -4765,13 +4768,13 @@
 "wd-cvs-R1080859": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Work-from-home/Executive-Director-Digital-Product-Growth-and-Membership_R1080859",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-cvs-R1081048": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Work-from-home/Lead-Director-Product-Membership_R1081048",
 "firstSeen": "2026-11-09",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-cvs-R1083071": {
@@ -4843,7 +4846,7 @@
 "wd-cvs-R1094363": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Work-from-home/Lead-Director--ABX-Performance---Value-Realization_R1094363",
 "firstSeen": "2026-11-12",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-cvs-R1094373": {
@@ -4933,7 +4936,7 @@
 "wd-cvs-R1106766": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---Work-from-home/Executive-Director--Network-Management---Missouri-and-Illinois_R1106766",
 "firstSeen": "2026-11-25",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-cvs-R1113598": {
@@ -4947,12 +4950,13 @@
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MA---Wellesley/VP--Chief-Financial-Officer---Health100_R1114005-1",
 "firstSeen": "2026-11-25",
 "lastListed": "2026-12-28",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-31"
 },
 "wd-cvs-R1126655": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Illinois/Meritain-National-Accounts-Director_R1126655",
 "firstSeen": "2026-12-22",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-cvs-R1130774": {
@@ -4965,7 +4969,7 @@
 "wd-cvs-R1131170": {
 "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Chicago-525-West-Monroe/Executive-Director---Product-Management_R1131170",
 "firstSeen": "2026-12-22",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-cvs-R1132961": {
@@ -4997,13 +5001,13 @@
 "wd-danaher-R1319769": {
 "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/USA---Remote/Director-Americas-Benefits-Strategy---Enterprise-Initiatives_R1319769",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-danaher-R1322721": {
 "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/USA---Remote/Government-Programs-Director_R1322721",
 "firstSeen": "2026-11-18",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-danaher-R1323378": {
@@ -5015,7 +5019,7 @@
 "wd-davita-R0465041": {
 "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Director--Corporate-Strategy_R0465041",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-davita-R0469240": {
@@ -5027,7 +5031,7 @@
 "wd-davita-R0472493": {
 "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/09567---Denver-HQ-Non-CA-or-CO-Remote/Director--Learning-Technology_R0472493",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-davita-R0475418": {
@@ -5039,7 +5043,7 @@
 "wd-davita-R0481125": {
 "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/09567---Denver-HQ-Non-CA-or-CO-Remote/Vice-President--Clinical-Quality---Safety_R0481125",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-davita-R0481688": {
@@ -5057,7 +5061,7 @@
 "wd-davita-R0482660": {
 "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Director--Strategy-and-Special-Projects_R0482660",
 "firstSeen": "2026-11-11",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-davita-R0483197": {
@@ -5105,7 +5109,7 @@
 "wd-davita-R0489495": {
 "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/05555---Casa-del-Mundo-Office-Denver-HQ/Director--Technology-Change---Transformation_R0489495",
 "firstSeen": "2026-12-22",
-"lastListed": "2026-12-30",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-denverhealth-R18174": {
@@ -5171,19 +5175,19 @@
 "wd-elv-JR210413": {
 "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Staff-VP-Business-Improvement--US-_JR210413",
 "firstSeen": "2026-12-22",
-"lastListed": "2026-12-30",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-elv-JR212350": {
 "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/TN-NASHVILLE-22-CENTURY-BLVD-STE-310/Business-Strategy-Plan-Director---CareBridge-Corporate-Strategy-and-Growth_JR212350",
 "firstSeen": "2026-12-22",
-"lastListed": "2026-12-28",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-elv-JR212606": {
 "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/TN-NASHVILLE-22-CENTURY-BLVD-STE-310/Business-Strategy-Plan-Director---CareBridge-Operations-Strategy---Transformation_JR212606-1",
 "firstSeen": "2026-12-19",
-"lastListed": "2026-12-30",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-elv-JR212726": {
@@ -5237,7 +5241,7 @@
 "wd-ensemblehp-R053550": {
 "url": "https://ensemblehp.wd5.myworkdayjobs.com/EnsembleHealthPartnersCareers/job/Remote---Nationwide/Director--Virtual-Utililzation-Review_R053550",
 "firstSeen": "2026-12-29",
-"lastListed": "2026-12-30",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-ensemblehp-R054406": {
@@ -5499,7 +5503,7 @@
 "wd-hum-R-441236": {
 "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-New-York/Regional-VP--Health-Services_R-441236",
 "firstSeen": "2026-12-23",
-"lastListed": "2026-12-30",
+"lastListed": "2026-12-31",
 "source": "workday-turns"
 },
 "wd-huron-JR-0014024": {
@@ -5653,7 +5657,8 @@
 "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-TX-Irving/Sr-Director--Strategy---Oncology---Multispecialty_JR0150938-1",
 "firstSeen": "2026-11-16",
 "lastListed": "2026-12-28",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-31"
 },
 "wd-mckesson-JR0151164": {
 "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-TX-Irving/Director--Segment-Strategy--Pharmaceutical-_JR0151164",
@@ -5701,7 +5706,8 @@
 "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/Irving-TX-USA---6555-North-State-Highway-161-P001/Sr-Director--Strategic-Operations---Innovation_JR0157637",
 "firstSeen": "2026-12-22",
 "lastListed": "2026-12-29",
-"source": "workday-turns"
+"source": "workday-turns",
+"closed": "2026-12-31"
 },
 "wd-mckesson-JR0157978": {
 "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-IL-Remote/Director--Product-Implementation---Development--RetinaOS_JR0157978",
