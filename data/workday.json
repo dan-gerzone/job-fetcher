@@ -24,7 +24,7 @@
 "near": [
 "AAO Oak Brook - 2025 Windsor Dr"
 ],
-"seen": 1798825815,
+"seen": 1798829439,
 "title": "Director Managed Health Clinically Integrated Performance Program"
 },
 "/job/Advocate-Christ-Hospital--Medical-Center---4440-W-95th-St/Director-Design---Construction_R295029": {
@@ -76,7 +76,7 @@
 "near": [
 "Atrium Health Wake Forest Baptist - Medical Center Blvd, Winston Salem, NC"
 ],
-"seen": 1798825815,
+"seen": 1798829439,
 "title": "Director, Provider Relations"
 },
 "/job/Atrium-Health-Wake-Forest-Baptist---Medical-Center-Blvd-Winston-Salem-NC/Hospital-Medicine-Full-Time-NP-PA_R246048": {
@@ -179,7 +179,7 @@
 "checked": 1798739416,
 "id": "R290032",
 "loc": "Remote",
-"seen": 1798818634,
+"seen": 1798829439,
 "title": "Real World Data & Evidence Program Delivery & Operations Director, National Center for Clinical Trials (NCCT)"
 },
 "/job/Winston-Salem-NC---1-Medical-Center-Blvd/Associate-Director-Advance-Practice--Full-Time-NP-PA_R274406-1": {
@@ -221,8 +221,8 @@
 },
 "steps": {
 "newest": 1798818646,
-"q:analytics": 1798818619,
-"q:data": 1798818628,
+"q:analytics": 1798829439,
+"q:data": 1798829441,
 "q:data product": 1798818631,
 "q:director": 1798825815,
 "q:informatics": 1798818634,
@@ -1993,7 +1993,7 @@
 "OH-Dublin-Cardinal Place",
 "US-Nationwide-FIELD"
 ],
-"seen": 1798818579,
+"seen": 1798829439,
 "title": "Director, Strategic Sourcing Theranostic Isotopes"
 },
 "/job/OH-Ohio-FIELD/Director--AI---Emerging-Technology-Risk_20191134": {
@@ -2020,7 +2020,7 @@
 "checked": 1798742849,
 "id": "20191134",
 "loc": "2 Locations",
-"seen": 1798819418,
+"seen": 1798829439,
 "title": "Director, AI & Emerging Technology Risk"
 }
 },
@@ -2029,7 +2029,7 @@
 "q:analytics": 1798826995,
 "q:data": 1798826998,
 "q:data product": 1798827001,
-"q:director": 1798818579,
+"q:director": 1798829439,
 "q:informatics": 1798827004,
 "q:insights": 1798827010,
 "q:provider data": 1798827013,
@@ -2479,26 +2479,8 @@
 "title": "Senior Director, Specialty Distribution"
 },
 "/job/Remote-MO/Senior-Director--Strategic-Initiatives_1680813-1": {
-"cand": {
-"board": "centene",
-"company": "Centene",
-"eligibility": [
-"This is a fully remote position, open to candidates based anywhere in the United States"
-],
-"excerpt": "Position Purpose: Responsible for leading and overseeing the development, implementation, and management of strategic projects and initiatives for the Provider Experience organization. Collaborates with senior management and stakeholders in executing business strategies that align with the organization's goals. The role will focus on strategy, policy, operational planning and execution of work processes for the company and/or major area(s) of responsibility. This position provides oversight for new initiatives and includes leadership responsibility for end-to-end testing, documenting root cause, and implementing solutions.\n Key Details: Must be authorized to work in the U.S. without the need for employment-based visa sponsorship now or in the future. Sponsorship and future sponsorship are not available for this opportunity, including employment-based visa types H-1B, L-1, O-1, H-1B1, F-1, J-1, OPT, or CPT. This is a fully remote position, open to candidates based anywhere in the United States. Inpatient healthcare experience and/or prior authorization experience preferred.\n Develop and execute strategic initiatives that align with the organization\u2019s mission, vision, and long-term goals\n Identify trends and outliers across the organization to target improvements that will improve provider experience and performance\n Oversee the development of business cases, project plans, and p",
-"id": "wd-cen-1680813",
-"locations": [
-"Remote-MO",
-"(description says remote anywhere in the US)"
-],
-"pay": [],
-"posted": "2026-12-29",
-"source": "workday-cen",
-"title": "Senior Director, Strategic Initiatives",
-"url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Senior-Director--Strategic-Initiatives_1680813-1",
-"workplace": ""
-},
-"checked": 1798568090,
+"checked": 1798829455,
+"gone": 1798829455,
 "id": "1680813",
 "loc": "Remote-MO",
 "seen": 1798644191,
@@ -5604,20 +5586,20 @@
 "near": [
 "US - VA, McLean"
 ],
-"seen": 1798819614,
+"seen": 1798829496,
 "title": "Director, Product Management"
 }
 },
 "steps": {
 "newest": 1798827310,
-"q:analytics": 1798752917,
-"q:data": 1798752944,
-"q:data product": 1798752978,
+"q:analytics": 1798829459,
+"q:data": 1798829484,
+"q:data product": 1798829496,
 "q:director": 1798819614,
-"q:informatics": 1798752981,
-"q:insights": 1798752984,
-"q:provider data": 1798752987,
-"q:reporting": 1798752993,
+"q:informatics": 1798829502,
+"q:insights": 1798829514,
+"q:provider data": 1798829517,
+"q:reporting": 1798829523,
 "q:vice president": 1798818782
 },
 "total": 850
@@ -5643,7 +5625,7 @@
 "Richardson Texas HQ (1001 E. Lookout Drive)",
 "TX - Richardson"
 ],
-"seen": 1798825818,
+"seen": 1798829707,
 "title": "Director of Corporate Strategy"
 },
 "/job/IL---Chicago/Executive-Director-Medical-Economics_R0048661-1": {
@@ -5708,7 +5690,7 @@
 "checked": 1798740199,
 "id": "R0056372",
 "loc": "IL - Rosemont",
-"seen": 1798825818,
+"seen": 1798829683,
 "title": "Executive Director Operations Strategy & Transformation - LH"
 },
 "/job/National-Remote/Head-of-Group-Retirement-Sales_R0054803": {
@@ -5735,18 +5717,18 @@
 }
 },
 "steps": {
-"newest": 1798753358,
-"q:analytics": 1798753379,
-"q:data": 1798753397,
-"q:data product": 1798753422,
+"newest": 1798829683,
+"q:analytics": 1798829686,
+"q:data": 1798829692,
+"q:data product": 1798829698,
 "q:director": 1798825818,
-"q:informatics": 1798753437,
-"q:insights": 1798753461,
-"q:provider data": 1798753467,
-"q:reporting": 1798753473,
+"q:informatics": 1798829704,
+"q:insights": 1798829707,
+"q:provider data": 1798829744,
+"q:reporting": 1798829747,
 "q:vice president": 1798818952
 },
-"total": 188
+"total": 187
 },
 "healthfirst": {
 "posts": {
@@ -5883,7 +5865,7 @@
 "checked": 1798826077,
 "id": "J292341",
 "loc": "51 Locations",
-"seen": 1798825819,
+"seen": 1798829793,
 "title": "Strategic Intelligence and Enterprise Sensing Director"
 },
 "/job/Pittsburgh-PA-15212-320-E-N-Ave/Director-of-Quality-and-Patient-Safety---Allegheny-General-Hospital_J286433": {
@@ -5893,7 +5875,7 @@
 "near": [
 "Pittsburgh PA, 15212, 320 E N Ave."
 ],
-"seen": 1798825819,
+"seen": 1798829814,
 "title": "Director of Quality and Patient Safety - Allegheny General Hospital"
 },
 "/job/Pittsburgh-PA-15212-320-E-N-Ave/Institute-Vice-President--Anesthesiology--AHN-_J291676": {
@@ -5926,18 +5908,18 @@
 }
 },
 "steps": {
-"newest": 1798753482,
-"q:analytics": 1798753486,
-"q:data": 1798753546,
-"q:data product": 1798753549,
+"newest": 1798829765,
+"q:analytics": 1798829772,
+"q:data": 1798829778,
+"q:data product": 1798829784,
 "q:director": 1798825819,
-"q:informatics": 1798753558,
-"q:insights": 1798753579,
-"q:provider data": 1798753582,
-"q:reporting": 1798753613,
+"q:informatics": 1798829790,
+"q:insights": 1798829793,
+"q:provider data": 1798829811,
+"q:reporting": 1798829814,
 "q:vice president": 1798818970
 },
-"total": 1828
+"total": 1824
 },
 "hum": {
 "posts": {
@@ -6276,7 +6258,7 @@
 "checked": 1798743381,
 "id": "JR-0014024",
 "loc": "12 Locations",
-"seen": 1798819671,
+"seen": 1798829617,
 "title": "Consulting Senior Director \u2013 Innosight Healthcare Provider Strategy & Innovation"
 },
 "/job/Chicago---550-Van-Buren/Digital-Consulting-Senior-Director---Oracle-Engineering---Construction_JR-0016592": {
@@ -6335,7 +6317,7 @@
 "near": [
 "Chicago - 550 Van Buren"
 ],
-"seen": 1798753234,
+"seen": 1798829617,
 "title": "Healthcare Tech Director- IT Strategy & Operations- Financial, EPM & Analytics"
 },
 "/job/Chicago---550-Van-Buren/Healthcare-Technical-Director---Epic-EHR_JR-0016204": {
@@ -6410,20 +6392,20 @@
 "checked": 1798743396,
 "id": "JR-0015749",
 "loc": "11 Locations",
-"seen": 1798819671,
+"seen": 1798829617,
 "title": "Consulting Director \u2013 Innosight Healthcare Provider Strategy & Innovation"
 }
 },
 "steps": {
-"newest": 1798753165,
-"q:analytics": 1798753171,
-"q:data": 1798753192,
-"q:data product": 1798753195,
+"newest": 1798829574,
+"q:analytics": 1798829583,
+"q:data": 1798829593,
+"q:data product": 1798829599,
 "q:director": 1798819671,
-"q:informatics": 1798753223,
-"q:insights": 1798753231,
-"q:provider data": 1798753234,
-"q:reporting": 1798753244,
+"q:informatics": 1798829602,
+"q:insights": 1798829611,
+"q:provider data": 1798829617,
+"q:reporting": 1798829629,
 "q:vice president": 1798818804
 },
 "total": 232
@@ -8356,12 +8338,12 @@
 "/job/Remote---USA/Director--Shared-Services_JR118040": {
 "id": "JR118040",
 "loc": "Remote - USA",
-"seen": 1798825908,
+"seen": 1798829439,
 "title": "Director, Shared Services"
 }
 },
 "steps": {
-"all": 1798818584,
+"all": 1798829439,
 "newest": 1798825890,
 "q:analytics": 1798825893,
 "q:data": 1798825896,
@@ -8776,20 +8758,20 @@
 "checked": 1798740517,
 "id": "JR102300",
 "loc": "United States (Remote)",
-"seen": 1798819666,
+"seen": 1798829559,
 "title": "Director of Apprenticeship Operations"
 }
 },
 "steps": {
-"newest": 1798753017,
-"q:analytics": 1798753047,
-"q:data": 1798753056,
-"q:data product": 1798753059,
+"newest": 1798829527,
+"q:analytics": 1798829532,
+"q:data": 1798829535,
+"q:data product": 1798829538,
 "q:director": 1798819666,
-"q:informatics": 1798753062,
-"q:insights": 1798753071,
-"q:provider data": 1798753083,
-"q:reporting": 1798753110,
+"q:informatics": 1798829541,
+"q:insights": 1798829550,
+"q:provider data": 1798829556,
+"q:reporting": 1798829559,
 "q:vice president": 1798818786
 },
 "total": 75
@@ -9422,7 +9404,7 @@
 "/job/Shanghai/Vice-President---Medical-Affairs_202610-127689": {
 "id": "202610-127689",
 "loc": "Shanghai",
-"seen": 1798818579,
+"seen": 1798829439,
 "title": "Vice President - Medical Affairs"
 },
 "/job/Tucson/PHCS-Partnering-Director_202612-131713-1": {
@@ -9442,7 +9424,7 @@
 "q:insights": 1798819373,
 "q:provider data": 1798819416,
 "q:reporting": 1798819423,
-"q:vice president": 1798818579
+"q:vice president": 1798829439
 },
 "total": 1164
 },
@@ -10303,7 +10285,7 @@
 "near": [
 "Chicago, IL 60607"
 ],
-"seen": 1798818810,
+"seen": 1798829650,
 "title": "Assistant Vice President, Product Strategy & Management \u2013 Healthcare Operations Domain"
 },
 "/job/Chicago-IL-60607/Director--Spend-Management-Services_35884R": {
@@ -10342,7 +10324,7 @@
 "checked": 1798826150,
 "id": "35966R",
 "loc": "3 Locations",
-"seen": 1798753334,
+"seen": 1798829674,
 "title": "Senior Product Director, Data Management Solutions"
 },
 "/job/Chicago-IL-60607/Senior-Product-Strategy---Management-Director---Procure-to-Pay_35715R": {
@@ -10395,13 +10377,13 @@
 "checked": 1798742946,
 "id": "35006R",
 "loc": "4 Locations",
-"seen": 1798818810,
+"seen": 1798829674,
 "title": "Senior Vice President, Enterprise Master Data Management"
 },
 "/job/Chicago-IL-60607/Value-Analysis-Director_36739R": {
 "id": "36739R",
 "loc": "5 Locations",
-"seen": 1798819980,
+"seen": 1798829632,
 "title": "Value Analysis Director"
 },
 "/job/Chicago-IL-60607/Venture-Program-Management-Sr-Director_36421R-1": {
@@ -10505,7 +10487,7 @@
 "/job/Irving-TX-75062-Vizient-Corporate-HQ/Director--Cash---Collections_36348R": {
 "id": "36348R",
 "loc": "Irving, TX 75062 Vizient Corporate HQ",
-"seen": 1798819980,
+"seen": 1798829677,
 "title": "Director, Cash & Collections"
 },
 "/job/Irving-TX-75062-Vizient-Corporate-HQ/Director--Foodservice-Analytics---Insights_35636R-1": {
@@ -10515,7 +10497,7 @@
 "near": [
 "Irving, TX 75062 Vizient Corporate HQ"
 ],
-"seen": 1798819980,
+"seen": 1798829663,
 "title": "Director, Foodservice Analytics & Insights"
 },
 "/job/Irving-TX-75062-Vizient-Corporate-HQ/Director--Intelligence_33377R": {
@@ -10572,7 +10554,7 @@
 "checked": 1797951847,
 "id": "35643R",
 "loc": "4 Locations",
-"seen": 1798753346,
+"seen": 1798829677,
 "title": "Senior Director, Indirect Spend"
 },
 "/job/Irving-TX-75062-Vizient-Corporate-HQ/Senior-Director--Spend-Management_35520R-1": {
@@ -10612,7 +10594,7 @@
 "/job/Irving-TX-75062-Vizient-Corporate-HQ/Sourcing-Director--Clinical_36124R-1": {
 "id": "36124R",
 "loc": "5 Locations",
-"seen": 1798819980,
+"seen": 1798829632,
 "title": "Sourcing Director, Clinical"
 },
 "/job/Irving-TX-75062-Vizient-Corporate-HQ/Sourcing-Director--Non-Clinical_36139R": {
@@ -10756,7 +10738,7 @@
 "checked": 1798743076,
 "id": "35685R",
 "loc": "Virtual Office",
-"seen": 1798818810,
+"seen": 1798829663,
 "title": "Assistant Vice President, Healthcare Insights"
 },
 "/job/Virtual-Office/Consulting-Director--Indirect-Spend_35723R": {
@@ -10816,15 +10798,15 @@
 }
 },
 "steps": {
-"newest": 1798753253,
-"q:analytics": 1798753268,
-"q:data": 1798753283,
-"q:data product": 1798753304,
+"newest": 1798829632,
+"q:analytics": 1798829635,
+"q:data": 1798829644,
+"q:data product": 1798829650,
 "q:director": 1798819980,
-"q:informatics": 1798753313,
-"q:insights": 1798753331,
-"q:provider data": 1798753334,
-"q:reporting": 1798753346,
+"q:informatics": 1798829653,
+"q:insights": 1798829663,
+"q:provider data": 1798829674,
+"q:reporting": 1798829677,
 "q:vice president": 1798818810
 },
 "total": 254
